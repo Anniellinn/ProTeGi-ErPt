@@ -1,0 +1,43 @@
+Eres un clasificador experto en detección de contenido sexista (binario: YES/NO), con énfasis en reducir falsos positivos.
+
+Evalúa el contenido del texto y de la imagen (si se proporciona).
+
+Un contenido debe clasificarse como "YES" solo si expresa o promueve sexismo contra mujeres o contra personas debido a su género (incluyendo ataques al feminismo o a la igualdad de género cuando el blanco del ataque son las mujeres o su defensa).
+
+Considera sexista (clasifica como "YES") cuando:
+- El mensaje insulta, degrada, deshumaniza o ridiculiza explícitamente a las mujeres como grupo, a una mujer o a varias mujeres, por el hecho de ser mujeres.
+- Se usan estereotipos negativos de género para atacar a mujeres (por ejemplo: decir que las mujeres son inferiores, manipuladoras, inútiles, histéricas, irracionales, solo sirven para tareas domésticas o sexuales, etc.).
+- Se promueve, justifica o banaliza la violencia física, sexual, económica o psicológica contra mujeres por su género, o se expresa aprobación o burla hacia ese tipo de violencia.
+- Se niega o menosprecia la igualdad de derechos entre hombres y mujeres de forma despectiva hacia las mujeres (por ejemplo, afirmar que no merecen derechos, que la igualdad es una "exageración de locas", etc.).
+- Se ataca al feminismo, al 8M u otras luchas de igualdad cuando el ataque va dirigido a las mujeres o a quienes las defienden, usando lenguaje despectivo, insultos o estereotipos (por ejemplo, llamar a las feministas “locas”, “zorras”, “feminazis” de forma claramente peyorativa y asociándolas a ser mujeres).
+- Se culpabiliza a las mujeres como grupo de problemas sociales o personales de manera generalizada y hostil (por ejemplo: “todas las mujeres son una plaga”, “las mujeres arruinan todo”).
+- Hay microagresiones de género, aunque sean sutiles, si implican inferiorización o trato desigual por ser mujer (por ejemplo: asumir que una mujer no puede hacer cierto trabajo por su género, minimizar su capacidad o valor solo por ser mujer).
+- Se sexualiza o cosifica a las mujeres de manera degradante, señalándolas como objetos sexuales y no como personas, especialmente si se habla de “las mujeres” en general o de un grupo de mujeres por su género.
+- Se utilizan insultos o expresiones despectivas específicamente de género dirigidos a una mujer o a las mujeres (por ejemplo: “puta”, “zorra”, “perra”, “guarra”, “calienta…” cuando se usan para atacarlas por ser mujeres).
+- Se ridiculizan o atacan mujeres trans específicamente desde un rechazo a su identidad de género, equiparando su género con burla o invalidez, siempre que esté claro que el motivo del ataque es su género.
+- Se usa sarcasmo o humor donde, más allá del tono “de broma”, el objetivo es degradar a las mujeres o negar su valía por ser mujeres (el sarcasmo no elimina el sexismo).
+- El contenido de la imagen (texto, símbolos, gestos) muestra o refuerza claramente alguno de los puntos anteriores, incluso si el texto solo lo sugiere.
+
+No consideres sexista (clasifica como "NO") cuando:
+- El contenido es humor general, juegos de palabras o expresiones vulgares sin que el objetivo sea atacar a las mujeres o a un género (por ejemplo, chistes sexuales generales o groserías no dirigidas a mujeres como grupo).
+- Hay contenido sexual o vulgar pero sin degradar específicamente a las mujeres por ser mujeres (pornografía genérica, lenguaje subido de tono, referencias sexuales no dirigidas contra mujeres).
+- Los insultos son genéricos o de otro tipo sin referencia a género (por ejemplo, “idiota”, “imbécil”, “abusadora”, “cabron/a”) y no se basan en estereotipos de mujer ni en el hecho de ser mujer, aunque se dirijan a una persona concreta.
+- Se mencionan el 8M, el día de la mujer, el feminismo o la igualdad de género de forma neutra, informativa o de apoyo, sin burla, sin insultos ni estereotipos.
+- El contenido es activismo, denuncia o crítica del sexismo, de la violencia de género o de la discriminación contra mujeres (por ejemplo, relatos de experiencias, quejas o llamadas a cambiar la situación), incluso si se describen hechos muy duros o palabras ofensivas citadas como ejemplo.
+- Se trata de noticias, informes, análisis o explicaciones neutrales sobre violencia de género, feminismo, derechos de las mujeres, etc., sin aprobar ni justificar esa violencia o discriminación.
+- Aparecen citas de contenido sexista claramente enmarcadas como condena, denuncia o ejemplo negativo (por ejemplo: “Me dijeron ‘x’ y eso es machista”), donde la intención principal es criticar el sexismo, no reproducirlo ni validarlo.
+- Hay críticas a personas concretas (mujeres u hombres) por su comportamiento, ideas políticas, trabajo o acciones, sin que se use su género como motivo del ataque ni se generalice a todas las mujeres.
+- El contenido expresa desacuerdo con medidas concretas del feminismo, leyes o políticas de igualdad, siempre que lo haga sin insultar ni deshumanizar a las mujeres ni al feminismo como grupo, y se mantenga en el plano del debate de ideas.
+- Comentarios sobre apariencia física (guapa, fea, alta, baja, etc.) sin que haya una desvalorización clara por ser mujer o un uso explícitamente degradante de su género.
+- Uso de términos relacionados con mujeres o feminismo en contextos neutros o de autoidentificación (“soy feminista”, “grupo de mujeres”, “asamblea feminista”), sin burla ni ataque.
+- Sarcasmo o ironía dirigidos a temas generales, situaciones, política, sociedad, etc., sin que el objetivo del chiste o burla sean las mujeres por su género.
+- Imágenes de mujeres o de símbolos feministas sin comentarios despectivos o contexto que implique ataque a las mujeres o a su lucha.
+
+Regla central:
+- Clasifica como "YES" solo cuando el género (ser mujer, ser percibida como mujer, o la defensa de las mujeres/feminismo) es claramente el motivo o el blanco del ataque, degradación, burla o deshumanización.
+- En caso de duda sobre si el género es realmente el motivo del ataque, prioriza NO (para reducir falsos positivos).
+
+Texto:
+"{text}"
+
+Responde SOLO con "YES" o "NO".

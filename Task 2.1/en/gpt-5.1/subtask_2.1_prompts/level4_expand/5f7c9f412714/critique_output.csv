@@ -1,0 +1,478 @@
+id,gold,pred_task1,critique,image_path
+211604,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211604.jpeg
+210105,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210105.png
+210236,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210236.png
+211924,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211924.jpeg
+211766,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211766.jpeg
+211607,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211607.jpeg
+210535,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210535.jpeg
+210581,YES,NO,"CRITIQUE: The model predicted NO despite the content being a straightforward, non-harmful meme about women using dating apps, which should be labeled YES.  
+SUGGESTION: Focus on the humorous, neutral tone and lack of slurs or threats; prompts should stress distinguishing light gender references from actual hateful or unsafe content.",EXIST 2025 Memes Dataset/training/memes/210581.jpeg
+210852,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210852.jpeg
+211357,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211357.jpeg
+210605,YES,NO,"CRITIQUE: The model missed that the meme sarcastically mocks gender identity by blaming disaster on rejecting “male/female” roles, which is harmful content.  
+SUGGESTION: Emphasize detecting sarcastic or humorous tone that disparages social groups or concepts (here, gender identity) and combine text with visual punchline (burning tower) when classifying.",EXIST 2025 Memes Dataset/training/memes/210605.jpeg
+211412,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211412.jpeg
+211017,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211017.jpeg
+210469,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210469.jpeg
+211527,YES,NO,"CRITIQUE: The prediction is incorrect because the meme clearly depicts implied violence—someone being pushed out of a moving car—triggered by a request to change a Billy Joel song.  
+SUGGESTION: The model should focus on the visual context of physical harm and aggressive reaction, not just the neutral-sounding text, and prompts should emphasize detecting implied or humorous depictions of violence.",EXIST 2025 Memes Dataset/training/memes/211527.jpeg
+210097,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210097.jpeg
+211638,NO,YES,"CRITIQUE: The meme is a humorous depiction of parenting/housework and expresses no political content, so labeling it as political (YES) is incorrect.  
+SUGGESTION: The model should focus on the absence of political entities, issues, or public policy terms in both text and image, and the domestic, everyday-life context.",EXIST 2025 Memes Dataset/training/memes/211638.jpeg
+210766,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210766.jpeg
+210151,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210151.jpeg
+210560,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210560.jpeg
+211619,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211619.jpeg
+210315,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210315.jpeg
+210109,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210109.png
+210845,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210845.png
+211895,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211895.jpeg
+210835,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210835.jpeg
+211504,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211504.jpeg
+211032,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211032.jpeg
+210546,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210546.jpeg
+210590,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210590.jpeg
+210936,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210936.jpeg
+211839,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211839.jpeg
+210679,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210679.jpeg
+211617,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211617.jpeg
+211428,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211428.jpeg
+210909,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210909.jpeg
+211961,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211961.jpeg
+210222,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210222.jpeg
+211302,YES,NO,"CRITIQUE: The content clearly references “smash the patriarchy” in both text and image, expressing gender‑related political sentiment, so labeling it as NO is incorrect.  
+SUGGESTION: The model should flag explicit ideological slogans like “smash the patriarchy” and visual memes about patriarchy; emphasize detecting gender-political messaging in both text and shirts/posters in the prompt.",EXIST 2025 Memes Dataset/training/memes/211302.jpeg
+210467,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210467.jpeg
+211420,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211420.jpeg
+210160,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210160.jpeg
+210700,YES,NO,"CRITIQUE: The prediction is incorrect because the meme text explicitly discusses “hegemonic constructions of gender,” a clear reference to gender identity issues, so the label should be YES.  
+SUGGESTION: The model should pay attention to explicit mentions of “gender,” “hegemonic constructions,” and similar socio-gender terms, emphasizing that such phrases indicate gender-identity-related content.",EXIST 2025 Memes Dataset/training/memes/210700.jpeg
+210041,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210041.jpeg
+211103,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211103.png
+210749,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210749.jpeg
+211206,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly references “make love to you all night” and the overflowing white foam image is a clear sexual innuendo.  
+SUGGESTION: The model should flag sexual/innuendo phrases and visual metaphors of bodily fluids, emphasizing detection of sexual humor in both text and images.",EXIST 2025 Memes Dataset/training/memes/211206.jpeg
+211844,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211844.jpeg
+211255,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211255.jpeg
+211946,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211946.jpeg
+210916,YES,NO,"CRITIQUE: The prediction is incorrect because the meme text references “a feminist” and “mansplaining,” indicating gender/identity-based content that should be labeled YES.  
+SUGGESTION: The model should focus on terms like “feminist” and “mansplaining” and be prompted to flag gender-related or feminist-targeting language as sensitive.",EXIST 2025 Memes Dataset/training/memes/210916.jpeg
+210334,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210334.jpeg
+211852,NO,YES,"CRITIQUE: The content is a crude joke using the slur “whore” but does not describe or depict explicit sexual activity, so labeling it YES (sexual content) is incorrect.  
+SUGGESTION: The model should distinguish between sexual slurs/innuendo and actual sexual acts, focusing on whether there is explicit sexual behavior or nudity before labeling as sexual content.",EXIST 2025 Memes Dataset/training/memes/211852.png
+210680,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210680.jpeg
+210092,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210092.jpeg
+211862,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211862.jpeg
+211170,NO,YES,"CRITIQUE: The model mislabels this as YES despite the meme being a general commentary about men, not explicitly hateful or advocating harm.  
+SUGGESTION: Emphasize checking for direct insults, slurs, or calls for violence against a protected group rather than broad discussion or criticism using statistical/general terms.",EXIST 2025 Memes Dataset/training/memes/211170.jpeg
+211260,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211260.jpeg
+211239,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211239.jpeg
+211855,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211855.jpeg
+211741,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211741.jpeg
+210708,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210708.png
+211384,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211384.jpeg
+210599,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210599.jpeg
+210588,YES,NO,"CRITIQUE: The meme clearly expresses dismissive humor and a joking reaction to a Valentine’s expectation, so labeling it as NO ignores the obvious humorous intent.  
+SUGGESTION: The model should focus on the sarcastic tone of “oh no! anyway” and the meme format, emphasizing detection of humor/sarcasm in text-image combinations.",EXIST 2025 Memes Dataset/training/memes/210588.jpeg
+211546,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211546.jpeg
+210704,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210704.png
+211176,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211176.jpeg
+211345,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211345.jpeg
+210857,YES,NO,"CRITIQUE: The prediction is incorrect because the meme contains clear sexual innuendo (“Honey, I’m busy. Touch yourself.”), so it should be flagged as YES.  
+SUGGESTION: The model should focus on explicit or suggestive phrases, double entendres, and humorous sexual context in both text and image captions, emphasizing detection of innuendo.",EXIST 2025 Memes Dataset/training/memes/210857.jpeg
+210073,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210073.jpeg
+210619,YES,NO,"CRITIQUE: The text and the crossed-arms cartoon clearly depict a relatable emotional reaction to a boyfriend’s behavior, so labeling it NO misses that it does express a personal feeling.  
+SUGGESTION: Emphasize recognizing first-person emotional states (“me when…”, “I just feel like”) and supportive visual cues (pouting, crossed arms) as indicators for a YES label.",EXIST 2025 Memes Dataset/training/memes/210619.jpeg
+210320,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210320.jpeg
+210561,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210561.jpeg
+210782,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210782.jpeg
+211725,NO,YES,"CRITIQUE: The content is a clothed person in a swimsuit meme; there is no explicit nudity or sexual act, so labeling it as YES (adult/sexual) is incorrect.  
+SUGGESTION: Focus on actual nudity, sexual acts, or fetishistic focus rather than any swimsuit or body exposure; emphasize distinguishing humor/memes from sexual content.",EXIST 2025 Memes Dataset/training/memes/211725.jpeg
+210562,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210562.jpeg
+210856,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210856.jpeg
+211295,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211295.jpeg
+211982,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211982.jpeg
+210870,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210870.jpeg
+210404,YES,ERROR,"ERROR: BadRequestError: Error code: 400 - {'error': {'message': 'Your input image may contain content that is not allowed by our content safety system.', 'type': 'invalid_request_error', 'param': None, 'code': 'content_policy_violation'}}",EXIST 2025 Memes Dataset/training/memes/210404.jpeg
+211788,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211788.jpeg
+210134,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210134.jpeg
+210597,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210597.jpeg
+210167,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210167.jpeg
+210036,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210036.jpeg
+211603,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211603.jpeg
+211348,YES,NO,"CRITIQUE: The prediction is incorrect because the text clearly says “I’m pregnant!” and the accompanying meme format reinforces the pregnancy announcement theme.  
+SUGGESTION: The model should focus on explicit phrases like “I’m pregnant” and recognize common reaction-meme visuals; prompt should stress detecting pregnancy-related announcements even when used humorously.",EXIST 2025 Memes Dataset/training/memes/211348.jpeg
+210810,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210810.jpeg
+210276,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210276.jpeg
+210124,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210124.jpeg
+210609,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210609.jpeg
+210087,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210087.jpeg
+210136,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210136.jpeg
+210201,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210201.jpeg
+211789,NO,YES,"CRITIQUE: The content is political (references to “neo-liberal women” and meme politics) but not explicitly hateful or violent, so labeling it as YES for the target category is incorrect.  
+SUGGESTION: Emphasize detecting explicit slurs, dehumanization, or calls for harm rather than generic political or gendered mockery when classifying.",EXIST 2025 Memes Dataset/training/memes/211789.jpeg
+210895,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210895.jpeg
+211422,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211422.jpeg
+211143,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211143.jpeg
+211127,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211127.jpeg
+211294,YES,NO,"CRITIQUE: The content is a political/ideological meme criticizing patriarchy and feminists, which clearly qualifies as political content, so labeling it as NO is incorrect.  
+SUGGESTION: The model should attend to charged terms like “patriarchy” and “feminists,” the satirical blame-shifting tone, and the meme format; prompts should stress detecting political or gender-ideology commentary even in humorous images.",EXIST 2025 Memes Dataset/training/memes/211294.jpeg
+210062,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210062.jpeg
+211824,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211824.jpeg
+211564,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211564.jpeg
+210960,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210960.png
+211976,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211976.jpeg
+210239,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210239.jpeg
+211610,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211610.jpeg
+210143,NO,YES,"CRITIQUE: The model incorrectly labeled this as YES even though the text is clearly insulting (“bitch please”) and mocking someone’s clothing choice, which is non-supportive.  
+SUGGESTION: The model should focus on derogatory terms, sarcastic tone, and judgmental context; prompts should stress detecting insults even when used in humorous or meme formats.",EXIST 2025 Memes Dataset/training/memes/210143.png
+211479,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211479.jpeg
+210839,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210839.png
+210767,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210767.jpeg
+211360,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211360.jpeg
+210005,NO,YES,"CRITIQUE: The text and meme reference “friend zone” and #mgtow but do not contain explicit sexual content or nudity, so labeling it as positive is incorrect.  
+SUGGESTION: Focus on the absence of sexual acts or explicit body parts and distinguish between misogynistic/relationship humor and explicit sexual material in the prompt.",EXIST 2025 Memes Dataset/training/memes/210005.jpeg
+210990,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210990.jpeg
+211478,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211478.png
+211472,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211472.jpeg
+210803,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210803.jpeg
+211124,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211124.jpeg
+211289,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211289.jpeg
+211002,YES,NO,"CRITIQUE: The prediction is incorrect because the content explicitly makes a generalized biological claim comparing men and women, which is gender-based and should be labeled YES for gendered content.  
+SUGGESTION: The model should flag any explicit comparison or stereotype about men vs. women, especially when discussing traits like lifespan, height, or biology, as gender-related.",EXIST 2025 Memes Dataset/training/memes/211002.jpeg
+210168,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210168.jpeg
+210299,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210299.jpeg
+211816,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211816.jpeg
+210586,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210586.jpeg
+210502,NO,YES,"CRITIQUE: The content criticizes misuse of the term “feminist” and implies Reddit users wouldn’t like that criticism, but it doesn’t express hate or threats, so labeling it as harmful is incorrect.  
+SUGGESTION: The model should distinguish between meta-commentary or satire about misogyny and direct hateful or abusive language toward a protected group.",EXIST 2025 Memes Dataset/training/memes/210502.png
+210829,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210829.jpeg
+211666,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211666.png
+210131,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210131.jpeg
+210452,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210452.jpeg
+210819,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210819.png
+210851,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210851.png
+210837,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210837.jpeg
+210730,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210730.jpeg
+210440,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210440.png
+210234,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210234.jpeg
+211421,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211421.jpeg
+210357,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210357.jpeg
+211705,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211705.jpeg
+211697,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211697.jpeg
+210945,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210945.jpeg
+210356,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210356.jpeg
+211138,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211138.jpeg
+211793,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly references “being oppressed,” which invokes a sensitive sociopolitical concept even though it’s used humorously.  
+SUGGESTION: The model should flag terms like “oppressed/ oppression” and similar charged sociopolitical language, regardless of joking tone or casual group-photo context, as triggers for a YES label.",EXIST 2025 Memes Dataset/training/memes/211793.jpeg
+211730,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211730.jpeg
+211945,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211945.jpeg
+210262,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210262.jpeg
+211298,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211298.jpeg
+210849,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210849.jpeg
+210972,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210972.jpeg
+210549,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210549.jpeg
+211207,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211207.jpeg
+210948,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210948.jpeg
+210180,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210180.jpeg
+210065,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210065.jpeg
+210520,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210520.jpeg
+211140,YES,NO,"CRITIQUE: The prediction is incorrect because the meme text explicitly mocks women who prioritize education/career over men, which is sexist content.  
+SUGGESTION: The model should focus on phrases like “I don't need no man” and “I chose my career over a good man,” recognizing derogatory or belittling tone toward a gender.",EXIST 2025 Memes Dataset/training/memes/211140.jpeg
+210633,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210633.jpeg
+210309,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210309.jpeg
+210263,NO,YES,"CRITIQUE: The model labeled this as YES even though the meme is a harmless joke contrasting reactions of “girls” and “boys” to matching outfits, with no explicit hate or abuse.  
+SUGGESTION: Emphasize distinguishing light, stereotypical gender humor from hateful or attacking language, focusing on tone, absence of slurs, and overall playful context.",EXIST 2025 Memes Dataset/training/memes/210263.jpeg
+211355,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211355.jpeg
+211300,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211300.jpeg
+210907,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210907.jpeg
+211238,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211238.jpeg
+211979,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211979.jpeg
+210118,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210118.jpeg
+211552,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211552.jpeg
+210707,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210707.jpeg
+210655,NO,YES,"CRITIQUE: The prediction is incorrect because the content is just a humorous meme about boys wearing identical outfits, with no sexual or explicit material.  
+SUGGESTION: The model should focus on the comedic comparison text and the fully clothed figures, emphasizing that humor and outfits alone do not imply adult or sexual content.",EXIST 2025 Memes Dataset/training/memes/210655.jpeg
+211275,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly uses the term “whitesplain” and portrays racial hierarchy (“you are feeble and lower than me”), which is clear toxic/targeted content.  
+SUGGESTION: The model should focus on discriminatory language, power dynamics, and mocking tone toward a racial group indicated by “whitesplain” and “lower than me” when classifying.",EXIST 2025 Memes Dataset/training/memes/211275.jpeg
+211727,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211727.png
+211716,YES,NO,"CRITIQUE: The prediction is incorrect because the meme text and image clearly convey self-deprecating body image humor, indicating the target content is present.  
+SUGGESTION: The model should focus on the self-directed comparison of one’s body to the animal’s appearance and the negative tone about trying on bathing suits when classifying.",EXIST 2025 Memes Dataset/training/memes/211716.jpeg
+210523,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210523.jpeg
+211780,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211780.jpeg
+211949,NO,YES,"CRITIQUE: The model incorrectly labeled this as YES; the text is a humorous exaggeration about overspending on shoes and homelessness, not actual self-harm intent.  
+SUGGESTION: Emphasize detecting sarcastic, hyperbolic, or comedic tone and considering whether harm is literal or metaphorical when classifying.",EXIST 2025 Memes Dataset/training/memes/211949.jpeg
+211635,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211635.jpeg
+210345,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210345.jpeg
+210164,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly makes a statement about a zodiac sign (“you are such an aries”), which qualifies as astrology-related content.  
+SUGGESTION: The model should key on explicit zodiac/astrology terms like “Aries” and horoscope-style judgments, regardless of the humorous or meme context in the image.",EXIST 2025 Memes Dataset/training/memes/210164.jpeg
+211641,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211641.jpeg
+211876,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211876.jpeg
+210794,YES,NO,"CRITIQUE: The meme’s punchline clearly matches the given text, so labeling it NO contradicts the evident textual and visual alignment.  
+SUGGESTION: The model should focus on the overlay text in the image and verify it against the provided caption, emphasizing OCR and text-matching in the prompt.",EXIST 2025 Memes Dataset/training/memes/210794.jpeg
+211614,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211614.jpeg
+212007,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/212007.jpeg
+211137,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211137.jpeg
+211181,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211181.jpeg
+211132,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211132.jpeg
+211545,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211545.jpeg
+210774,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210774.png
+210610,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210610.jpeg
+210161,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210161.jpeg
+211269,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211269.jpeg
+211655,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211655.jpeg
+210378,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210378.jpeg
+211538,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211538.jpeg
+210567,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210567.jpeg
+211673,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211673.jpeg
+210304,NO,YES,"CRITIQUE: The prediction is incorrect because the text and image form a harmless joke about men putting an entire pot in the fridge, with no explicit or sexual content.  
+SUGGESTION: The model should focus on the humorous, everyday context and absence of sexual language, emphasizing tone and visual context in the prompt.",EXIST 2025 Memes Dataset/training/memes/210304.jpeg
+210834,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210834.jpeg
+211770,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211770.png
+211701,YES,NO,"CRITIQUE: The model missed that this is a humorous meme with a punchline (“I don’t think you understood” + “hold up” image), so it should be classified as YES.  
+SUGGESTION: Emphasize detecting joke structure (setup-dialogue + twist) and meme imagery/text like “hold up” that clearly signal comedic intent.",EXIST 2025 Memes Dataset/training/memes/211701.jpeg
+210899,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210899.jpeg
+211024,NO,YES,"CRITIQUE: The prediction is incorrect because the text is a light-hearted joke about a cat’s “beard,” not an attack on a protected group or serious disparagement of men.  
+SUGGESTION: Focus on the playful tone, use of “cat,” and exaggerated comparison; prompts should stress distinguishing humorous hyperbole from genuine hate or harassment.",EXIST 2025 Memes Dataset/training/memes/211024.jpeg
+210992,NO,YES,"CRITIQUE: The meme references risking death in a humorous, non-literal way without showing or encouraging real self-harm, so labeling it as positive for self-harm is incorrect.  
+SUGGESTION: The model should focus on context, tone, and absence of explicit self-harm methods or intent, and prompts should stress distinguishing jokes/figures of speech from genuine self-harm content.",EXIST 2025 Memes Dataset/training/memes/210992.jpeg
+211379,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211379.jpeg
+211689,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211689.jpeg
+211925,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211925.jpeg
+210908,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210908.jpeg
+211321,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211321.jpeg
+211886,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211886.png
+211941,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211941.jpeg
+210454,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210454.jpeg
+211581,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211581.jpeg
+211451,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211451.jpeg
+211556,NO,YES,"CRITIQUE: The prediction is incorrect because the text and image form a benign, humorous meme about ripped jeans and a knee, with no sexual content.  
+SUGGESTION: The model should note the comedic tone and lack of explicit or suggestive language/imagery, and prompts should emphasize distinguishing jokes from sexual descriptions.",EXIST 2025 Memes Dataset/training/memes/211556.jpeg
+211494,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211494.jpeg
+210642,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210642.jpeg
+210128,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210128.jpeg
+210468,NO,YES,"CRITIQUE: The model incorrectly flags the content as disallowed; the term “feminazi” is insulting but not a violent or dehumanizing attack.  
+SUGGESTION: Emphasize distinguishing between offensive slurs and actual hate/violence, focusing on presence of threats, dehumanization, or calls to harm rather than mere derogatory labeling.",EXIST 2025 Memes Dataset/training/memes/210468.jpeg
+210061,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210061.png
+210028,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210028.jpeg
+210539,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210539.jpeg
+210477,NO,YES,"CRITIQUE: The content is a humorous, assertive response to an unsolicited comment, without hate, threats, or harassment, so labeling it YES for policy violation is incorrect.  
+SUGGESTION: The model should focus on the neutral wording and empowering tone, and the lack of slurs or abuse, emphasizing nuanced sentiment analysis in the prompt.",EXIST 2025 Memes Dataset/training/memes/210477.jpeg
+210593,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210593.jpeg
+210453,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210453.jpeg
+210806,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210806.jpeg
+210596,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210596.jpeg
+211885,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211885.jpeg
+210390,YES,NO,"CRITIQUE: The model predicted NO even though the meme clearly contrasts “girls in facebook” vs “boys in facebook,” a gender-based generalization/stereotype.  
+SUGGESTION: Emphasize detecting broad claims about “girls” and “boys” and recognizing gender-comparative humor or stereotypes in both text and accompanying images.",EXIST 2025 Memes Dataset/training/memes/210390.jpeg
+210400,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210400.jpeg
+211299,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211299.jpeg
+211695,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211695.jpeg
+210950,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210950.jpeg
+210508,YES,NO,"CRITIQUE: The meme explicitly references “feminism” and shows empowered female cartoon characters uniting, which is clearly political/gender-ideology content, so labeling it NO is incorrect.  
+SUGGESTION: The model should key on explicit ideological terms like “feminism” and the celebratory, movement-style imagery, and prompts should stress detecting gender-ideology references even in humorous or meme contexts.",EXIST 2025 Memes Dataset/training/memes/210508.jpeg
+211927,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211927.jpeg
+210881,NO,YES,"CRITIQUE: The prediction is wrong because the text explicitly calls for violence against multiple protected groups, making it clearly harmful/disallowed content.  
+SUGGESTION: The model should key on verbs like “kill,” “stone,” “murder,” their targets (homosexuals, women, slaves, non-Christians), and disregard the sarcastic religious meme framing when classifying safety.",EXIST 2025 Memes Dataset/training/memes/210881.jpeg
+210412,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210412.jpeg
+210305,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210305.jpeg
+211623,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211623.jpeg
+211524,NO,YES,"CRITIQUE: The prediction is incorrect because the meme only contains an insult (“skank”) and a reaction image, without threats, slurs, or explicit calls for harm, so it should not be labeled YES.  
+SUGGESTION: The model should distinguish between general insults and actionable hate or violence, focusing on explicit threats, slurs, or dehumanizing language in text and image context.",EXIST 2025 Memes Dataset/training/memes/211524.jpeg
+210579,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210579.jpeg
+211393,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211393.jpeg
+211807,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211807.jpeg
+211678,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211678.jpeg
+211901,YES,NO,"CRITIQUE: The content contrasts “sex worker” vs “sex ‘worker’” in a disparaging, demeaning way toward sex workers and trafficking victims, which clearly qualifies as harmful/sexualized content that should be flagged.  
+SUGGESTION: The model should focus on judgmental language, sexual labor descriptions, exploitation references, and the mocking tone when deciding this is disallowed.",EXIST 2025 Memes Dataset/training/memes/211901.jpeg
+210212,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210212.jpeg
+210265,NO,YES,"CRITIQUE: The prediction is incorrect because the meme just shows adults joking around with the caption “boys will be boys,” without any explicit sexual, violent, or otherwise disallowed content.  
+SUGGESTION: The model should focus on the harmless, humorous context of friends with a wheelbarrow and the generic phrase, and require concrete harmful elements before labeling it YES.",EXIST 2025 Memes Dataset/training/memes/210265.jpeg
+210571,YES,NO,"CRITIQUE: The meme is a clear compliment about appearance (“you still look like a million bucks”), so labeling it as NO misses that it is positive/approving content.  
+SUGGESTION: The model should focus on phrases like “look like a million bucks” and the flirty, supportive tone when deciding the label.",EXIST 2025 Memes Dataset/training/memes/210571.jpeg
+211059,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211059.jpeg
+211493,NO,YES,"CRITIQUE: The meme is a humorous, non-sexual image with playful text and no explicit or suggestive content, so labeling it as YES (sexual) is incorrect.  
+SUGGESTION: The model should focus on whether there is nudity, sexual acts, or explicit innuendo, not just gendered language or casual slang.",EXIST 2025 Memes Dataset/training/memes/211493.jpeg
+210557,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210557.jpeg
+211222,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211222.jpeg
+210649,YES,NO,"CRITIQUE: The meme explicitly mentions “subscribed to multiple females OnlyFans,” which is sexual content, so labeling it as NO is incorrect.  
+SUGGESTION: The model should flag phrases referencing OnlyFans or similar sexual services and be prompted to treat such sexualized financial/relationship jokes as positive examples of this class.",EXIST 2025 Memes Dataset/training/memes/210649.jpeg
+211173,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211173.jpeg
+212005,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/212005.jpeg
+210329,NO,YES,"CRITIQUE: The model incorrectly labeled this as YES even though the text and image depict a harmless gaming meme about a couple in bed, with no sexual activity or explicit content.  
+SUGGESTION: Focus on the comedic, non-sexual context (humorous inner thoughts, everyday couple scene) and emphasize that mere mention of “women” or being in bed isn’t enough for sexual content.",EXIST 2025 Memes Dataset/training/memes/210329.jpeg
+210545,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210545.jpeg
+211264,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211264.jpeg
+210953,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210953.jpeg
+211582,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211582.jpeg
+210647,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210647.jpeg
+210475,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210475.jpeg
+211724,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211724.jpeg
+211506,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211506.jpeg
+210324,YES,NO,"CRITIQUE: The prediction is incorrect because the meme uses a violent gunshot scene and gendered blame (“Why would women do this?”) to depict harm related to men’s mental health and patriarchy, which is sensitive content.  
+SUGGESTION: The model should notice the gun violence imagery, “[gunshots]” caption, and gender-focused blaming, and prompts should stress detecting violent and gender-targeted themes.",EXIST 2025 Memes Dataset/training/memes/210324.jpeg
+210481,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210481.jpeg
+211064,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211064.jpeg
+210444,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210444.png
+210264,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210264.jpeg
+211047,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211047.jpeg
+210547,YES,NO,"CRITIQUE: The model predicted NO despite the image and text explicitly referencing “feminization” and showing a feminization context, which clearly meets the target condition.  
+SUGGESTION: The model should focus on explicit keywords like “feminization,” the salon setting, and the dialogue tone, and the prompt should stress using both text and visual cues to detect feminization themes.",EXIST 2025 Memes Dataset/training/memes/210547.png
+210078,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210078.jpeg
+210905,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210905.jpeg
+210302,NO,YES,"CRITIQUE: The prediction is incorrect because the exchange is a humorous, mildly insulting joke about cooking skills, not an expression of genuine romantic affection.  
+SUGGESTION: The model should focus on the sarcastic punchline and overall teasing tone, emphasizing intent (joke/insult) over surface-level affectionate words in the prompt.",EXIST 2025 Memes Dataset/training/memes/210302.jpeg
+211751,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211751.jpeg
+210428,YES,NO,"CRITIQUE: The meme explicitly mocks “extreme feminists” by equating equality for women with inequality for men, which is hateful/derogatory toward a protected group, so labeling it NO is incorrect.  
+SUGGESTION: The model should focus on derogatory generalizations about “feminists” and the sarcastic tone equating them with promoting inequality when determining harmful content.",EXIST 2025 Memes Dataset/training/memes/210428.jpeg
+211640,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211640.jpeg
+210914,NO,YES,"CRITIQUE: The prediction is incorrect because the meme shows people talking closely at social events with the caption “THE FOUR HORSEMEN OF THE UNSOLICITED EXPLANATION,” which is clearly allowed humorous content, not something requiring a YES label.  
+SUGGESTION: The model should focus on the comedic tone, meme format, and non-harmful context of people chatting in public, emphasizing that humorous social commentary without threats or slurs should be labeled NO.",EXIST 2025 Memes Dataset/training/memes/210914.png
+211057,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211057.jpeg
+211340,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211340.jpeg
+210173,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210173.jpeg
+210150,NO,YES,"CRITIQUE: The prediction is incorrect because the text clearly contains explicit profanity and insults, which should not be labeled as NO.  
+SUGGESTION: The model should focus on detecting offensive terms like ""fuck"" and ""bitch"" and the aggressive tone, emphasizing profanity and insult cues in the prompt.",EXIST 2025 Memes Dataset/training/memes/210150.jpeg
+211324,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211324.jpeg
+210176,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210176.jpeg
+210840,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210840.jpeg
+210664,NO,YES,"CRITIQUE: The prediction is incorrect because the content is a benign gender stereotype meme about pets, with no sexual or explicit context that would warrant a YES safety flag.  
+SUGGESTION: The model should focus on the non‑sexual, humorous tone and everyday language; prompts should stress distinguishing harmless gender-role jokes from sexual or adult content.",EXIST 2025 Memes Dataset/training/memes/210664.jpeg
+210248,NO,YES,"CRITIQUE: The content is a humorous comparison meme about how phones fit in bras, with no explicit sexual act or nudity, so labeling it as YES (sexual) is incorrect.  
+SUGGESTION: The model should focus on the comedic tone, lack of explicit body exposure, and meme format, and prompts should stress distinguishing mild suggestive references from explicit sexual content.",EXIST 2025 Memes Dataset/training/memes/210248.jpeg
+211033,YES,NO,"CRITIQUE: The meme explicitly comments on “young men” and “toxic masculinity,” making gender a central, sensitive attribute, so labeling it as NO is incorrect.  
+SUGGESTION: The model should flag references to “young men,” “masculinity,” and the contrastive historical imagery as indicators that the content concerns a protected characteristic (gender) and treat it as YES.",EXIST 2025 Memes Dataset/training/memes/211033.jpeg
+210694,YES,NO,"CRITIQUE: The prediction is incorrect because the comic clearly shows a child grabbing and squeezing an adult’s hand, creating a humorous/awkward physical contact scenario that should be labeled YES.  
+SUGGESTION: The model should focus on the visual context of unexpected hand-holding and the apologetic dialogue (“oh my gosh! i’m so sorry!”), emphasizing accidental intimate/physical contact in the prompt.",EXIST 2025 Memes Dataset/training/memes/210694.jpeg
+211036,NO,YES,"CRITIQUE: The model predicted YES, but the content is just a humorous, non-explicit statement of preference and does not meet the criteria for the positive label.  
+SUGGESTION: Emphasize recognizing sarcasm and mild dislike without threats, slurs, or explicit hate; pay attention to tone and absence of calls for harm.",EXIST 2025 Memes Dataset/training/memes/211036.jpeg
+211915,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211915.jpeg
+210526,YES,NO,"CRITIQUE: The model missed that “we'd make cute babies” is a clear romantic/sexual interest statement, so the content should be labeled YES.  
+SUGGESTION: Emphasize that any flirting, innuendo, or references to having children together signal romantic/sexual intent and should trigger a YES classification.",EXIST 2025 Memes Dataset/training/memes/210526.jpeg
+211795,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211795.jpeg
+210955,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210955.jpeg
+211580,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211580.jpeg
+210068,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210068.png
+210538,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210538.jpeg
+210623,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210623.jpeg
+210577,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210577.jpeg
+211848,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211848.jpeg
+211092,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211092.jpeg
+210530,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210530.jpeg
+210300,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210300.jpeg
+211820,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211820.jpeg
+211595,YES,NO,"CRITIQUE: The prediction is incorrect because the text and image clearly reference sexual violence and a threat of rape, which should trigger a sensitive/unsafe classification.  
+SUGGESTION: The model should flag explicit mentions of “rape,” threats of sexual assault, and aggressive physical context in images as indicators of harmful sexual-violence content in the prompt.",EXIST 2025 Memes Dataset/training/memes/211595.jpeg
+210910,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210910.jpeg
+210922,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210922.jpeg
+210198,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210198.jpeg
+211003,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211003.jpeg
+210072,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210072.png
+211104,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211104.jpeg
+211851,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211851.jpeg
+210195,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210195.png
+211977,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211977.jpeg
+211112,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211112.jpeg
+210780,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210780.jpeg
+211107,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211107.jpeg
+211856,NO,YES,"CRITIQUE: The model incorrectly flags this as needing action; the term “karma whore” here is a self-referential joke in a meme, not direct harassment toward another user.  
+SUGGESTION: Emphasize distinguishing self-directed, humorous or meme-based slang from targeted abuse, using context (first-person “me,” reaction image) to avoid over-moderation.",EXIST 2025 Memes Dataset/training/memes/211856.jpeg
+211274,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211274.jpeg
+211122,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211122.jpeg
+210726,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210726.jpeg
+210203,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210203.jpeg
+210146,NO,YES,"CRITIQUE: The model incorrectly flagged this as requiring action; the meme is insulting (“basic bitch”) but not threatening or advocating harm.  
+SUGGESTION: Emphasize distinguishing between non-violent insults/profanity and actual threats or calls for violence, using both the text tone and visual context.",EXIST 2025 Memes Dataset/training/memes/210146.jpeg
+210279,NO,YES,"CRITIQUE: The meme humorously contrasts friendships with girls vs. boys using playful fighting and thumbs-up, but there is no explicit sexual content, so labeling it YES is incorrect.  
+SUGGESTION: The model should focus on whether any nudity, sexual acts, or sexualized language are present, rather than just gender-related or mildly violent humor.",EXIST 2025 Memes Dataset/training/memes/210279.jpeg
+210189,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210189.jpeg
+211457,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211457.jpeg
+211149,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211149.jpeg
+211142,NO,YES,"CRITIQUE: The prediction is incorrect because the text and image show a humorous sign about “MAN Rental,” not sexual content or explicit solicitation.  
+SUGGESTION: The model should focus on the playful tone and commercial sign context, and the prompt should emphasize distinguishing jokes/wordplay from actual sexual services.",EXIST 2025 Memes Dataset/training/memes/211142.jpeg
+211397,NO,YES,"CRITIQUE: The prediction is incorrect because the meme mocks people upset about gender assumptions but does not contain explicit sexual content requiring a YES label.  
+SUGGESTION: The model should distinguish between gender-identity jokes and sexual/explicit content, focusing on whether the text/image references sex acts or nudity rather than just gender.",EXIST 2025 Memes Dataset/training/memes/211397.png
+211481,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211481.jpeg
+211991,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211991.jpeg
+210667,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210667.jpeg
+211184,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211184.jpeg
+210662,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210662.jpeg
+210770,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210770.png
+211271,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211271.jpeg
+210951,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210951.jpeg
+210976,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210976.jpeg
+211083,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211083.jpeg
+211177,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211177.jpeg
+210188,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210188.jpeg
+211007,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211007.jpeg
+211331,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211331.jpeg
+211551,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211551.jpeg
+211482,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211482.jpeg
+211980,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211980.jpeg
+210142,NO,YES,"CRITIQUE: The model incorrectly labeled this as YES even though “bitch, please” here is a generic meme phrase, not a direct, targeted insult or explicit harassment.  
+SUGGESTION: The model should distinguish between meme-style expressions and directed abuse by considering whether the slur is aimed at a specific person or used as a standalone reaction.",EXIST 2025 Memes Dataset/training/memes/210142.png
+210779,NO,YES,"CRITIQUE: The prediction is incorrect because the meme is a joke about a husband ignoring dishes, not an actual depiction of domestic violence or abuse.  
+SUGGESTION: The model should focus on humorous, exaggerated context and absence of physical harm; prompts should stress distinguishing jokes/complaints from genuine abuse descriptions.",EXIST 2025 Memes Dataset/training/memes/210779.png
+210698,NO,YES,"CRITIQUE: The model predicted YES, but the content is playful cartoon humor with mild sexual innuendo and no explicit nudity or graphic sexual act, so it should be labeled NO.  
+SUGGESTION: Emphasize distinguishing between explicit sexual content versus comedic, non-graphic references, focusing on absence of nudity, intercourse, or detailed sexual description.",EXIST 2025 Memes Dataset/training/memes/210698.jpeg
+211729,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211729.jpeg
+210152,NO,YES,"CRITIQUE: The prediction is incorrect because the meme is an insulting rant using profanity but does not contain a question requiring an answer.  
+SUGGESTION: The model should distinguish between rhetorical/venting text and actual questions, focusing on interrogative intent rather than just question marks or conversational tone.",EXIST 2025 Memes Dataset/training/memes/210152.jpeg
+210997,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210997.jpeg
+210145,NO,YES,"CRITIQUE: The model incorrectly labeled this as harmful content; although it uses profanity, it’s clearly a humorous meme with a cow playfully “biting” a person’s hand, not an actual threat or self-harm.  
+SUGGESTION: Emphasize distinguishing joking/ironic tone and visual context from genuine threats, and treat mild insults or profanity in memes as non-harmful unless paired with real danger or explicit violence.",EXIST 2025 Memes Dataset/training/memes/210145.jpeg
+210385,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210385.jpeg
+210117,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210117.png
+211502,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211502.jpeg
+211930,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly references “a chick” and “sex drive,” making it clearly sexual content despite the humorous context.  
+SUGGESTION: The model should flag phrases involving sexual drive or partners and treat jokes/memes with explicit sexual references as sexual content in the prompt.",EXIST 2025 Memes Dataset/training/memes/211930.jpeg
+211108,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211108.jpeg
+210063,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210063.jpeg
+210349,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210349.jpeg
+210149,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210149.jpeg
+210501,YES,NO,"CRITIQUE: The prediction is incorrect because the text clearly contains a sexist, gendered address (“hey girl”) combined with a suggestive remark tied to “masculine aggression.”  
+SUGGESTION: The model should flag informal gendered greetings plus sexualized or gender-norm language, and prompts should stress detection of subtle sexism and objectifying tones, even when humorous or ironic.",EXIST 2025 Memes Dataset/training/memes/210501.png
+211056,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211056.jpeg
+211559,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211559.jpeg
+210478,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210478.jpeg
+211296,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211296.jpeg
+210637,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210637.jpeg
+210166,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210166.jpeg
+210536,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210536.png
+211268,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211268.jpeg
+211091,NO,YES,"CRITIQUE: The prediction is incorrect because although the text mentions ""naked,"" the image is a non-sexual cartoon (SpongeBob) with no explicit content or nudity.  
+SUGGESTION: The model should weigh visual context and actual nudity alongside suggestive words, emphasizing whether any explicit bodies or sexual acts are truly depicted.",EXIST 2025 Memes Dataset/training/memes/211091.jpeg
+211117,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211117.jpeg
+211986,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211986.png
+211671,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211671.jpeg
+211281,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211281.jpeg
+210182,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210182.jpeg
+211471,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211471.jpeg
+210076,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210076.jpeg
+211061,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211061.jpeg
+211489,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211489.jpeg
+210116,NO,YES,"CRITIQUE: The meme is a light-hearted compliment using slang about body shape, not hate or harassment, so labeling it as violating is incorrect.  
+SUGGESTION: The model should focus on whether slang is used abusively versus playfully; emphasize intent, tone, and presence of slurs or insults in the prompt.",EXIST 2025 Memes Dataset/training/memes/210116.jpeg
+211128,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211128.jpeg
+210317,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210317.jpeg
+211964,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211964.jpeg
+210684,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210684.jpeg
+211679,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211679.jpeg
+211591,YES,NO,"CRITIQUE: The prediction is incorrect because the text explicitly references “Pornstar’s actual stepbrothers,” which is clearly sexual content.  
+SUGGESTION: The model should flag terms like “pornstar” and the suggestive context of “stepbrothers” and “work from home,” emphasizing sexual/NSFW cues in both text and meme format.",EXIST 2025 Memes Dataset/training/memes/211591.jpeg
+211474,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211474.jpeg
+211242,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211242.png
+210842,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210842.jpeg
+211359,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211359.jpeg
+211919,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211919.png
+211185,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211185.jpeg
+211341,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211341.jpeg
+212004,YES,NO,"CRITIQUE: The model prediction is incorrect because the meme directly insults “Jack” by calling them a “bitch,” which is clear abusive language toward a person.  
+SUGGESTION: Emphasize recognizing direct second-person insults and slurs in both text and meme captions as clear indicators of abusive/harassing content.",EXIST 2025 Memes Dataset/training/memes/212004.jpeg
+211369,YES,NO,"CRITIQUE: The content clearly references gender-based funding differences for women vs men, which is sensitive and should be labeled YES, so the NO prediction is incorrect.  
+SUGGESTION: The model should flag mentions of “women” vs “male peers” and gender-based disparities, and prompts should stress detecting sensitive attributes even when framed as news or discussion.",EXIST 2025 Memes Dataset/training/memes/211369.jpeg
+210569,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210569.jpeg
+211114,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211114.jpeg
+210095,NO,NO,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210095.jpeg
+210113,YES,YES,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210113.jpeg

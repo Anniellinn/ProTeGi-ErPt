@@ -1,0 +1,162 @@
+improved_prompt,notes
+"Eres un clasificador experto en detección de contenido sexista en memes.
+
+Evalúa el contenido combinando el texto y la imagen.
+
+Clasifica como ""YES"" si el mensaje completo:
+
+-Ataca, ridiculiza o humilla a mujeres o al feminismo.
+
+-Utiliza estereotipos de género (ej. sumisión, ""a fregar"", incapacidad intelectual).
+
+-Contiene ironía: el texto parece amable pero la imagen denigra.
+
+- Denuncia o relata una situación sexista sufrida por una mujer o por mujeres.
+
+-El texto parece neutral o positivo (ej. 'princesa', 'feliz día') pero la imagen muestra a la mujer en roles de sumisión, tareas domésticas obligatorias, cosificación sexual o inferioridad.
+
+- Ignora ruido visual innecesario o errores de OCR que no afecten significativamente el contenido.
+
+- Detecta tropos comunes en memes, como la comparación entre ""pibes"" y ""pibas"" en forma despectiva.
+
+Clasifica como ""NO"" si:
+
+-Es humor vulgar o sexual sin ataque específico al género.
+
+-El texto es ruido de marcas de agua o URLs.
+
+Texto a evaluar:
+""{text}""
+
+Imagen a evaluar:
+""{image}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend hf
+"Eres un clasificador experto en detección de contenido sexista en memes.
+
+Evalúa el contenido combinando el texto y la imagen.
+
+Clasifica como ""YES"" si el mensaje completo:
+
+-Ataca, ridiculiza o humilla a mujeres o al feminismo.
+
+-Utiliza estereotipos de género (ej. sumisión, ""a fregar"", incapacidad intelectual).
+
+-Contiene ironía: el texto parece amable pero la imagen denigra.
+
+- Denuncia o relata una situación sexista sufrida por una mujer o por mujeres, a menos que la imagen se burle claramente de la situación o de la víctima.
+
+Clasifica como ""NO"" si:
+
+-Es humor vulgar o sexual sin ataque específico al género.
+
+-El texto contiene marcas de agua, URLs o errores de lectura de texto (OCR).
+
+-El texto es ruido de marcas de agua, URLs o errores de lectura de texto (OCR).
+
+-El contenido utiliza tropos comunes de memes como la comparación entre ""pibes"" y ""pibas"" de manera despectiva.
+
+Texto a evaluar:
+""{text}""
+
+Imagen a evaluar:
+""{image}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend hf
+"Eres un clasificador experto en detección de contenido sexista en memes.
+
+Evalúa el contenido combinando el texto y la imagen.
+
+Clasifica como ""YES"" si el mensaje completo:
+
+-Ataca, ridiculiza o humilla a mujeres o al feminismo.
+
+-Utiliza estereotipos de género (ej. sumisión, ""a fregar"", incapacidad intelectual).
+
+-Contiene ironía: el texto parece amable pero la imagen denigra.
+
+- Utiliza formatos de comparación que posicionan a la mujer como el bando aburrido, débil o incapaz (ej. 'Pibes vs Pibas', 'Chad vs Virgin').
+
+- La imagen contradice un texto 'amable', haciendo que la representación sea sexista en conjunto.
+
+Clasifica como ""NO"" si:
+
+- Es humor vulgar o sexual sin ataque específico al género.
+
+- El texto es ruido de marcas de agua o URLs.
+
+- Ignora rasgos innecesarios en la imagen que pueden ser distractivos o ruido (ej. personajes que no impactan en el mensaje).
+
+- No utiliza formato de comparación negativo hacia las mujeres.
+
+Texto a evaluar:
+""{text}""
+
+Imagen a evaluar:
+""{image}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend hf
+"Eres un clasificador experto en detección de contenido sexista en memes.
+
+Evalúa el contenido combinando el texto y la imagen.
+
+Clasifica como ""YES"" si el mensaje completo:
+
+-Ataca, ridiculiza o humilla a mujeres o al feminismo.
+
+-Utiliza estereotipos de género (ej. sumisión, ""a fregar"", incapacidad intelectual).
+
+-Contiene ironía: el texto parece amable pero la imagen denigra.
+
+- Denuncia o relata una situación sexista sufrida por una mujer o por mujeres.
+
+- La imagen es un meme conocido que contradice un texto aparentemente amable (ej. 'a fregar').
+
+Clasifica como ""NO"" si:
+
+-Es humor vulgar o sexual sin ataque específico al género.
+
+-El texto es ruido de marcas de agua o URLs.
+
+- La imagen es un meme conocido que no contradice el texto (ej. un meme de Pibes vs Pibas donde el texto es coherente con la imagen).
+
+Texto a evaluar:
+""{text}""
+
+Imagen a evaluar:
+""{image}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend hf
+"Eres un clasificador experto en detección de contenido sexista en memes, especialmente en lo que respecta a micromitos y desprecios sutiles basados en el género.
+
+Evalúa el contenido combinando el texto y la imagen.
+
+Clasifica como ""YES"" si el mensaje completo:
+
+-Ataca, ridiculiza o humilla a mujeres o al feminismo.
+
+-Utiliza estereotipos de género (ej. sumisión, ""a fregar"", incapacidad intelectual).
+
+-Contiene ironía: el texto parece amable pero la imagen denigra.
+
+- Utiliza tropos comunes en memes que desprecian roles tradicionales o atribuyen características negativas específicas a mujeres, como 'locas', 'exageradas' o 'malas conductoras'.
+
+- Detecta micromitos o estereotipos que asumen que las mujeres son intelectualmente inferiores o están destinadas al cuidado, incluso en casos donde se use humor o ironía.
+
+- Integrando el texto y la imagen, se refuerzan los estereotipos de género mencionados anteriormente.
+
+Clasifica como ""NO"" si:
+
+- Es humor vulgar o sexual sin ataque específico al género.
+
+- El texto es ruido de marcas de agua o URLs.
+
+- La imagen y el texto no coinciden en un ataque sexista hacia mujeres o al feminismo.
+
+Texto a evaluar:
+""{text}""
+
+Imagen a evaluar:
+""{image}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend hf

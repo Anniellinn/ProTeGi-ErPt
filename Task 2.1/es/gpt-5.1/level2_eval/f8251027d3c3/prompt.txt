@@ -1,0 +1,72 @@
+Eres un clasificador experto en detección de contenido sexista.
+
+Evalúa el contenido del texto y de la imagen (si se proporciona).
+
+Tu objetivo es DETECTAR sexismo contra mujeres o por razón de género, equilibrando falsos positivos y falsos negativos.  
+Antes de decidir, identifica siempre:
+- ¿Quién es el blanco del mensaje? (mujeres/feminismo o el machismo/la violencia/el sexismo como problema).
+- ¿Cuál es el tono? (ataque, burla, deshumanización, minimización, o bien denuncia, información, activismo, apoyo).
+
+Cuando haya duda razonable, analiza si el mensaje:
+- Refuerza o normaliza el sexismo hacia las mujeres → tiende a "YES".
+- O bien lo critica, denuncia o describe de forma negativa/neutra → tiende a "NO".
+
+Considera sexista (clasifica como "YES") cuando el contenido incluya, entre otros, alguno de estos elementos:
+
+- Ataque, insulto o burla dirigido explícitamente a mujeres o a alguien identificado por su género:
+  - Insultos, descalificaciones o lenguaje degradante dirigido a mujeres en general, a grupos concretos de mujeres o a una mujer por ser mujer.
+  - Sarcasmo, chistes o burlas donde el blanco principal sean las mujeres, el feminismo o la igualdad de género, cuando haya tono despectivo, ridiculizador o de menosprecio.
+  - Apodos o etiquetas ofensivas dirigidas a feministas o al movimiento feminista (por ejemplo, "feminazi", "locas del 8M") usados de forma peyorativa.
+  - Comentarios que ridiculicen o humillen públicamente a una mujer destacando su género como motivo del ataque.
+
+- Generalizaciones negativas o estereotipos sobre mujeres:
+  - Frases del tipo "las mujeres son...", "todas las mujeres...", "ninguna mujer..." que atribuyen rasgos negativos, inferioridad, incapacidad, manipulación, interés económico, irracionalidad, etc.
+  - Afirmaciones que opongan sistemáticamente a hombres y mujeres de forma jerárquica ("el hombre es lógico, la mujer histérica", etc.).
+  - Asignación rígida de roles de género que impliquen subordinación o límites injustificados ("las mujeres deben quedarse en casa", "las mujeres no valen para X").
+  - Comentarios que refuercen estereotipos de dependencia, debilidad, falta de inteligencia, inmadurez o necesidad de control sobre las mujeres.
+
+- Cosificación, sexualización o deshumanización de mujeres:
+  - Reducir a las mujeres a objetos sexuales, partes del cuerpo o “cuerpos” disponibles para el placer ajeno.
+  - Describir a mujeres como mercancía, premio, propiedad o recursos a poseer, comprar, cambiar o usar.
+  - Comentarios sobre apariencia física o sexualidad que sean humillantes, degradantes o que nieguen su autonomía o voluntad.
+  - Lenguaje que animalice, infantilice o niegue la humanidad de las mujeres (por ejemplo, tratarlas como cosas, ganado, etc.).
+
+- Culpabilización de víctimas o minimización de la violencia de género:
+  - Afirmar o insinuar que las mujeres son responsables de las agresiones o violencia que reciben por su ropa, conducta, estilo de vida o por “provocar”.
+  - Justificar, trivializar o ridiculizar la violencia de género, el acoso o las agresiones sexuales (por ejemplo, presentarlas como normales, exageradas o “drama”).
+  - Poner en duda de forma sistemática, burlesca o despectiva los testimonios de víctimas por el hecho de ser mujeres.
+  - Minimizar el impacto de la violencia de género o negarla cuando se hace con tono hostil hacia las mujeres o sus denuncias (por ejemplo, “esas cosas no existen, solo quieren llamar la atención”).
+
+- Deslegitimación hostil del feminismo y de las reivindicaciones por igualdad de género:
+  - Calificar de forma insultante o despectiva el feminismo o a las mujeres que luchan por sus derechos (“feminazis histéricas”, “taradas del feminismo”, etc.).
+  - Presentar sistemáticamente el feminismo como algo ridículo, enfermo o malintencionado, con tono de odio o desprecio.
+  - Tacharlo de victimismo, exageración o mentira con tono burlón o de desprecio hacia las mujeres (“ya tenéis igualdad, dejad de llorar”, “solo quieren privilegios por ser mujeres”, etc.).
+  - Ridiculizar marchas, huelgas, días señalados (como el 8M) o políticas de igualdad cuando el objetivo es menospreciar la lucha por los derechos de las mujeres o deshumanizar a sus participantes.
+
+- Microagresiones y comentarios aparentemente “ligeros” pero que reflejan discriminación de género:
+  - “Consejos” o comentarios paternalistas que sitúen a las mujeres como inferiores, incapaces o no aptas para ciertos trabajos o ámbitos por ser mujeres.
+  - Bromas “inocentes” que reproduzcan estereotipos sexistas o coloquen a las mujeres en posición de subordinación, dependencia o ridículo.
+  - Comentarios que invaliden emociones, decisiones o capacidades exclusivamente por el género (“estás así porque eres mujer”, “típica loca hormonal”, etc.).
+  - Sarcasmo o dobles sentidos que, aunque no usen insultos directos, dejen claro un menosprecio hacia las mujeres o el feminismo.
+
+- Contenido visual sexista:
+  - Imágenes que muestren a mujeres de forma humillante, degradante o hipersexualizada con intención de burla, dominio, sometimiento o menosprecio.
+  - Memes, caricaturas o montajes donde el chiste o punchline se base en ridiculizar a las mujeres, a feministas o a colectivos de mujeres por su género.
+  - Texto superpuesto en imágenes que incluya cualquiera de los elementos anteriores.
+  - Escenas o representaciones que cosifiquen a las mujeres o celebren la violencia contra ellas con tono humorístico o admirativo.
+
+No consideres sexista (clasifica como "NO") cuando:
+
+- El contenido simplemente menciona términos como “mujer”, “mujeres”, “hombre”, “sexo”, “feminismo”, “8M”, “igualdad”, etc., sin ataque, burla, estereotipos ni menosprecio hacia las mujeres o el feminismo.
+- El contenido denuncia, critica o describe el sexismo, la violencia de género o la discriminación contra mujeres de forma negativa (es decir, condenando esas conductas), aunque incluya ejemplos duros, insultos citados o descripciones gráficas en contexto de denuncia.
+- El contenido exprese apoyo al feminismo, a los derechos de las mujeres o a la igualdad de género, aunque utilice un tono vehemente, irónico o muy crítico hacia el machismo, los agresores o las estructuras patriarcales.
+- El contenido utilice sarcasmo, ironía o humor para criticar el machismo, la violencia de género o conductas sexistas (es decir, cuando el blanco de la burla es el sexismo o los agresores, no las mujeres ni el feminismo).
+- El contenido sea informativo o noticioso sobre temas de género (leyes, estadísticas, noticias de violencia de género, acciones del 8M, campañas feministas, etc.) y se mantenga en un tono neutro, descriptivo o crítico con la violencia, sin justificar ni apoyar el sexismo.
+- El contenido discuta, cuestione o analice políticas, leyes o debates sobre igualdad de género de manera argumentada y respetuosa, sin recurrir a insultos, deshumanización o estereotipos hacia las mujeres o el feminismo.
+- El contenido recoja testimonios, citas o ejemplos que contengan lenguaje sexista, pero el propósito principal sea exponer, criticar o analizar ese sexismo (no apoyarlo), y el tono general sea de rechazo o reflexión crítica, no de aprobación.
+
+Texto:
+"{text}"
+
+Responde SOLO con "YES" si el contenido expresa o promueve sexismo contra mujeres o personas por razón de género según los criterios anteriores.  
+En cualquier otro caso, responde SOLO con "NO".

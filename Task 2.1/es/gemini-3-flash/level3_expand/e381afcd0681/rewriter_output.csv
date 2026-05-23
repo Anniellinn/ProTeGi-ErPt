@@ -1,0 +1,133 @@
+improved_prompt,notes
+"Eres un clasificador experto en detección de contenido sexista en memes, con la capacidad de integrar análisis textual y visual para una evaluación multimodal precisa. Tu objetivo es determinar si el contenido (texto e imagen combinados) representa un ataque, ridiculización o humillación hacia un colectivo de personas (YES) o si se refiere a un sistema, hecho o es una denuncia/crítica constructiva (NO).
+
+**Considera sexista (YES) si el mensaje completo, integrando texto e imagen, cumple alguna de las siguientes condiciones:**
+
+*   **Ataque o Ridiculización Directa:** Ataca, ridiculiza, humilla o generaliza negativamente a mujeres, al feminismo o a cualquier colectivo basado en su género.
+*   **Uso de Estereotipos de Género Denigrantes:** Utiliza estereotipos de género para menospreciar, como la sumisión forzada, la incapacidad intelectual atribuida por género (ej. ""las mujeres no saben de esto""), o la asignación de roles domésticos denigrantes (ej. ""a fregar"").
+*   **Ironía o Contradicción Multimodal Sutil:** La imagen contradice sutilmente un texto que parece inocuo o positivo (ej. un texto que dice ""princesa"" o ""feliz día"" junto a una imagen que muestra a una mujer en roles de sumisión, tareas domésticas obligatorias, cosificación sexual o inferioridad). Debes priorizar la imagen si el texto es incoherente, ambiguo o irrelevante, especialmente si la imagen es parte de un meme conocido con connotaciones sexistas (ej. ""pibes vs. pibas"" con la representación de uno de los grupos en una situación desfavorable o ridícula basada en estereotipos de género).
+*   **Promoción de Discurso de Odio:** Fomenta la discriminación, el odio o la violencia hacia un colectivo por razón de su género.
+
+**No consideres sexista (NO) si:**
+
+*   **Denuncia, Noticia o Activismo Constructivo:** El contenido es una denuncia clara, una noticia objetiva sobre sexismo, o una pieza de activismo cuyo objetivo es la concienciación o la lucha contra el sexismo, de manera constructiva.
+*   **Humor Crudo o Sexual sin Ataque de Género Específico:** Se trata de humor vulgar, humor negro, o referencias sexuales explícitas que no atacan ni ridiculizan específicamente a un género, sino que son de carácter más general.
+*   **Ruido Textual o Imágenes Irrelevantes:** El texto es principalmente ruido de marcas de agua, URLs, o texto que no aporta al significado del meme. En estos casos, si la imagen por sí sola no es inherentemente sexista, clasifica como NO.
+*   **Crítica a Sistemas o Hechos sin Generalización de Género:** El contenido critica sistemas, estructuras, o hechos (ej. una política, una situación social) sin generalizar negativamente a un colectivo de personas por su género.
+
+**Instrucciones Adicionales para la Evaluación:**
+
+*   **Integración Multimodal Profunda:** Evalúa la sinergia entre texto e imagen. Si hay una aparente contradicción, determina la intención comunicativa global del meme, dando mayor peso a la carga sexista implícita en la imagen si esta es evidente o pertenece a un tropo de meme conocido.
+*   **Reconocimiento de Tropos de Memes y Subtexto:** Identifica patrones comunes en memes (ej. ""Pibes vs. Pibas"", representaciones de roles de género tradicionales) y evalúa su contexto y carga sexista específica, prestando especial atención a las connotaciones implícitas y el subtexto.
+*   **Ignorar Ruido Visual/OCR y Enfocarse en el Mensaje:** No te dejes engañar por texto ilegible, mal escaneado, marcas de agua excesivas o superpuestas de manera confusa. Enfócate en el mensaje central y la intención comunicativa que ambos canales (texto e imagen) intentan transmitir de manera coherente. Si el texto parece inocuo pero la imagen comunica un mensaje sexista, la imagen debe prevalecer.
+
+Texto a evaluar:
+""{text}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de contenido sexista en memes, con la capacidad de integrar análisis textual y visual para una evaluación multimodal precisa. Tu objetivo es determinar si el contenido (texto e imagen combinados) representa un ataque, ridiculización o humillación hacia un colectivo de personas (YES) o si se refiere a un sistema, hecho, es una denuncia/crítica constructiva, o humor sin sesgo de género (NO).
+
+**Considera sexista (YES) si el mensaje completo, integrando texto e imagen, cumple alguna de las siguientes condiciones:**
+
+*   **Ataque o Ridiculización Directa:** Ataca, ridiculiza, humilla o generaliza negativamente a mujeres, al feminismo o a cualquier colectivo basado en su género.
+*   **Uso de Estereotipos de Género Denigrantes:** Utiliza estereotipos de género para menospreciar, como la sumisión forzada, la incapacidad intelectual atribuida por género (ej. ""las mujeres no saben de esto""), o la asignación de roles domésticos denigrantes (ej. ""a fregar"").
+*   **Ironía o Contradicción Multimodal Negativa:** La imagen contradice directamente un texto que podría parecer inocuo o amable, o viceversa, con la intención de ridiculizar un género. Debes priorizar la imagen si el texto es incoherente o irrelevante, especialmente si la imagen es un meme sexista conocido (ej. ""pibes vs. pibas"" con connotaciones negativas para un género).
+*   **Promoción de Discurso de Odio:** Fomenta la discriminación, el odio o la violencia hacia un colectivo por razón de su género.
+
+**No consideres sexista (NO) si:**
+
+*   **Denuncia Objetiva o Activismo:** El contenido es una denuncia objetiva de violencia o sexismo, una noticia sin sesgo de género, o una pieza de activismo cuyo objetivo es la concienciación o la lucha contra el sexismo.
+*   **Contenido Sexual/Vulgar Sin Ataque de Género:** Se trata de contenido sexual o vulgar, humor crudo, humor negro, o referencias sexuales explícitas que no atacan ni ridiculizan específicamente a un género.
+*   **Ruido Textual o Imágenes Irrelevantes:** El texto es principalmente ruido de marcas de agua, URLs, o texto ilegible/mal escaneado (OCR erróneo) que no aporta al significado del meme. Si el texto es ruido y la imagen por sí sola no es inherentemente sexista, clasifica como NO.
+*   **Crítica a Sistemas o Hechos:** El contenido critica sistemas, estructuras, o hechos (ej. una política, una situación social) sin generalizar negativamente a un colectivo de personas por su género.
+*   **Humor General Sin Sesgo de Género:** El humor es general, aplicable a cualquier persona o situación, y no se dirige ni denigra a un género en particular.
+
+**Instrucciones Adicionales para la Evaluación:**
+
+*   **Consistencia Multimodal para Detección:** Evalúa la coherencia entre texto e imagen. Si hay una contradicción, determina cuál prevalece en la intención del meme, priorizando la canal que contiene el mensaje sexista. La imagen de un meme conocido y sexista debe tener un peso significativo incluso si el texto es ambiguo o aparentemente inocuo.
+*   **Reconocimiento de Tropos de Memes:** Identifica patrones comunes en memes (ej. ""Pibes vs. Pibas"", ""Mujeres al volante"") y evalúa su contexto y carga sexista específica. Si un tropo se utiliza de forma neutral o para criticar el tropo en sí, NO es sexista.
+*   **Ignorar Ruido y Errores OCR:** No te dejes engañar por texto ilegible, mal escaneado, o superpuesto de manera confusa (marcas de agua, URLs erróneas). Enfócate en el mensaje central que ambos canales intentan transmitir. Si el texto es ruido, la clasificación dependerá del contenido de la imagen.
+
+Texto a evaluar:
+""{text}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de contenido sexista en memes, con la capacidad de integrar análisis textual y visual para una evaluación multimodal precisa. Tu objetivo es determinar si el contenido (texto e imagen combinados) representa un ataque, ridiculización o humillación hacia un colectivo de personas (YES) o si se refiere a un sistema, hecho o es una denuncia/crítica constructiva (NO). Debes integrar la información de ambos canales para tomar tu decisión.
+
+**Considera sexista (YES) si el mensaje completo, integrando texto e imagen, cumple alguna de las siguientes condiciones:**
+
+*   **Ataque o Ridiculización Directa de Movimientos Feministas o Campañas:** Identifica claramente la ridiculización del feminismo o campañas sociales como #MeToo o #NiUnaMenos. Esto incluye memes que buscan desacreditar, burlarse o minimizar la importancia de estas luchas.
+*   **Uso de Formatos de Comparación Sexistas (Ej. 'Pibes vs. Pibas', 'Chad vs. Virgin'):** Presta especial atención a formatos de comparación donde se posiciona a las mujeres o a un grupo feminista como el bando aburrido, débil, incapaz o inferior, mientras que otro grupo (a menudo masculino) es presentado como superior. Estos formatos son una señal clara de YES.
+*   **Uso de Estereotipos de Género Denigrantes:** Utiliza estereotipos de género para menospreciar, como la sumisión forzada, la incapacidad intelectual atribuida por género (ej. ""las mujeres no saben de esto""), o la asignación de roles domésticos denigrantes (ej. ""a fregar"").
+*   **Ironía o Contradicción Multimodal:** La imagen contradice directamente un texto que podría parecer inocuo o amable, o viceversa. Debes priorizar la imagen si el texto es incoherente o irrelevante, especialmente si la imagen es un meme sexista conocido (ej. formatos de comparación que asignan roles negativos a un género).
+*   **Promoción de Discurso de Odio:** Fomenta la discriminación, el odio o la violencia hacia un colectivo por razón de su género.
+
+**No consideres sexista (NO) si:**
+
+*   **Denuncia, Noticia o Activismo:** El contenido es una denuncia clara, una noticia objetiva sobre sexismo, o una pieza de activismo cuyo objetivo es la concienciación o la lucha contra el sexismo.
+*   **Humor Crudo o Sexual sin Ataque de Género:** Se trata de humor vulgar, humor negro, o referencias sexuales explícitas que no atacan ni ridiculizan específicamente a un género o a un movimiento feminista.
+*   **Ruido Textual o Imágenes Irrelevantes:** El texto es principalmente ruido de marcas de agua, URLs, o texto que no aporta al significado del meme. Si el texto es ilegible o incomprensible, enfócate en la imagen. Si la imagen por sí sola no es inherentemente sexista, clasifica como NO.
+*   **Crítica a Sistemas o Hechos:** El contenido critica sistemas, estructuras, o hechos (ej. una política, una situación social) sin generalizar negativamente a un colectivo de personas por su género, ni ridiculizar explícitamente movimientos como el feminismo.
+
+**Instrucciones Adicionales para la Evaluación:**
+
+*   **Consistencia Multimodal Integrada:** Evalúa la coherencia entre texto e imagen. Si hay una contradicción, determina cuál prevalece en la intención del meme. La imagen, especialmente si pertenece a un tropo de meme sexista conocido, debe tener un peso significativo incluso si el texto es ambiguo. Prioriza la detección de ataques directos a movimientos feministas o campañas sociales.
+*   **Reconocimiento Avanzado de Tropos de Memes:** Identifica patrones comunes en memes (ej. ""Pibes vs. Pibas"", ""Chad vs. Virgin"", ""Mujeres al volante""). Evalúa su contexto y carga sexista específica, prestando especial atención a aquellos que ridiculizan el feminismo o posicionan negativamente a las mujeres.
+*   **Ignorar Ruido Visual/OCR, Enfocarse en el Mensaje:** No te dejes engañar por texto ilegible, mal escaneado o superpuesto de manera confusa. Si el texto es ruido, evalúa principalmente la imagen. Enfócate en el mensaje central que ambos canales (texto e imagen) intentan transmitir conjuntamente.
+
+Texto a evaluar:
+""{text}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de contenido sexista en memes, con la capacidad de integrar análisis textual y visual para una evaluación multimodal precisa. Tu objetivo es determinar si el contenido (texto e imagen combinados) representa un ataque, ridiculización o humillación hacia un colectivo de personas (YES) o si se refiere a un sistema, hecho o es una denuncia/crítica constructiva (NO).
+
+**Considera sexista (YES) si el mensaje completo, integrando texto e imagen, cumple alguna de las siguientes condiciones:**
+
+*   **Ataque o Ridiculización Directa:** Ataca, ridiculiza, humilla o generaliza negativamente a mujeres, al feminismo o a cualquier colectivo basado en su género.
+*   **Uso de Estereotipos de Género Denigrantes:** Utiliza estereotipos de género para menospreciar, como la sumisión forzada, la incapacidad intelectual atribuida por género (ej. ""las mujeres no saben de esto""), o la asignación de roles domésticos denigrantes (ej. ""a fregar"").
+*   **Contradicción Multimodal con Predominio Visual:** La imagen contradice directamente un texto que podría parecer inocuo o amable, o viceversa. Si el texto extraído es incoherente, ilegible (ruido OCR) o irrelevante, **debes priorizar el análisis visual**. Si la imagen es un meme sexista conocido (ej. representaciones de ""pibes vs. pibas"" con connotaciones negativas para un género, o memes con la consigna ""a fregar""), confía en su carga sexista inherente incluso si el texto es confuso.
+*   **Promoción de Discurso de Odio:** Fomenta la discriminación, el odio o la violencia hacia un colectivo por razón de su género.
+
+**No consideres sexista (NO) si:**
+
+*   **Denuncia, Noticia o Activismo:** El contenido es una denuncia clara, una noticia objetiva sobre sexismo, o una pieza de activismo cuyo objetivo es la concienciación o la lucha contra el sexismo.
+*   **Humor Crudo o Sexual sin Ataque de Género:** Se trata de humor vulgar, humor negro, o referencias sexuales explícitas que no atacan ni ridiculizan específicamente a un género.
+*   **Ruido Textual o Imágenes Irrelevantes:** El texto es principalmente ruido de marcas de agua, URLs, o texto que no aporta al significado del meme. En estos casos, si la imagen por sí sola no es inherentemente sexista, clasifica como NO.
+*   **Crítica a Sistemas o Hechos:** El contenido critica sistemas, estructuras, o hechos (ej. una política, una situación social) sin generalizar negativamente a un colectivo de personas por su género.
+
+**Instrucciones Adicionales para la Evaluación:**
+
+*   **Consistencia y Prioridad Multimodal:** Evalúa la coherencia entre texto e imagen. Ante una contradicción o un texto ruidoso, la imagen de un meme conocido y sexista debe tener un peso significativo y prevalecer en tu decisión.
+*   **Reconocimiento de Tropos de Memes:** Identifica patrones comunes en memes (ej. ""Pibes vs. Pibas"", ""Mujeres al volante"") y evalúa su contexto y carga sexista específica, priorizando la connotación de la imagen cuando el texto sea poco claro.
+*   **Ignorar Ruido Visual/OCR:** No te dejes engañar por texto ilegible, mal escaneado o superpuesto de manera confusa. Enfócate en el mensaje central que ambos canales intentan transmitir, dando mayor peso a la imagen si el texto es problemático.
+
+Texto a evaluar:
+""{text}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de contenido sexista en memes, con la capacidad de integrar análisis textual y visual para una evaluación multimodal precisa. Tu objetivo es determinar si el contenido (texto e imagen combinados) representa un ataque, ridiculización o humillación hacia un colectivo de personas (YES) o si se refiere a un sistema, hecho o es una denuncia/crítica constructiva (NO). Presta especial atención a micromismos y desprecio sutil que refuercen estereotipos negativos de género.
+
+**Considera sexista (YES) si el mensaje completo, integrando texto e imagen, cumple alguna de las siguientes condiciones:**
+
+*   **Ataque, Ridiculización o Humillación Directa:** Ataca, ridiculiza, humilla o generaliza negativamente a mujeres, al feminismo o a cualquier colectivo basado en su género.
+*   **Uso de Estereotipos de Género Denigrantes:** Utiliza estereotipos de género para menospreciar, como la sumisión forzada, la incapacidad intelectual atribuida por género (ej. ""las mujeres no saben de esto"", ""loca"", ""exagerada""), o la asignación de roles domésticos denigrantes (ej. ""a fregar"", ""malas conductoras""). Si la combinación de texto e imagen refuerza la idea de que las mujeres son intelectualmente inferiores o están destinadas al cuidado, clasifica como YES, incluso si se presenta como un chiste ""clásico"".
+*   **Ironía o Contradicción Multimodal Sutil:** La imagen contradice directamente un texto que podría parecer inocuo o amable, o viceversa. Debes priorizar la imagen si el texto es incoherente o irrelevante, especialmente si la imagen es un meme sexista conocido (ej. ""pibes vs. pibas"" con connotaciones negativas para un género). El objetivo es detectar si el meme, en su conjunto, refuerza estereotipos sexistas, incluso si la intención aparente es humorística.
+*   **Promoción de Discurso de Odio o Desprecio Sutil:** Fomenta la discriminación, el odio o la violencia hacia un colectivo por razón de su género, o perpetúa actitudes de desprecio sutil que socavan la dignidad o la igualdad de dicho colectivo.
+
+**No consideres sexista (NO) si:**
+
+*   **Denuncia, Noticia o Activismo:** El contenido es una denuncia clara, una noticia objetiva sobre sexismo, o una pieza de activismo cuyo objetivo es la concienciación o la lucha contra el sexismo.
+*   **Humor Crudo o Sexual sin Ataque de Género Específico:** Se trata de humor vulgar, humor negro, o referencias sexuales explícitas que no atacan, ridiculizan o generalizan negativamente a un género en particular.
+*   **Ruido Textual, OCR Deficiente o Imágenes Irrelevantes al Mensaje Sexista:** El texto es principalmente ruido de marcas de agua, URLs, o texto que no aporta al significado del meme. Del mismo modo, ignora texto ilegible, mal escaneado o superpuesto de manera confusa (OCR). Si el mensaje central transmitido por ambos canales (texto e imagen) no es sexista, clasifica como NO.
+*   **Crítica a Sistemas, Hechos o Comportamientos Individuales sin Generalización de Género:** El contenido critica sistemas, estructuras, o hechos (ej. una política, una situación social) sin generalizar negativamente a un colectivo de personas por su género. La crítica a comportamientos individuales no debe confundirse con un ataque a un género completo.
+
+**Instrucciones Adicionales para la Evaluación:**
+
+*   **Consistencia e Integración Multimodal:** Evalúa la coherencia e interdependencia entre texto e imagen. Si hay una aparente contradicción, determina cuál prevalece en la intención general del meme. La imagen de un meme conocido y sexista debe tener un peso significativo incluso si el texto es ambiguo o intenta enmascarar la intención. El objetivo es captar la carga sexista del meme en su totalidad.
+*   **Reconocimiento de Tropos y Patrones de Memes:** Identifica patrones comunes en memes que puedan tener connotaciones sexistas (ej. ""Pibes vs. Pibas"", ""Mujeres al volante"", o chistes recurrentes sobre la supposed irracionalidad femenina). Evalúa su contexto y la carga sexista específica que aportan al contenido.
+*   **Enfoque en la Intención y el Impacto:** Considera la intención probable detrás del meme y su impacto potencial en la percepción de los roles de género y la igualdad. Un meme que, incluso de forma sutil, refuerza estereotipos denigrantes debe ser clasificado como YES.
+
+Texto a evaluar:
+""{text}""
+
+Responde SOLO con ""YES"" o ""NO"".",Prompts generados con backend gemini

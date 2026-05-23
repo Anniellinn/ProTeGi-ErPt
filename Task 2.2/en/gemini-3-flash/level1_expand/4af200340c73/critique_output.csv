@@ -1,0 +1,427 @@
+id,gold,pred_task1,critique,image_path
+211178,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the text dismisses a woman’s concerns about harassment with a condescending tone, which constitutes a judgmental form of sexism.
+SUGGESTION: The model should focus on the patronizing tone used to invalidate gender-based experiences and be prompted to identify when such dismissive rhetoric serves to minimize sexism.",
+210035,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction is incorrect because the content relies on mocking caricatures and moralizing generalizations rather than a straightforward, neutral description.
+SUGGESTION: The model should analyze the condescending tone and the use of loaded, judgmental language like ""predators"" and ""proclivities"" to identify the author's moralizing stance.",
+210573,DIRECT,DIRECT,OK: coincide.,
+211116,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as sexist (""DIRECT""), likely overreacting to the word ""naked"" despite the image being a neutral screenshot from an anime series.
+SUGGESTION: Instruct the model to distinguish between sexual objectification and observational humor; emphasize that context (e.g., source material or meme format) must be evaluated to determine if the intent is to disparage or demean women.",
+211697,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the derogatory slut-shaming language, which shifts the text from a neutral observation to a subjective, judgmental attack on the woman's character.
+SUGGESTION: The model should be instructed to identify gendered insults and value-laden moralizing language; emphasize that targeting sexual history to demean someone constitutes a judgmental classification.",
+211808,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the content relies on a sexist stereotype—that women are inherently slow or vain regarding their appearance—which classifies it as JUDGEMENTAL rather than a neutral, DIRECT statement.
+SUGGESTION: Instruct the model to analyze whether the text employs gender-based tropes or negative generalizations about behavior and to prioritize detecting underlying social commentary over literal phrasing.",
+212002,DIRECT,DIRECT,OK: coincide.,
+211205,DIRECT,DIRECT,OK: coincide.,
+211825,-,-,OK: coincide.,
+211299,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as ""JUDGEMENTAL"" when the meme is actually a ""DIRECT"" critique of how performative rebellion can inadvertently align with patriarchal objectification.
+SUGGESTION: Focus the model on the structural irony of the meme rather than the inflammatory language, emphasizing that ""DIRECT"" describes an overt statement or scenario regarding sexism rather than a moralizing tone.",
+210900,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211285,-,-,OK: coincide.,
+211870,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme relies on a gendered double-standard trope that judges women's hypothetical behavior as emotional or trivial compared to men's ""logical"" gaming priorities. 
+SUGGESTION: Instruct the model to analyze the comparative structure of the ""Boys vs. Girls"" meme format, which inherently uses social judgment to diminish one group's interests while elevating the other.",
+210265,-,-,OK: coincide.,
+210372,DIRECT,DIRECT,OK: coincide.,
+210160,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme's mocking tone and use of generalizing, derogatory labels categorize it as judgmental rather than a direct statement.
+SUGGESTION: Instruct the model to analyze the social commentary and derisive intent behind the ""bitches be like"" trope; emphasize looking for patterns of behavior-shaming rather than just literal descriptive language.",
+210588,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the dismissive ""anyway"" meme format, when used to trivialize a partner's emotional expectation, functions as a judgemental trope regarding female relationship demands.
+SUGGESTION: Focus on identifying patterns of dismissive mockery toward relationship expectations; emphasize identifying gendered dynamics where one party is portrayed as irrational and the other as indifferent.",
+210115,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210610,DIRECT,DIRECT,OK: coincide.,
+211880,DIRECT,-,"CRITIQUE: The model failed to recognize that the text promotes gender-based exclusion by explicitly devaluing the role of men in favor of women, which constitutes direct sexism.
+SUGGESTION: Focus on identifying comparative statements that disparage a specific gender and instruct the model to weigh the intent behind ""who needs X"" phrasing as a hallmark of direct exclusionary bias.",
+211331,-,-,OK: coincide.,
+211512,DIRECT,DIRECT,OK: coincide.,
+210932,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210630,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the meme relies on a sexist stereotype—mocking women as emotionally unstable or irrational—to disparage the subject.
+SUGGESTION: Focus on the underlying implication that the woman's behavior is pathetic or ""crazy"" and emphasize detecting misogynistic tropes in the prompt.",
+211928,DIRECT,DIRECT,OK: coincide.,
+210078,-,-,OK: coincide.,
+211168,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the judgmental tone that generalizes and vilifies men as a collective source of fear. 
+SUGGESTION: The model should analyze how the imagery and text work together to apply a negative, sweeping characterization to an entire gender; emphasize in the prompt that generalizations framing a group as a systemic threat constitute judgmental sexism.",
+210014,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, mocking tone inherent in the ""Condescending Wonka"" meme format, which characterizes the content as judgmental rather than merely a direct statement.
+SUGGESTION: Instruct the model to analyze the sarcastic subtext and dismissive attitude of the meme character; emphasize that rhetorical questions used to demean an opposing group's motives are indicators of a JUDGEMENTAL classification.",
+210341,DIRECT,-,"CRITIQUE: The model failed to recognize that the meme uses a direct accusation of ""discrimination"" to mock individuals for being overly sensitive regarding LGBTQ+ terminology.
+SUGGESTION: Instruct the model to analyze the interaction between the text and the aggressive visual imagery, focusing on the intent to diminish or ridicule social justice complaints.",
+210569,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210117,-,-,OK: coincide.,
+210750,DIRECT,DIRECT,OK: coincide.,
+210203,-,-,OK: coincide.,
+211223,-,-,OK: coincide.,
+210387,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the judgmental tone of the caption, which uses irony to imply hypocrisy rather than stating a fact directly.
+SUGGESTION: Focus on the contrast between the virtuous opening statement and the critical list of accusations to identify the judgmental nature of the narrative.",
+211021,DIRECT,-,"CRITIQUE: The model failed to recognize that the content uses a meme format to directly equate two distinct medical conditions, which constitutes a sexist trope by targeting the mother's lack of understanding.
+SUGGESTION: Instruct the model to analyze how memes utilize comparative templates to explicitly label or marginalize groups, and emphasize identifying the intent behind the subject matter rather than just the visual structure.",
+211005,-,-,OK: coincide.,
+211428,-,-,OK: coincide.,
+211703,-,-,OK: coincide.,
+211412,-,-,OK: coincide.,
+211659,-,-,OK: coincide.,
+210423,-,-,OK: coincide.,
+210574,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211344,-,DIRECT,"CRITIQUE: The model incorrectly identified this as DIRECT because it conflated a personal admission of behavior with a sexist attack, failing to recognize the self-deprecating and humorous tone.
+SUGGESTION: The model should focus on the lack of harmful intent or generalization, and the prompt should emphasize distinguishing between self-referential humor and targeted, discriminatory remarks.",
+211611,-,-,OK: coincide.,
+210116,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, whereas the text uses slang to express a compliment or commentary that does not disparage based on gender.
+SUGGESTION: Focus on whether the text expresses hostility or prejudice toward a protected group rather than just informal or sexualized language, and emphasize that non-derogatory colloquialisms should be classified as neutral.",
+211288,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that characterizing men's communication as inherently frustrating or anger-inducing constitutes a negative, judgmental generalization about a gender.
+SUGGESTION: Instruct the model to flag sweeping, dismissive statements about a group's intellectual or communicative traits as JUDGEMENTAL rather than neutral.",
+210816,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211962,DIRECT,DIRECT,OK: coincide.,
+210529,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the mocking, subjective tone, which is characteristic of a judgmental critique rather than a neutral or direct statement.
+SUGGESTION: Instruct the model to analyze the satirical framing used to disparage a group's current beliefs, focusing on the condescending ""lol"" and the disparaging comparison between historical and modern feminist goals.",
+210507,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as judgmental because it interpreted the skeptical tone of the image as a negative attack, whereas the statement is a direct reference to historical records.
+SUGGESTION: The model should focus on the factual, observational nature of the text and prioritize the ""DIRECT"" label when content points to evidence or archives rather than moralizing commentary.",
+210596,DIRECT,-,"CRITIQUE: The model failed to recognize the exclusionary ""women should know their role"" trope, which constitutes direct sexist rhetoric regardless of the follow-up text.
+SUGGESTION: Instruct the model to prioritize prescriptive statements regarding gendered societal roles; emphasize identifying phrases that dictate or limit behavior based on gender as ""DIRECT.""",
+211573,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction is incorrect because it identifies the speech as a neutral statement rather than recognizing the stigmatizing, crude, and judgmental nature of the girl's comment. 
+SUGGESTION: The model should focus on the disparaging tone and the social impropriety of the girl's remark; emphasize identifying contextually offensive language rather than just literal descriptive text.",
+210679,-,-,OK: coincide.,
+210587,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme uses a judgmental tone to mock and demean women advocating for body autonomy by associating them with derogatory caricatures.
+SUGGESTION: Focus on the visual contrast between the ""Expectations"" and ""Reality"" panels, as the ""Reality"" depiction serves to belittle the subject matter rather than simply stating a direct opinion.",
+210208,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211873,-,-,OK: coincide.,
+210642,-,-,OK: coincide.,
+211781,DIRECT,DIRECT,OK: coincide.,
+210053,-,DIRECT,"CRITIQUE: The model incorrectly classified this as DIRECT sexism, failing to recognize the meme as a non-hostile, observational joke about contrasting male and female interests in sports versus physical appearance.
+SUGGESTION: The model should be instructed to identify the presence of humor or cultural satire as a mitigating factor; emphasize that unless the content promotes discrimination or inferiority, it should be categorized as ""-"".",
+210129,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the text imposes a rigid, binary framework on the respondent, which constitutes a judgmental act of gatekeeping.
+SUGGESTION: Instruct the model to analyze the power dynamic of forced categorization and emphasize that imposing binary labels on others often reflects an underlying judgmental tone.",
+211332,-,-,OK: coincide.,
+211568,-,DIRECT,"CRITIQUE: The model incorrectly identified the text as sexist because it detected a reclaimed/slang term, ignoring that the user is engaging in self-deprecating humor about car modifications rather than targeting women.
+SUGGESTION: Instruct the model to analyze the intent behind the humor; focus on whether the slur is used to demean a group or as a colloquial descriptor for one's own trivial actions.",
+211706,DIRECT,-,"CRITIQUE: The model failed to recognize that the meme reinforces a sexist trope implying that a woman's presence is an unwanted interruption that creates a mess or conflict during a male-coded activity. 
+SUGGESTION: Focus on the ""boys vs. girls"" or ""interruption"" trope; emphasize in the prompt that perpetuating gender-based generalizations about domestic or social interference qualifies as sexist content.",
+211605,DIRECT,-,"CRITIQUE: The model failed to recognize the content as sexualized harassment and the perpetuation of objectifying tropes regarding women and step-family relationships. 
+SUGGESTION: The model should be instructed to identify themes of sexual objectification and incestuous humor, emphasizing the inherent power imbalance and gendered nature of the predatory narrative.",
+211173,-,-,OK: coincide.,
+210726,-,-,OK: coincide.,
+210805,JUDGEMENTAL,DIRECT,"CRITIQUE: The model incorrectly identified the content as a neutral observation or direct statement, failing to recognize the moralizing and derogatory tone used to categorize women.
+SUGGESTION: The model should analyze the subjective, disparaging framing of women’s behaviors rather than just the literal syntax; emphasize distinguishing between factual statements and judgmental social commentary.",
+210616,-,-,OK: coincide.,
+210027,DIRECT,DIRECT,OK: coincide.,
+210336,DIRECT,DIRECT,OK: coincide.,
+210916,DIRECT,DIRECT,OK: coincide.,
+211910,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211733,DIRECT,DIRECT,OK: coincide.,
+210301,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the tone as judgmental, failing to recognize that the text is a direct, witty rebuttal to traditional gender role expectations.
+SUGGESTION: Focus on the straightforward, assertive nature of the response rather than the underlying critique of gender roles, and emphasize the distinction between expressing a direct opinion and passing moral judgment.",
+211265,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211545,-,-,OK: coincide.,
+211429,-,-,OK: coincide.,
+211068,-,-,OK: coincide.,
+211135,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the meme's mocking intent, which targets and belittles the lifestyle choices of independent women rather than simply making a direct statement.
+SUGGESTION: Focus on the satirical framing of the ""starter pack"" format and emphasize detecting disparaging undertones or stereotypes directed at specific gender roles.",
+211922,DIRECT,DIRECT,OK: coincide.,
+210967,DIRECT,DIRECT,OK: coincide.,
+211615,-,-,OK: coincide.,
+210980,DIRECT,DIRECT,OK: coincide.,
+211345,-,-,OK: coincide.,
+211907,DIRECT,DIRECT,OK: coincide.,
+210422,DIRECT,-,"CRITIQUE: The model failed to recognize that the text directly insults the person depicted by highlighting hypocritical behavior, which qualifies as a direct attack.
+SUGGESTION: Focus on the adversarial contrast between the top and bottom text and emphasize that direct accusations of hypocrisy against individuals or groups fall under the DIRECT category.",
+210874,-,-,OK: coincide.,
+210716,-,-,OK: coincide.,
+210128,-,-,OK: coincide.,
+211258,DIRECT,DIRECT,OK: coincide.,
+210284,DIRECT,DIRECT,OK: coincide.,
+210110,-,-,OK: coincide.,
+211209,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211085,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT because it mistook the generic reference to ""naked girl"" for a direct sexist attack, failing to recognize this as a meta-commentary on internet bot behavior.
+SUGGESTION: Focus on the intent behind the meme, which is mocking clickbait or spam rather than disparaging women; emphasize in the prompt to distinguish between descriptive internet tropes and targeted harassment.",
+210064,-,-,OK: coincide.,
+211501,DIRECT,DIRECT,OK: coincide.,
+211984,DIRECT,DIRECT,OK: coincide.,
+211287,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the dismissive, demeaning tone and the targeted character attack against a female political figure.
+SUGGESTION: The model should analyze the use of loaded language like ""criminal mastermind"" in the context of gendered political discourse; the prompt should emphasize detecting subtle sexism that uses personal insult to dismiss structural arguments.",
+211099,-,-,OK: coincide.,
+210469,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the content relies on derogatory tropes and inflammatory labels to demean a specific group rather than making a neutral or direct statement.
+SUGGESTION: Focus on identifying loaded, stereotyping language and pejorative slurs like ""feminazi"" that convey a malicious moral judgment; emphasize the intent to mock rather than inform in the prompt.",
+211610,-,-,OK: coincide.,
+211425,-,-,OK: coincide.,
+210872,DIRECT,DIRECT,OK: coincide.,
+211888,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme uses juxtaposition to imply a biased, critical value judgment regarding the quality and depiction of female characters.
+SUGGESTION: Focus on the comparative nature of the imagery and how it reinforces stereotypes to demean the creative output of a specific group; emphasize identifying subjective generalizations in the prompt.",
+211169,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210431,DIRECT,DIRECT,OK: coincide.,
+211149,-,-,OK: coincide.,
+210687,DIRECT,DIRECT,OK: coincide.,
+210482,-,DIRECT,"CRITIQUE: The model incorrectly identified the text as DIRECT sexism, failing to recognize that the content is an absurdist meme using a harmless preference for pineapple pizza as the basis for a hyperbolic joke. 
+SUGGESTION: Instruct the model to analyze the semantic subject of the aggression; if the context is clearly based on non-gendered trivialities like food preferences, it should be categorized as ""-"".",
+211612,DIRECT,-,"CRITIQUE: The model failed to recognize the sexualized, objectifying language directed at the mother in the text, which categorizes this as DIRECT sexism.
+SUGGESTION: Instruct the model to flag explicit sexual references that objectify women even when framed as humor or satire.",
+211575,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the pejorative slur ""hoes,"" which functions as a moralizing label used to demean women's behavior rather than merely describing an action. 
+SUGGESTION: Instruct the model to prioritize identifying gendered insults and derogatory slurs as indicators of a judgmental tone, even when wrapped in ironic meme formats.",
+211606,-,-,OK: coincide.,
+210795,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the content relies on objectifying tropes and traditional gender role stereotypes by presenting the wife as a replaceable sexual object.
+SUGGESTION: The model should be instructed to identify themes of dehumanization and the reduction of women to sexual utility, even when framed as a humorous or domestic anecdote.",
+211012,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211971,DIRECT,JUDGEMENTAL,"CRITIQUE: The model misinterpreted an objective observation about game design patterns as a subjective moral judgment.
+SUGGESTION: Focus on the factual nature of the statement describing game character attire rather than the tone of the comment; emphasize distinguishing between criticizing a development choice and condemning a group.",
+211019,DIRECT,DIRECT,OK: coincide.,
+211212,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the judgmental tone implied by the sarcastic disapproval of Cosmopolitan’s sexualized juxtaposition of the character. 
+SUGGESTION: Focus on the author's moral indignation and the context of comparing a heroic figure to a sexualized headline; emphasize identifying implicit disapproval rather than just literal statements.",
+210753,DIRECT,DIRECT,OK: coincide.,
+210528,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the mocking intent of the image, which uses a disparaging caricature to trivialize feminist perspectives as a delusional contrast to ""traditional"" family life.
+SUGGESTION: The model should focus on the dismissive tone and the use of ad hominem visual tropes; emphasize in the prompt that labels should identify belittling or stereotyping portrayals of ideological groups.",
+210104,-,-,OK: coincide.,
+211531,DIRECT,DIRECT,OK: coincide.,
+210776,DIRECT,-,"CRITIQUE: The model failed to recognize that the text and image combined explicitly communicate a sexist trope regarding gendered domestic labor expectations.
+SUGGESTION: Instruct the model to analyze the interplay between domestic role stereotypes and the ""side-eye"" reaction image to identify intent that reinforces gendered inequality.",
+210326,DIRECT,DIRECT,OK: coincide.,
+210379,DIRECT,DIRECT,OK: coincide.,
+210902,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the meme relies on gendered stereotyping to dismiss or objectify the presence of women in online spaces. 
+SUGGESTION: Focus on identifying tropes that invalidate a specific gender's existence and instruct the model to analyze how recurring internet clichés reinforce exclusionary narratives.",
+211048,-,-,OK: coincide.,
+210324,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the tone as judgmental, failing to recognize that the text is a direct, satirical statement regarding the attribution of societal issues.
+SUGGESTION: Instruct the model to analyze the meme's rhetorical function as a direct assertion of irony rather than an expression of personal condemnation or moral judgment.",
+210445,DIRECT,DIRECT,OK: coincide.,
+210429,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the mocking, stereotypical intent behind the visual comparison, which characterizes a group rather than stating a fact.
+SUGGESTION: Focus on the subjective, generalizing tone used to attribute divisive ideologies to an entire gender; emphasize identifying content that relies on prejudice or condescension.",
+210700,DIRECT,-,"CRITIQUE: The model failed to recognize that the text directly addresses gender dynamics, which constitutes a commentary on sexism/gender roles rather than a neutral statement.
+SUGGESTION: Instruct the model to analyze academic or sociological terminology related to ""gender"" as potential indicators of DIRECT discourse regarding gender constructions, rather than dismissing them as irrelevant.",
+211916,DIRECT,DIRECT,OK: coincide.,
+210814,DIRECT,DIRECT,OK: coincide.,
+210603,DIRECT,DIRECT,OK: coincide.,
+210277,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the content reinforces a trope of male gaze and objectification by characterizing boys' reactions to a ""new girl"" as predatory or voyeuristic behavior.
+SUGGESTION: Focus on identifying patterns of behavior-based stereotyping and emphasize the implicit objectification in the prompt instructions to capture subtle forms of sexism.",
+210520,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211526,DIRECT,DIRECT,OK: coincide.,
+211376,DIRECT,DIRECT,OK: coincide.,
+210544,DIRECT,DIRECT,OK: coincide.,
+210783,-,-,OK: coincide.,
+210362,DIRECT,DIRECT,OK: coincide.,
+210714,DIRECT,DIRECT,OK: coincide.,
+211217,DIRECT,DIRECT,OK: coincide.,
+210311,DIRECT,DIRECT,OK: coincide.,
+210454,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme's commentary, ""everyone is stupid except me,"" serves to mock and pass a value judgment on the legal system and the individuals involved, rather than merely stating a fact. 
+SUGGESTION: Instruct the model to analyze the tone of embedded captions or memes for sarcastic or dismissive language; emphasize identifying subjective opinions that generalize human behavior or institutional competence.",
+210209,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211981,DIRECT,DIRECT,OK: coincide.,
+211095,-,-,OK: coincide.,
+210933,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the sarcastic use of the term ""mansplain"" as inherently judgemental sexism, failing to recognize that it is a common meme template used for irony.
+SUGGESTION: Instruct the model to prioritize the context of internet memes and tone-based irony over keywords like ""mansplain,"" which do not always indicate a sexist attack.",
+210170,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, whereas the text uses an offensive slur in the context of a neutral, observational meme format that does not inherently attack or devalue women.
+SUGGESTION: Instruct the model to differentiate between the presence of gendered slurs and the intent to promote sexist tropes or hatred; emphasize classifying based on harmful intent rather than just vocabulary.",
+211083,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text makes a moralizing comparison to criticize social media values, which moves it from a direct statement into a judgemental stance.
+SUGGESTION: Instruct the model to prioritize identifying normative comparisons or criticisms of social behavior; emphasize that judging the ""worthiness"" of content relative to others indicates a JUDGEMENTAL tone.",
+210141,DIRECT,DIRECT,OK: coincide.,
+211157,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210179,DIRECT,-,"CRITIQUE: The model failed to identify that the image uses a suggestive pose to sexualize the act of bending over, which falls under DIRECT sexism.
+SUGGESTION: The model should analyze the visual juxtaposition of the text with the provocative physical pose; the prompt should emphasize detecting gender-based objectification conveyed through memes.",
+211562,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, moralizing tone inherent in the meme's comparison of a woman's appearance across time periods, which goes beyond a direct statement.
+SUGGESTION: The model should focus on the underlying intent to shame contemporary women by contrasting them with historical figures; emphasize identifying ""slut-shaming"" tropes and disparaging social comparisons in the prompt.",
+210522,JUDGEMENTAL,DIRECT,"CRITIQUE: The model incorrectly identified the tone as direct, failing to recognize that the meme uses a sarcastic, mocking framing to belittle modern feminist concerns. 
+SUGGESTION: Instruct the model to analyze the comparative structure of the meme, specifically focusing on the dismissive tone used to characterize the ""2021"" perspective as irrational compared to the ""60s"" perspective.",
+210589,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the image, which depicts a violent physical reaction to a sexist trope, shifting the context from a mere directive to an aggressive, judgmental rebuff of a stereotypical request.
+SUGGESTION: Instruct the model to analyze the power dynamic and visual violence in the image alongside the text, emphasizing that subverting sexist tropes through hostile imagery often falls under the ""JUDGEMENTAL"" classification.",
+211887,-,-,OK: coincide.,
+210794,DIRECT,DIRECT,OK: coincide.,
+210298,-,-,OK: coincide.,
+210176,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, moralizing tone directed at the subject's behavior, which characterizes a judgemental stance rather than a simple direct statement.
+SUGGESTION: The model should analyze the rhetorical question and the use of derogatory slurs as indicators of social posturing and moral superiority; emphasize the intent to belittle the subject's character in the prompt.",
+211009,DIRECT,DIRECT,OK: coincide.,
+210917,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the text as JUDGEMENTAL, ignoring that the statement is a meta-commentary on the misuse of the term ""mansplaining"" rather than a sexist attack.
+SUGGESTION: Instruct the model to distinguish between irony or defensive discourse and actual sexist stereotyping; emphasize that reflexive usage of a term does not inherently constitute bias.",
+210848,-,-,OK: coincide.,
+211881,-,-,OK: coincide.,
+211393,DIRECT,DIRECT,OK: coincide.,
+211549,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the meme uses a sexually suggestive image to mockingly recontextualize a mundane scenario, which constitutes a form of judgmental or objectifying humor. 
+SUGGESTION: Instruct the model to analyze the incongruity between the innocent text and the adult-oriented visual, as this juxtaposition is intended to be critical or demeaning towards the subject in the image.",
+210288,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211248,DIRECT,DIRECT,OK: coincide.,
+211105,-,-,OK: coincide.,
+211628,-,-,OK: coincide.,
+211561,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210553,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the mocking, comparative structure intended to demean modern masculinity by contrasting it with historical tropes of strength. 
+SUGGESTION: Instruct the model to analyze the implicit derogatory subtext and the societal degradation narrative established by the juxtaposition of images.",
+211755,-,-,OK: coincide.,
+211472,-,-,OK: coincide.,
+211391,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210030,DIRECT,DIRECT,OK: coincide.,
+211800,-,-,OK: coincide.,
+211498,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that labeling women as ""crazy"" is a condescending, judgmental trope rather than a neutral or direct statement.
+SUGGESTION: Focus on the derogatory, gender-coded nature of the word ""crazy"" and prioritize identifying social stereotypes that characterize women's behavior as inherently flawed.",
+211357,DIRECT,DIRECT,OK: coincide.,
+210077,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the judgmental tone and the disparaging contrast between the requirements for men and the single, reductionist requirement for women.
+SUGGESTION: Focus on the derogatory nature of the comparison and the objectifying visual context; emphasize detecting condescending generalizations rather than just factual lists.",
+211163,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as sexist because it misread a well-known comedic meme as a generalized attack on men.
+SUGGESTION: Focus on identifying cultural context and internet satire; emphasize that quoting popular meme formats to mock defensive rhetoric does not constitute directed sexism.",
+210883,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text enforces gender-based roles, shifting it from a direct statement to a judgemental assertion about male responsibility.
+SUGGESTION: Focus on identifying prescriptive language regarding gendered tasks and emphasize in the prompt that enforcing ""traditional"" duties is classified as JUDGEMENTAL.",
+210930,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211847,DIRECT,DIRECT,OK: coincide.,
+210081,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the content relies on gendered stereotypes to judge and belittle women’s preferences through a mocking, condescending tone.
+SUGGESTION: The model should be prompted to analyze how memes utilize visual contrasts to disparage specific demographics, specifically identifying judgmental framing that presents personal bias as a universal social critique.",
+210174,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the meme uses a disparaging slur to generalize and mock women's perceived incompetence, which constitutes a judgmental stereotype rather than a direct, neutral statement.
+SUGGESTION: Focus on the derogatory intent behind gender-based generalizations and emphasize that the combination of a gendered slur with a mocking image denotes a judgmental attitude.",
+210031,DIRECT,DIRECT,OK: coincide.,
+210322,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as judgmental, failing to recognize that this is a self-deprecating humorous meme about a childhood memory rather than an attack on a specific group.
+SUGGESTION: Focus on identifying the intent as humorous self-reflection; emphasize distinguishing between personal anecdotes and discriminatory social commentary in the prompt instructions.",
+211396,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as sexist; the meme is a satirical commentary on modern gender discourse rather than a direct or judgmental attack on women.
+SUGGESTION: Instruct the model to distinguish between political satire regarding gender identity and genuine sexist abuse by focusing on the lack of derogatory slurs or discriminatory intent toward women.",
+210376,-,-,OK: coincide.,
+211244,DIRECT,DIRECT,OK: coincide.,
+211294,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210929,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211588,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the meme uses a mocking, judgmental tone to ridicule the absurdity and lack of narrative consistency in adult industry tropes. 
+SUGGESTION: Instruct the model to analyze the sarcastic juxtaposition between the ""disappointed fan"" reaction image and the text, focusing on how this format inherently expresses a judgmental attitude toward specific social or behavioral patterns.",
+211956,-,-,OK: coincide.,
+210018,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, generalizing tone regarding women's motives, which characterizes the content as judgemental rather than merely descriptive.
+SUGGESTION: Focus on identifying subjective characterizations and gender-based generalizations; emphasize in the prompt the distinction between stating an opinion and making a disparaging value judgment about a group.",
+210456,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+211028,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, likely misinterpreting the juxtaposition of an abstract cartoon and a diagram of female anatomy as a derogatory comment.
+SUGGESTION: The model should recognize that the text ""pood a b c d"" is nonsensical gibberish lacking any hostile intent or gender-based targeting; the prompt should emphasize distinguishing between incoherent internet memes and actual sexist discourse.",
+210799,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the pejorative nature of the label ""delusional,"" which characterizes the woman's agency as inherently irrational rather than stating a direct fact.
+SUGGESTION: The model should prioritize identifying subjective, demeaning adjectives; instruct the prompt to distinguish between neutral descriptions and labels that pathologize a woman's decisions or mental state.",
+210121,-,-,OK: coincide.,
+212005,DIRECT,DIRECT,OK: coincide.,
+210269,-,DIRECT,"CRITIQUE: The model incorrectly identified this as ""DIRECT"" sexism, but the content is a harmless ""boys vs. girls"" meme template that relies on lighthearted stereotypes rather than denigrating women. 
+SUGGESTION: Instruct the model to distinguish between playful comparative tropes and actual sexist hostility; emphasize that cultural memes portraying different interests are generally non-sexist.",
+212000,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text is primarily expressing a subjective, insulting assessment of appearance rather than a direct threat or accusation.
+SUGGESTION: Focus on the derogatory, appearance-based adjectives like ""ugly"" and the mocking tone to distinguish JUDGEMENTAL content from purely DIRECT statements.",
+212001,DIRECT,-,"CRITIQUE: The model failed to recognize the use of the gendered slur ""bitch"" as a direct expression of sexist hostility in this context.
+SUGGESTION: The model should be instructed to identify gender-based pejoratives used to demean others and prioritize the aggressive, confrontational tone present in both the text and the imagery.",
+211592,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the pejorative nature of the label ""pathetic"" applied to familial roles, which shifts the content from a neutral or direct scenario to a clearly judgmental tone.
+SUGGESTION: Focus on identifying loaded adjectives that express subjective disdain and ensure the prompt emphasizes evaluating the emotional valence of descriptors alongside the situational context.",
+212004,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that using the term ""bitch"" to insult someone's appearance constitutes a disparaging, judgmental attack rather than a neutral or direct observation.
+SUGGESTION: Instruct the model to prioritize the derogatory nature of targeted slurs and insults as clear indicators of judgmental content, regardless of the accompanying image context.",
+210022,DIRECT,DIRECT,OK: coincide.,
+211186,-,-,OK: coincide.,
+210225,DIRECT,DIRECT,OK: coincide.,
+210907,DIRECT,DIRECT,OK: coincide.,
+211031,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the sarcastic, judgmental tone used to mock economic claims by highlighting the personal struggle of a low-wage worker.
+SUGGESTION: Focus on the juxtaposition between official economic narratives and the reality of working-class poverty; emphasize identifying irony and social commentary in visual satire.",
+210146,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, failing to recognize that ""basic bitch"" is used here as a common cultural slang expression rather than a targeted sexist attack.
+SUGGESTION: Instruct the model to differentiate between aggressive colloquialisms and expressions that disparage individuals based on gender; emphasize that pop-culture references like Judge Judy memes often use hyperbolic insults that do not qualify as systemic sexism.",
+211473,-,-,OK: coincide.,
+210926,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210651,-,-,OK: coincide.,
+211993,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as sexist; the text is a rhetorical question challenging or mocking sexist viewpoints rather than promoting them.
+SUGGESTION: Instruct the model to analyze the intent behind the rhetoric to determine if the speaker is attacking an identity group or criticizing an offensive premise.",
+210327,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the ""laser eyes"" edit, which is a visual trope specifically used to depict a character as judgmental or aggressive toward the other.
+SUGGESTION: Instruct the model to analyze visual modifiers like laser eyes as indicators of hostile intent or judgment, even when the text itself is nonsensical or philosophical.",
+210889,DIRECT,DIRECT,OK: coincide.,
+210144,-,-,OK: coincide.,
+210971,DIRECT,DIRECT,OK: coincide.,
+210219,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text utilizes an ironic, comparative framing to promote derogatory generalizations about women rather than acting as a simple, direct statement.
+SUGGESTION: Instruct the model to analyze the implicit intent behind the juxtaposition of misogynistic slurs with performative praise to identify the underlying judgmental framing.",
+211509,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to identify the derogatory labeling of the woman as a ""bitch,"" which constitutes a subjective moral judgment rather than a neutral or direct statement.
+SUGGESTION: Instruct the model to prioritize identifying pejorative slurs and name-calling as indicators of a judgmental tone, distinguishing them from purely factual or descriptive communication.",
+210550,DIRECT,DIRECT,OK: coincide.,
+211563,-,-,OK: coincide.,
+210161,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the term ""bitches"" combined with the mocking tone constitutes a judgmental generalization rather than a direct statement.
+SUGGESTION: Instruct the model to prioritize the derogatory intent behind gender-coded slurs and the mocking subtext of the ""X be like"" meme format.",
+211819,DIRECT,DIRECT,OK: coincide.,
+211734,-,-,OK: coincide.,
+210821,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that ""I hate women"" is a subjective, hostile generalization that categorizes the entire group as targets of disdain, shifting it from a direct statement into a judgmental one.
+SUGGESTION: The model should focus on identifying subjective emotional expressions of hatred rather than literal descriptive statements; emphasize prompts that distinguish between objective observations and prejudiced, value-based characterizations.",
+211826,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, moralizing tone regarding a character's clothing choice, which transcends a simple observation. 
+SUGGESTION: Instruct the model to categorize prescriptive comments about women's attire as JUDGEMENTAL and to weigh the shaming undertone of the text higher than its descriptive components.",
+210822,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as JUDGEMENTAL because it misinterpreted the meta-commentary on societal reactions to hate speech as an expression of sexism itself. 
+SUGGESTION: Instruct the model to analyze the satirical structure of the image, which highlights double standards rather than promoting sexist ideologies, to differentiate between criticizing hate and participating in it.",
+211143,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the mocking intent of the post, which uses specific aesthetic and textual markers to ridicule and judge the subject’s standards.
+SUGGESTION: Instruct the model to analyze the contrast between the text's hyper-specific demands and the visual presentation; emphasize identifying ""satirical"" or ""demeaning"" intent rather than just the literal, direct phrasing.",
+210180,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text employs a gender-based pejorative to condescendingly mock and criticize women's behavior, which goes beyond a direct statement into character assassination.
+SUGGESTION: Instruct the model to analyze the intent behind gendered slurs and focus on the condescending tone that frames the target group as hypocritical or flawed.",
+211793,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the sarcastic, mocking tone used to diminish claims of oppression, which shifts the classification from a neutral statement to a judgmental one.
+SUGGESTION: Instruct the model to analyze the gap between the mundane image of friends getting ready and the loaded term ""oppressed"" to identify dismissive, judgmental subtext.",
+210561,DIRECT,DIRECT,OK: coincide.,
+211091,-,-,OK: coincide.,
+211708,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, failing to recognize that the term ""sweetheart"" in this context is an ironic or mocking political meme rather than a sexist attack.
+SUGGESTION: Instruct the model to analyze the intent behind honorifics and focus on whether they carry harmful gender-based power dynamics or are merely rhetorical expressions; emphasize context-dependent irony over keyword detection.",
+211304,-,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified this as judgmental because it interpreted the controversial political statement as an attack, whereas the content is a satirical commentary on social movements rather than directed sexism against an individual or group.
+SUGGESTION: The model should focus on the distinction between inflammatory political rhetoric and actual instances of sexism; emphasize the importance of identifying irony and meme-based satire to avoid mislabeling contentious sociopolitical discourse.",
+211927,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text and image context imply a judgmental tone by objectifying the woman to serve a social convenience. 
+SUGGESTION: Focus on identifying implied social commentary and dehumanizing language; emphasize the need to evaluate how visual juxtaposition creates derogatory meaning.",
+210527,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that the meme uses a visual metaphor to imply hypocrisy and moral blindness, which is inherently judgmental toward the target group.
+SUGGESTION: Instruct the model to analyze the figurative meaning behind memes and identify when the imagery (in this case, the blind person emoji) is used to mock or criticize a specific group's values.",
+211976,JUDGEMENTAL,DIRECT,"CRITIQUE: The model incorrectly labeled the content as DIRECT, failing to recognize that ""Woman logic"" is a broad, sweeping generalization intended to demean and mock an entire gender's cognitive processes.
+SUGGESTION: The model should focus on essentialized or stereotypical framing like ""Woman logic"" which acts as a value judgment rather than a simple statement; emphasize identifying disparaging group-based generalizations in the prompt.",
+210615,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210013,DIRECT,DIRECT,OK: coincide.,
+211955,-,-,OK: coincide.,
+210609,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the pejorative framing of the text, which uses the labels ""spoiltmodernwoman"" to mock and condescend to the subject's perspective.
+SUGGESTION: Focus on the meta-textual context of the image source and derogatory labeling, emphasizing that the intent is to belittle the speaker's viewpoint rather than present a neutral statement.",
+210441,DIRECT,-,"CRITIQUE: The model failed to recognize that the text and image together directly challenge gender equality narratives by implying a deliberate erasure of men's issues.
+SUGGESTION: Focus on the adversarial framing of the meme, which uses a dismissive reaction image to explicitly target and invalidate the concept of gender equality.",
+210364,DIRECT,DIRECT,OK: coincide.,
+210727,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the mocking tone and the gendered stereotype inherent in presenting an elderly woman as being offered birth control instead of age-appropriate medical care. 
+SUGGESTION: Focus on the juxtaposition of the visual imagery (elderly woman) with the text (birth control) to identify satirical and derogatory intent; emphasize identifying underlying gender-based tropes in the prompt instructions.",
+211382,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the mocking, critical tone directed at ""modern writers"" and their approach to female representation.
+SUGGESTION: Instruct the model to analyze the sarcastic intent behind the meme template and identify judgmental language targeting specific groups or creative ideologies.",
+211030,-,-,OK: coincide.,
+211211,DIRECT,DIRECT,OK: coincide.,
+211719,-,-,OK: coincide.,
+211917,DIRECT,-,"CRITIQUE: The model failed to recognize that the text dismisses gender-based concerns by directly challenging the validity of the women's movement.
+SUGGESTION: Focus on the rhetorical dismissal of gender equality protests and instruct the model to classify direct efforts to invalidate feminist discourse as DIRECT sexism.",
+210512,-,-,OK: coincide.,
+211862,DIRECT,DIRECT,OK: coincide.,
+211857,DIRECT,DIRECT,OK: coincide.,
+211623,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism, whereas this is a common internet meme format that does not target or denigrate women.
+SUGGESTION: Instruct the model to distinguish between suggestive tropes and actual hate speech by focusing on whether the content expresses prejudice or bias against a protected group.",
+211835,-,DIRECT,"CRITIQUE: The prediction is incorrect because the text describes specific game mechanics and character animation in a neutral, observational tone without implying sexism or moral judgment. 
+SUGGESTION: The model should focus on the distinction between objective descriptions of gaming features and targeted gender-based hostility; emphasize in the prompt that descriptive gaming commentary is not inherently sexist.",
+210903,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+210466,-,DIRECT,"CRITIQUE: The prediction is incorrect because the meme relies on cultural sarcasm and a pop-culture reference rather than a direct or judgemental attack on women.
+SUGGESTION: The model should recognize that mocking a political stance or archetype does not inherently constitute sexist discrimination; emphasize identifying specific targets of hatred versus general mockery.",
+211164,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT sexism because it focuses on a critical reaction to a specific argumentative trope (""not all men"") rather than promoting discrimination or hatred based on gender.
+SUGGESTION: Instruct the model to distinguish between debating gender-related social discourse and engaging in sexist attacks, emphasizing that expressing frustration with a common internet defense does not constitute sexism.",
+210899,-,-,OK: coincide.,
+211863,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text employs slut-shaming language to impose a moral judgment on the parent's character rather than simply stating a fact.
+SUGGESTION: Focus on the derogatory, evaluative terminology used to attack the subject's parenting and morality; emphasize in the prompt that labels involving character defamation or moral policing should be categorized as JUDGEMENTAL.",
+211333,-,-,OK: coincide.,
+211293,-,-,OK: coincide.,
+210476,DIRECT,DIRECT,OK: coincide.,
+211141,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the content uses a gendered stereotype to mock and judge women's competence rather than making a direct statement.
+SUGGESTION: Instruct the model to analyze the sarcastic juxtaposition between the text and the image, focusing on how it belittles women through stereotypical assumptions about mechanical inability.",
+210886,DIRECT,DIRECT,OK: coincide.,
+210320,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the content relies on mocking caricatures (""fake feminists"" vs. ""real feminists"") to pass a subjective, disparaging moral judgment on ideological groups. 
+SUGGESTION: Instruct the model to prioritize the identification of biased, comparative labeling and mocking visual representations over literal phrasing, as these are hallmarks of judgemental content.",
+210957,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the gender-based stereotyping that characterizes girls as insecure and boys as overconfident, which constitutes judgmental sexism.
+SUGGESTION: Instruct the model to analyze comparative tropes about gender traits and focus on the mocking tone used to enforce these behavioral stereotypes.",
+211879,-,DIRECT,"CRITIQUE: The model incorrectly identified the text as DIRECT, failing to recognize that this is a benign meme comparing fictional characters to a comedic cinematic icon. 
+SUGGESTION: The model should focus on the lack of derogatory intent or gender-based discrimination; emphasize distinguishing between subjective humor/pop-culture memes and genuine sexist hostility.",
+210310,-,DIRECT,"CRITIQUE: The model incorrectly identified this as DIRECT sexism; however, the content is a lighthearted domestic observation about a messy kitchen, which does not promote harmful stereotypes or hostility toward a gender.
+SUGGESTION: Focus on differentiating between common domestic humor and genuine sexism; emphasize context clues that indicate personal experience or joking tone rather than intent to demean or generalize a protected group.",
+211828,DIRECT,DIRECT,OK: coincide.,
+211886,DIRECT,DIRECT,OK: coincide.,
+210390,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize the comparative nature of the meme, which uses gender-based stereotypes to ridicule and judge the behaviors of different groups.
+SUGGESTION: Instruct the model to analyze comparative structures that rely on gender generalizations and emphasize the intent to mock or belittle specific social behaviors.",
+211745,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as judgmental, failing to recognize that it is a straightforward instruction regarding religious conduct rather than a subjective moral condemnation or insult. 
+SUGGESTION: Focus on the instructional nature of the statement and classify it as ""DIRECT"" because it outlines a specific rule of behavior without attacking the character of the subjects.",
+210958,DIRECT,JUDGEMENTAL,"CRITIQUE: The model incorrectly identified the content as JUDGEMENTAL, ignoring that the text and imagery are providing a direct, observable depiction of stereotypical sexist ""guy logic"" rather than expressing an external moral judgment.
+SUGGESTION: Focus on the descriptive nature of the meme, which captures a specific social interaction rather than judging it, and emphasize distinguishing between observational representations and subjective condemnations in the prompt.",
+211667,-,-,OK: coincide.,
+210357,-,DIRECT,"CRITIQUE: The model incorrectly identified the content as DIRECT, failing to recognize that it is a nonsensical meme rather than a sexist statement.
+SUGGESTION: Focus on classifying only content that targets gender; emphasize ignoring general humor, absurdity, or trivia to ensure accurate categorization.",
+210915,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the condescending, generalizing tone directed at women, which transcends mere directness and enters the realm of judgmental sexism.
+SUGGESTION: Focus on the aggressive visual cue of the pointing finger combined with the demeaning phrase ""Woman, you're wrong,"" and emphasize prompt instructions to detect patronizing attitudes towards gender.",
+210754,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the text promotes a normative expectation of male behavior, which is a value-based judgment rather than a direct statement.
+SUGGESTION: Focus on identifying subjective characterizations of gender roles; emphasize that expressions implying ""how people should act"" based on gender belong in the JUDGEMENTAL category.",
+210604,-,DIRECT,"CRITIQUE: The model incorrectly identified the text as DIRECT sexism, failing to recognize that the content is a humorous subversion of traditional gender roles rather than a discriminatory attack.
+SUGGESTION: The model should be instructed to identify irony and context-flipping; emphasize training on detecting benign jokes that intentionally defy stereotypes.",
+210333,DIRECT,DIRECT,OK: coincide.,
+210096,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize the judgmental framing, which characterizes the woman's behavior as manipulative or performative rather than merely describing a factual event.
+SUGGESTION: Instruct the model to analyze the underlying tone and gendered assumptions in the text; emphasize identifying condescending or derogatory portrayals of women's intimate actions.",
+211530,DIRECT,DIRECT,OK: coincide.,
+211579,JUDGEMENTAL,-,"CRITIQUE: The model failed to recognize that ""Smash or Pass"" is a sexually objectifying framing, even when applied to a man as a joke, which classifies as judgmental behavior.
+SUGGESTION: Instruct the model to prioritize the sexualized ""Smash or Pass"" caption and the visual context of the bra over the nonsensical, jumbled text in the background.",
+211078,DIRECT,DIRECT,OK: coincide.,
+211138,DIRECT,DIRECT,OK: coincide.,
+210154,DIRECT,DIRECT,OK: coincide.,
+210437,-,-,OK: coincide.,
+211296,-,-,OK: coincide.,
+210218,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction is incorrect because the model focused on the literal assertion rather than the underlying generalizing critique of a social movement.
+SUGGESTION: The model should analyze the subjective, accusatory tone toward ""feminist politics"" and consider how such broad, negative framing of a group characterizes the content as judgmental.",
+211076,DIRECT,DIRECT,OK: coincide.,
+211985,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that ""Women's logic"" is a gendered generalization used to condescendingly mock women's cognitive processes rather than providing a direct statement of fact.
+SUGGESTION: Focus on stereotypical generalizations and disparaging framing; emphasize detecting tropes that demean or attribute irrational behavior to a specific gender.",
+211831,-,-,OK: coincide.,
+211822,DIRECT,DIRECT,OK: coincide.,
+211172,-,DIRECT,"CRITIQUE: The model incorrectly identified the text as DIRECT, failing to recognize that the statement relies on humor and stereotype-defying subversion rather than promoting sexism.
+SUGGESTION: Instruct the model to prioritize the context of intent and to differentiate between lighthearted, identity-focused irony and genuinely discriminatory, misogynistic messaging.",
+210692,DIRECT,DIRECT,OK: coincide.,
+210880,JUDGEMENTAL,DIRECT,"CRITIQUE: The model failed to recognize that the term ""toxic women"" is a subjective, derogatory generalization, moving the content from a simple statement to a judgmental attack.
+SUGGESTION: Instruct the model to prioritize identifying loaded, disparaging adjectives that characterize groups of people as ""toxic"" or ""bad,"" as these are hallmark indicators of judgemental content.",
+210505,DIRECT,JUDGEMENTAL,"CRITIQUE: The model misinterpreted the statement as a subjective moral judgment rather than identifying it as a direct, explicit assertion about gender-based double standards.
+SUGGESTION: Focus on the declarative, ""plain-speak"" structure of the text; emphasize that the statement presents a premise as a factual claim to categorize it as DIRECT.",

@@ -1,0 +1,159 @@
+improved_prompt,notes
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions & Differentiation Rules:
+- IDEOLOGICAL-INEQUALITY: Anti-feminist messaging, denial of structural inequality, or portraying men as victims of gender equality. Focus on systemic beliefs and power hierarchies rather than individual interactions.
+- STEREOTYPING-DOMINANCE: Explicit or implied assignment of traditional/hierarchical roles (e.g., domestic service, obedience, submissiveness). Includes ""nice guy"" tropes that frame behavioral expectations as a transaction. Differentiate from MISOGYNY by focusing on role enforcement rather than personal attacks.
+- OBJECTIFICATION: Reduction of a person to a body, a commodity, or a sexual utility. Focus on the ""sexualized gaze"" or aesthetic commodification. Distinguish from SEXUAL-VIOLENCE: objectification is the act of treating someone as an object, whereas sexual violence involves harm, coercion, or threat.
+- SEXUAL-VIOLENCE: Aggressive sexual insinuations, threats, or explicit depiction of non-consensual acts. Must contain an element of physical or sexual harm/coercion. Do not label simple sexualization or voyeurism as violence unless it includes a threat or act of aggression.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: Targeted hatred, dehumanization, or direct verbal aggression toward women. Do not label generic slang, non-targeted insults, or ironic/satirical meta-discourse as violence. Only apply when there is explicit intent to express contempt or malice toward women as a group or individual.
+
+Mandatory procedure:
+1. Analyze text and image jointly to determine the final meaning.
+2. Evaluate EACH category independently. Do not stop at the first label found.
+3. Apply rigorous screening:
+   - Satire/Irony Check: If the content is clearly satirical, non-malicious, or self-deprecating, do not label as MISOGYNY-NON-SEXUAL-VIOLENCE or SEXUAL-VIOLENCE.
+   - Hierarchy vs. Aggression: If the content describes a power dynamic or stereotype (e.g., ""women belong in the kitchen""), tag STEREOTYPING-DOMINANCE or IDEOLOGICAL-INEQUALITY, not MISOGYNY-NON-SEXUAL-VIOLENCE, unless the content also contains active verbal aggression or hatred.
+   - Commodity vs. Violence: If the content focuses on physical appearance or sexualized viewing, tag OBJECTIFICATION. Only add SEXUAL-VIOLENCE if there is a threat or implication of non-consensual behavior.
+4. If a meme is multifaceted (e.g., uses a domestic stereotype to express a misogynistic insult), apply ALL relevant labels.
+5. If no sexist category applies, use ""-"". If at least one applies, do not include ""-"".
+
+Important rules:
+- Avoid single-label bias: scan for primary and secondary layers of harm.
+- Mere mention of women, feminism, or relationships is not inherently sexist. Look for a stance that reproduces inequality, forces roles, or promotes violence.
+- Do not tag generic insults as MISOGYNY-NON-SEXUAL-VIOLENCE unless they are clearly rooted in gender-based contempt.
+
+Required format:
+Return ONLY a Python list with the final labels.
+Do not add any explanation or conversational filler.",Prompts generados con backend gemini
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions and Nuance Constraints:
+- IDEOLOGICAL-INEQUALITY: Messages denying gender inequality, portraying men as victims of feminism, or promoting systemic anti-feminist worldviews. Differentiate this from interpersonal aggression; it refers to structural/social power dynamics.
+- STEREOTYPING-DOMINANCE: Assignment of rigid gender roles (e.g., domesticity, submissiveness, or male entitlement to space/leadership). Identify these even when framed as ""nice"" or casual tropes.
+- OBJECTIFICATION: Reducing a woman to a commodity, aesthetic object, or sexualized body part. If the content displays a sexualized gaze without physical threats, coercion, or non-consensual implications, use this label instead of SEXUAL-VIOLENCE.
+- SEXUAL-VIOLENCE: Must involve explicit or strongly implied sexual coercion, threats, non-consensual acts, or violent sexualized degradation. Do not use this for mere objectification or crude sexual humor/slang that lacks a component of violence or power-based threat.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: Targeted contempt, hatred, or dehumanization of women as a class. Distinguish this from satire, irony, or generic internet slang; the target must be clearly denigrated for being women. Do not label non-malicious irony or playful banter as violence.
+
+Mandatory procedure:
+1. Analyze text and image jointly to determine the primary intent. Evaluate if the content is satirical/ironic; if so, apply violence-related labels only if the core message remains a genuine threat or expression of hate.
+2. Exhaustive Step-by-Step Scan: You MUST evaluate the input against every category independently. Check for structural inequality, role enforcement, commodification, and aggression.
+3. Multi-label Check: Never stop at the most obvious label. A meme often contains layers (e.g., a meme can simultaneously be STEREOTYPING-DOMINANCE AND OBJECTIFICATION).
+4. Differentiation Logic:
+   - If the content is structural/ideological, prioritize IDEOLOGICAL-INEQUALITY or STEREOTYPING-DOMINANCE.
+   - If the content is aggressive/interpersonal, prioritize MISOGYNY-NON-SEXUAL-VIOLENCE or SEXUAL-VIOLENCE.
+   - If the content is aesthetic/reductive, prioritize OBJECTIFICATION.
+5. If at least one sexist category applies, DO NOT include ""-"". Use ""-"" ONLY if no sexist category applies.
+
+Important rules:
+- Irony/Humor: Only label as sexist if the final message reinforces the harmful stereotype or bias.
+- Slang: Do not label generic, non-targeted insults as MISOGYNY-NON-SEXUAL-VIOLENCE.
+- Context: Merely mentioning gender, feminism, or relationships is not inherently sexist. Evidence of reproduction or legitimation of harm is required.
+
+Required format:
+Return ONLY a Python list with the final labels.
+Do not add any explanation.",Prompts generados con backend gemini
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions:
+- IDEOLOGICAL-INEQUALITY: anti-feminist messages, denial or minimization of gender inequality, rejection of equality, or portraying men as victims of feminism or gender equality. Focuses on structural power narratives and systemic bias.
+- STEREOTYPING-DOMINANCE: explicit or clearly implied assignment of traditional/hierarchical gender roles (e.g., women should serve, obey, care; men should dominate). Includes ""nice guy"" tropes and behavioral expectations that enforce gender-based hierarchy.
+- OBJECTIFICATION: sexual objectification or reduction of a woman to her body, appearance, or sexual utility. This is distinct from violence; it is the commodification of the female form.
+- SEXUAL-VIOLENCE: aggressive sexual insinuations, sexual harassment, sexual coercion, or explicit threats of sexual harm. Distinguish this from mere objectification: it requires an element of force, non-consensual threat, or physical coercion.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: explicit, targeted misogynistic hatred, humiliation, dehumanization, or severe verbal aggression directed at women for being women. Do not label generic slang or non-targeted insults as violence unless they express systematic, identity-based contempt.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Determine the final, nuanced meaning. Evaluate intent: is the content satirical/critical, or does it genuinely promote harm/prejudice? Apply a conservative threshold: if the intent is clearly ironic or meta-discourse, favor the absence of harmful labels unless the irony reinforces a structural harm.
+3. Perform a step-by-step evaluation for EACH of the five categories:
+   a. Check for Structural Bias (IDEOLOGICAL-INEQUALITY / STEREOTYPING-DOMINANCE).
+   b. Check for Commodity Reduction (OBJECTIFICATION).
+   c. Check for Direct Harm (SEXUAL-VIOLENCE / MISOGYNY-NON-SEXUAL-VIOLENCE).
+4. Mandatory Multi-Label Check: Even after identifying a primary message, explicitly re-scan the content to see if secondary tropes (e.g., a meme about a housewife that also treats her as a decorative object) are present. Avoid single-label bias; if multiple labels fit, include all.
+5. If at least one sexist category applies, DO NOT include ""-"". Use ""-"" ONLY if no sexist category applies.
+
+Important rules:
+- Differentiate structural discrimination (ideology/stereotypes) from interpersonal aggression (violence).
+- Sexual violence requires threats of coercion or physical harm; do not collapse sexualized imagery (objectification) into sexual violence.
+- Misogynistic violence requires genuine, targeted hatred/contempt; do not label slang, sarcasm, or crude humor as violence unless there is a clear, malicious, or systemic threat.
+- Mere mention of feminism, women, or relationships is not inherently sexist; there must be a reproductive or legitimizing stance of inequality/prejudice.
+- If in doubt regarding a hostile label (e.g., interpreting irony as aggression), favor the more conservative interpretation unless there is clear, unambiguous evidence of harm.
+
+Required format:
+Return ONLY a Python list with the final labels.
+Do not add any explanation.",Prompts generados con backend gemini
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions and Nuanced Rules:
+- IDEOLOGICAL-INEQUALITY: Messages denying gender inequality, rejecting feminism as a threat to men, or portraying men as victims of equality. Focus on structural/systemic power discourse.
+- STEREOTYPING-DOMINANCE: Assignment of rigid gender roles or hierarchical expectations (e.g., domestic servitude, submissiveness, ""nice guy"" behavioral expectations). Include here content that reinforces traditional power dynamics even if the tone is ""casual.""
+- OBJECTIFICATION: Reduction of a person to a sexualized commodity, body part, or object of aesthetic utility. Distinguish from sexual violence by the absence of non-consensual acts or threats.
+- SEXUAL-VIOLENCE: Must involve explicit or clearly implied threats of physical coercion, non-consensual acts, or aggressive sexual harassment. Do not label purely sexualized imagery as violence if there is no threat or coercion.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: Explicit, directed hostility, dehumanization, or hate speech targeting women for being women. Do not label generic, non-targeted internet slang or crude sarcasm as misogyny unless there is specific, identity-based contempt.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Filter for Intent: Determine if the content is genuine harm/hostility or satire/humor. If the content is clearly ironic or satirical, exclude labels for violence unless there is a credible, non-ironic threat.
+3. Assess Structural vs. Interpersonal: 
+   - If the content discusses systemic roles, use IDEOLOGICAL-INEQUALITY or STEREOTYPING-DOMINANCE. 
+   - If the content expresses direct aggressive hatred, use MISOGYNY-NON-SEXUAL-VIOLENCE.
+4. Evaluate EACH of the five sexist categories independently:
+   - Check for OBJECTIFICATION (commodity focus) vs. SEXUAL-VIOLENCE (threat/coercion focus).
+   - Check for STEREOTYPING-DOMINANCE (role enforcement) vs. MISOGYNY-NON-SEXUAL-VIOLENCE (targeted hatred).
+5. For every input, you must verify at least two categories to check for potential overlap (e.g., an image that is both objectifying and enforcing a stereotype).
+6. If there is at least one sexist category, DO NOT include ""-"".
+7. Use ""-"" only if no sexist category applies after rigorous evaluation.
+
+Important rules:
+- Avoid ""Single-Label Bias"": Scan for all overlapping layers of harm. 
+- Mere mention of feminism or women is not sexism. There must be a stance that reproduces, legitimizes, or expresses sexism.
+- Distinguish between ""crude"" and ""violent"": Slang is not automatically MISOGYNY-NON-SEXUAL-VIOLENCE.
+- Distinguish between ""visual appeal"" and ""violence"": An attractive subject is not necessarily SEXUAL-VIOLENCE.
+
+Required format:
+Return ONLY a Python list with the final labels (e.g., [""LABEL1"", ""LABEL2""]).
+Do not add any explanation or conversational filler.",Prompts generados con backend gemini

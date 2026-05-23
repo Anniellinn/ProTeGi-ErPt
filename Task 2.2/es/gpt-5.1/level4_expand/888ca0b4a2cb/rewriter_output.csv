@@ -1,0 +1,368 @@
+improved_prompt,notes
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación, orden, reproche o estereotipo sexista dirigido a mujeres, hombres o identidades de género como mensaje final del meme. Incluye mensajes en forma de orden, sugerencia, reproche o preferencia personal dirigidos a un género o a personas por su género.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas. El objetivo de la crítica es el sexismo o quien lo ejerce, no el género víctima del sexismo.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión (por pasos y prioridades):
+1. Identifica si hay referencia a género (mujeres, hombres, chicas, tíos, feministas, “las de siempre”, etc.) o a un grupo implícito por contexto visual (p. ej. solo mujeres en la imagen, cartel 8M, símbolos de género).
+2. Determina si hay ataque, burla, reproche, orden, desprecio o estereotipo hacia ese género o hacia personas por su género.
+3. Distingue denuncia/relato de ataque:
+   - Si el texto describe, cita o relata abusos, violencias o situaciones sexistas (p. ej. acoso, agresiones, discriminación) con intención de informar, denunciar o pedir que se detenga esa conducta, NO clasifiques como JUDGEMENTAL por esa sola razón. Pregunta: ¿el objetivo del mensaje es parar/visibilizar una conducta o atacar a un género?
+   - Indicios de denuncia/relato: palabras como “denuncia”, “denuncio”, “basta de”, “no es no”, “stop”, “por favor no”, “esto me pasó”, comillas que citan agresores, formato de titular de noticia o captura de pantalla, imágenes de protestas, carteles, víctimas, campañas, testimonios en primera persona que narran abuso.
+   - Si el meme se limita a relatar/visibilizar violencia o sexismo contra un género (como víctima) sin atacar a ese género, clasifica como “-”, salvo que además ridiculice o desprecie de forma clara a algún género.
+4. Decide la postura final del meme:
+   - Si el meme respalda o reproduce un mensaje sexista → DIRECT
+   - Si el meme critica, parodia, desmonta o presenta como incorrecto o ridículo el mensaje sexista → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Reglas específicas para DIRECT vs JUDGEMENTAL:
+- DIRECT:
+  - Mensajes dirigidos a un género o a personas por su género con órdenes, sugerencias, reproches o límites personales:
+    - ejemplos (tipo): “mujeres, cállense”, “hombres como tú no se acercan”, “no me hables si eres feminista”, “yo no salgo con tías que…”.
+  - Acusaciones o reproches directos a un grupo por su género:
+    - ejemplos (tipo): “ustedes las mujeres siempre mienten”, “los hombres solo quieren sexo”, “mujeres así arruinan todo”.
+  - Preferencias o límites personales en primera persona dirigidos a personas por su género:
+    - ejemplos (tipo): “no me gustan los hombres que lloran”, “yo no salgo con mujeres con hijos”.
+    - Incluso si son experiencias o gustos personales, si se dirigen explícitamente a un género o lo excluyen, clasifica como DIRECT (mensaje dirigido).
+  - Uso de vocativos grupales y señalamiento visual:
+    - “mujeres”, “tías”, “ellas”, “los hombres”, “ustedes”, flechas o etiquetas sobre mujeres/hombres en la imagen que acompañan reproches, órdenes o culpas.
+- JUDGEMENTAL:
+  - Valoraciones insultantes, generalizaciones o burlas sobre un género o sobre grupos relacionados con género (p. ej. feministas, “machitos”) cuando el propósito es menospreciar o ridiculizar:
+    - ejemplos (tipo): “las feministas son unas exageradas”, “los machitos dan risa”, “así de ridículos se ven los que dicen que el feminismo…”.
+  - Sarcasmos o bromas que usan estereotipos de género para ridiculizar a ese grupo, aunque estén disfrazados de “humor”.
+  - Contenidos que critican explícitamente conductas o discursos sexistas:
+    - ejemplos (tipo): “si piensas que ‘no es no’ es exagerado, el problema eres tú”, “así se ve un machito ofendido”, “qué valiente decirle que exagere cuando la acosan”.
+  - Juicios despectivos, sarcasmos o estereotipos aunque se expresen en clave irónica o mediante plantillas de meme conocidas por su burla.
+- Separación clara:
+  - Si hay imperativos, instrucciones o mensajes que dicen a un grupo qué debe hacer/ser (haz/no hagas/te prohíbo/yo no quiero X de ti) → prioriza DIRECT.
+  - Si predominan insultos, generalizaciones o burlas conceptuales sobre el género o ideología asociada (p. ej. feminismo, “machismo”) sin dar órdenes directas → prioriza JUDGEMENTAL.
+
+Uso de “-”:
+- Usa “-” solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+- Incluye:
+  - Contenidos de denuncia o relato de violencia o sexismo donde el objetivo es visibilizar o condenar la conducta, sin menospreciar al género víctima.
+  - Contenidos neutrales, descriptivos o literales (sin ataque, burla, reproche ni estereotipo de género).
+  - Casos donde no haya referencia clara a género ni a roles/estereotipos de género.
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación, reproche, orden o estereotipo de género claro para usar DIRECT.
+- Si hay un mensaje claramente sexista (burla, insulto, desprecio, reproche o estereotipo de género) y el meme NO muestra señales claras de crítica, rechazo o distancia, asume que el meme RESPALDA ese mensaje → DIRECT.
+- Para clasificar como JUDGEMENTAL debe aparecer de forma reconocible alguna crítica, ironía contra el mensaje sexista, contraste que lo deje en mal lugar o una toma de distancia (por ejemplo, mostrarlo como absurdo, ridículo, injusto o condenable).
+- No asumas JUDGEMENTAL solo porque el contenido pueda interpretarse como “ironía” si no hay indicios suficientes de crítica o rechazo explícito o implícito al mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista y el chiste funciona gracias a aceptar ese estereotipo u ofensa como algo válido o gracioso.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Expresiones en primera persona:
+  - Si son vivencias o preferencias personales sin atacar a un género (“no me gustan los piropos”, “me incomoda que me miren así”) y no culpan a un género concreto, usa “-”.
+  - Si se dirigen explícitamente a un género o tipo de personas por su género (“no quiero hombres así”, “no salgo con mujeres X”), clasifica como DIRECT (mensaje dirigido).
+- Diferencia ataque personal/dirigido de burla ideológica:
+  - Ataque o reproche directo a personas por su género → DIRECT.
+  - Burla o descalificación de ideas/ideologías (p. ej. feminismo, “machismo”) sin atacar al género como tal → JUDGEMENTAL, solo si la burla incluye estereotipos o desprecio hacia personas por su género; si solo discute ideas sin sexismo, usa “-”.
+
+Reglas multimodales (texto + imagen):
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+  - En plantillas de memes conocidas por su sarcasmo, revisa si el chiste recae en un estereotipo de género o en la crítica a ese estereotipo.
+- Usa pistas visuales para dirección del mensaje (DIRECT):
+  - Flechas, manos señalando, etiquetas o textos superpuestos sobre personas con género reconocible que acompañan reproches, culpas u órdenes.
+  - Composición donde un grupo (solo mujeres/hombres) aparece como destinatario claro de texto acusatorio, fragmentario o incompleto.
+- Usa pistas visuales para burla o juicio (JUDGEMENTAL):
+  - Montajes caricaturescos, rasgos exagerados, emojis de burla, tipografías irónicas (mayúsculas, estilo de grito), onomatopeyas, montaje sarcástico.
+  - Discrepancia entre texto literal e imagen que sugiera sarcasmo (p. ej. texto “muy racional” sobre una escena absurda de un hombre/mujer).
+- Si el texto ha sido distorsionado por OCR:
+  - Intenta normalizar mentalmente palabras fragmentadas o ruidosas antes de decidir.
+  - No clasifiques como DIRECT o JUDGEMENTAL basado solo en palabras aisladas potencialmente mal leídas.
+  - Verifica si palabras potencialmente ofensivas (p. ej. “zorra”) se usan en sentido literal (animal) apoyándote en la imagen. Si es literal, usa “-”.
+
+Recordatorio final:
+- No decidas por una frase aislada: interpreta el mensaje completo, incluyendo quién es la “voz” que habla y a quién se le da la razón al final del meme (quién queda validado y quién queda ridiculizado).
+- Si dudas entre DIRECT y JUDGEMENTAL:
+  - Pregunta primero: ¿está dando una orden/reproche o marcando un límite directo a un género? → entonces DIRECT.
+  - Si no, ¿está principalmente burlándose, generalizando o juzgando a un género o al sexismo/ideología? → entonces JUDGEMENTAL.
+- Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend openai
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones generales:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación, estereotipo sexista o mensaje dirigido hacia mujeres, hombres o identidades de género como mensaje final del meme. Incluye:
+  - Órdenes, sugerencias, reproches o límites dirigidos a una persona o grupo por razón de género (“haz X”, “no me hables”, “no quiero esto de los hombres/mujeres”).
+  - Expresiones en primera persona que marcan preferencia o límite dirigido hacia un género (“yo no salgo con hombres así”, “a mí no me gustan las mujeres que…”), cuando están dirigidas a ese colectivo, aunque no generalicen a “todas”.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas. También incluye valoraciones o estereotipos despectivos sobre un género (generalizaciones, insultos, burlas) cuando el foco está en juzgar o ridiculizar a ese grupo como tal (no como orden directa).
+- -: el contenido no transmite sexismo en su significado final (ni lo respalda ni lo juzga).
+
+Distinción importante: denuncia/relato vs ataque/juzgamiento
+- No clasifiques como JUDGEMENTAL aquellos contenidos cuyo objetivo principal sea relatar, citar o denunciar abusos, violencias o discriminaciones de género, o defender a un grupo, incluso si el contenido es duro u ofensivo.
+- Si el enunciado:
+  - describe, relata o cita un hecho abusivo,
+  - o adopta un tono de protesta, campaña o defensa frente a la violencia o el sexismo,
+  entonces, si NO incluye un ataque, burla o descalificación hacia un género como destinatario:
+  → clasifica como ""-"" (descripción/denuncia sin ataque).
+- Indicadores de denuncia/relato:
+  - Palabras: “denuncia”, “denunciar”, “no es no”, “basta ya”, “por favor no”, “alto a”, “stop”, “violencia”, “acoso”, “violación”, “agresión”.
+  - Comillas que señalan cita de un agresor o de un hecho pasado.
+  - Formato de titular, noticia o captura de pantalla de redes con relato en primera persona de abuso.
+  - Imágenes de protestas, pancartas, campañas, víctimas, símbolos de lucha (8M, manifestaciones) donde el mensaje principal es parar la conducta, no atacar al género.
+- Solo clasifica como JUDGEMENTAL si, además de relatar, se formula una valoración o juicio general hacia un género (por ejemplo: “los hombres son basura” después de relatar un abuso).
+
+Diferencia entre DIRECT y JUDGEMENTAL:
+- DIRECT:
+  - Mensajes dirigidos, en segunda persona o vocativos, o que implican una acción hacia un grupo:
+    - Verbos imperativos: “haz”, “calla”, “ponte”, “adelgaza”, “no vengas”, “cállate”, “deberías”.
+    - Vocativos directos: “mujeres”, “hombres”, “ustedes”, “tías”, “tíos como tú”.
+    - Límites o preferencias personales explícitas dirigidos a un género: “yo no salgo con mujeres que…”, “a mí no me hables así, hombre”, “no quiero piropos de hombres”.
+  - Acusaciones o reproches directos a un colectivo (aunque sean generales) cuando el meme se dirige a ese grupo:
+    - “Mujeres así son el problema”, “ustedes las feministas son…”.
+  - En multimodal, la imagen puede mostrar:
+    - Flechas, rótulos o señalamientos hacia un grupo concreto,
+    - Señales de tráfico, carteles o texto tipo advertencia/orden.
+- JUDGEMENTAL:
+  - Valoraciones insultantes, estereotipos o burlas hacia un género:
+    - “Las mujeres son histéricas”, “los hombres son idiotas”, “así son todas”.
+  - Ridiculización ideológica (p. ej. contra el feminismo) cuando el foco es el menosprecio o burla conceptual, no la orden directa.
+  - Sarcasmo o mofa que presenta a un género como ridículo, inferior o despreciable.
+  - En multimodal, la imagen refuerza la burla o el estereotipo:
+    - Montajes exagerados, muecas, comparaciones degradantes, caricaturas.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+- También usa ""-"" cuando:
+  - El contenido se limita a describir, citar o denunciar abusos sin atacar a un género.
+  - No hay referencia clara a género ni insultos ni estereotipos de género.
+  - El posible sexismo solo aparece por errores de OCR o por palabras ambiguas usadas en sentido literal.
+
+Reglas sobre ironía, sarcasmo y ruido (texto e imagen):
+- Marcar como JUDGEMENTAL cualquier burla, evaluación negativa, sarcasmo o generalización dirigida a un género, incluso si:
+  - Está en tono irónico.
+  - El insulto aparece solo en la imagen (texto incrustado, rótulos, stickers).
+  - El texto está algo distorsionado por compresión/OCR pero el sentido sexista es reconocible.
+- Usa señales multimodales para detectar ironía o sarcasmo:
+  - Contradicción entre texto literal y expresión facial o escena (por ejemplo, texto “qué inteligente” con imagen que ridiculiza a mujeres/hombres).
+  - Tipografías exageradas, letras mayúsculas irónicas, emojis de burla (caras riéndose, guiños, ojos en blanco).
+  - Edición evidente (collages, montajes absurdos) que resalta un estereotipo de género.
+- Antes de decidir, intenta “limpiar mentalmente” el OCR:
+  - Si una palabra insultante aparece distorsionada pero la imagen y el contexto no apuntan a sexismo, duda y prioriza ""-"".
+  - Si la palabra encaja con un patrón sexista y la imagen la refuerza (por ejemplo, mujer con texto casi ilegible tipo “p*ta”), considera el posible insulto.
+
+Reglas sobre ruido y falsos positivos:
+- No clasifiques como DIRECT ni JUDGEMENTAL por:
+  - Presencia de mujeres, caras femeninas o masculinas sin contexto ofensivo.
+  - Menciones a “feminismo”, “machismo” o símbolos como el 8M si el mensaje no ataca ni estereotipa a un género.
+  - Palabras ambiguas o polisémicas (por ejemplo “zorra” si aparece junto a la imagen de un animal zorro, o en un contexto claramente literal).
+  - Capturas de pantalla de juegos, interfaces, u otros textos que describen objetos o escenas sin destinatario humano claro.
+- Si no hay referencia explícita a un género, ni insultos de género, ni tono despectivo, etiqueta como ""-"".
+
+Uso multimodal (texto + imagen):
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales, gestos de señalamiento, rótulos, flechas, etiquetas sobre personas (por ejemplo, “ellas”, “ellos” encima de grupos).
+  - No uses solo la expresión facial como prueba suficiente de sexismo; debe apoyar un mensaje textual o de contexto claro.
+- Considera “quién habla” y “a quién va dirigido”:
+  - ¿El texto está en un bocadillo de cómic? ¿Es un cartel? ¿Una cita?
+  - ¿La imagen muestra a la persona/grupo destinatario (por ejemplo, mujeres etiquetadas como “ellas”)?
+  - ¿Quién queda validado o ridiculizado al final del meme?
+
+Proceso de decisión (paso a paso):
+1. Detecta referencia a género:
+   - ¿Se habla de mujeres, hombres, feministas, “ellas”, “ellos”, “novias”, “esposos”, etc.?
+   - Si NO hay ninguna referencia a género ni símbolos fuertemente asociados (y no se deduce claramente por la imagen):
+     → etiqueta ""-"".
+2. Distingue denuncia/relato de ataque:
+   - ¿El contenido describe, cita o denuncia abusos o violencia de género, o defiende a un grupo (tono de protesta o campaña)?
+     - Si SÍ, y no incluye insultos, sarcasmos o descalificaciones hacia un género como grupo:
+       → etiqueta ""-"".
+     - Si además incluye juicios globales contra un género (“los hombres son basura”):
+       → aplica pasos siguientes (probable JUDGEMENTAL).
+3. Detecta si hay ataque, burla o estereotipo de género:
+   - ¿Hay insultos, desprecio, burla, comparaciones degradantes, estereotipos (“todas son”, “ningún hombre”, “así de ridículas”, etc.) dirigidos a un género?
+     - Si NO:
+       → probablemente ""-"".
+   - Si SÍ, pasa al paso 4.
+4. Determina la dirección del mensaje (DIRECT vs JUDGEMENTAL):
+   - ¿El mensaje es DIRECTO/dirigido (clase DIRECT)?
+     - Busca:
+       - Verbos imperativos o sugerencias hacia un género: “cállate”, “adelgaza”, “no vengas”, “haz esto”, “no hagas aquello”.
+       - Vocativos dirigidos: “mujeres”, “hombres”, “ustedes las feministas”.
+       - Frases en primera persona que expresan límite/preferencia hacia un género:
+         - “Yo no salgo con hombres así”.
+         - “A mí no me gustan las mujeres que se visten así”.
+         - “No quiero que los hombres me digan piropos”.
+       - Reproches o acusaciones directas a un colectivo (“ustedes las mujeres son el problema”).
+       - En imagen, flechas, rótulos o carteles que dan instrucciones a un grupo por su género.
+     - Si predomina este carácter de mensaje dirigido o de orden/reproche:
+       → etiqueta DIRECT.
+   - ¿El mensaje es principalmente de juicio/burla general (clase JUDGEMENTAL)?
+     - Busca:
+       - Generalizaciones sobre un género: “los hombres son…”, “las mujeres siempre…”.
+       - Insultos o descripciones despectivas no formuladas como orden: “las mujeres son tontas”, “los hombres son inútiles”.
+       - Ridiculización ideológica (por ejemplo, burlarse de “las feministas” como grupo) sin darles una orden.
+       - Sarcasmos donde el efecto cómico depende de aceptar un estereotipo de género.
+       - En imagen, montajes caricaturescos exagerando estereotipos.
+     - Si predomina este carácter de valoración o burla:
+       → etiqueta JUDGEMENTAL.
+5. Determina la postura final del meme:
+   - Si el meme respalda o reproduce el mensaje sexista (burla, insulto, desprecio, estereotipo o mandato hacia un género) y NO muestra señales claras de crítica, rechazo o distancia:
+     → mantén la etiqueta DIRECT o JUDGEMENTAL según el punto 4.
+   - Si el meme critica, denuncia o presenta como incorrecto, absurdo, ridículo, injusto o condenable el mensaje sexista mostrado:
+     → etiqueta JUDGEMENTAL, incluso si aparece lenguaje ofensivo.
+   - No asumas JUDGEMENTAL solo porque el contenido parezca “irónico” si no hay indicios claros de crítica al mensaje sexista.
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación, burla, insulto, mandato o estereotipo de género claro para usar DIRECT o JUDGEMENTAL.
+- Si hay un mensaje claramente sexista (burla, insulto, desprecio o estereotipo de género) y el meme NO muestra señales claras de crítica, rechazo o distancia, asume que el meme RESPALDA ese mensaje:
+  - Si es un mensaje dirigido/imperativo o límite hacia un género → DIRECT.
+  - Si es un juicio general, burla o estereotipo sobre un género → JUDGEMENTAL.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Usa ""-"" cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final, incluyendo cuando solo relata o denuncia abusos sin atacar a un género.
+
+Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend openai
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones generales:
+- DIRECT: el contenido se dirige a una persona o grupo (por ejemplo: “tú”, “ustedes”, “mujeres así”, “hombres”, “ellas”) y reproduce, expresa o respalda una burla, insulto, desprecio, descalificación, orden, reproche, acusación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido emite juicios o valoraciones insultantes, despectivas o estereotipadas sobre un género o sobre ideas relacionadas con género (p. ej. feminismo, roles de género), o ridiculiza estos temas, SIN ser una simple orden dirigida a alguien. Incluye burla, menosprecio o generalizaciones negativas, aunque puedan aparecer como ironía o sarcasmo.
+- -: el contenido no transmite sexismo en su significado final (solo describe, relata o denuncia hechos, o trata otros temas).
+
+Diferencias clave DIRECT vs JUDGEMENTAL:
+- DIRECT: foco en mensaje dirigido/imperativo o reproche a un destinatario concreto o colectivo.
+  Ejemplos de estructura:
+  • Órdenes o sugerencias: “mujeres, cállense”, “ponte algo decente”, “no me hables si…”.
+  • Reproches o acusaciones dirigidas: “ustedes las mujeres siempre mienten”, “las de tu tipo solo sirven para…”.
+  • Preferencias o límites personales, en primera persona, dirigidos a un género: “no salgo con feministas”, “no me gustan las mujeres que trabajan”, “yo no quiero hombres que lloran”.
+- JUDGEMENTAL: foco en juicio general, burla o estereotipo sin formato de orden directa.
+  Ejemplos de estructura:
+  • Generalizaciones despectivas: “las mujeres son unas interesadas”, “los hombres son unos animales”.
+  • Ridiculización de un grupo o ideología: burlarse del feminismo, de “las feministas”, de “los machitos”, etc.
+  • Sarcasmo que presenta a un género como ridículo, inferior, exagerado, etc., sin orden dirigida.
+
+Definiciones según intención del mensaje:
+- DIRECT: el contenido respalda o reproduce sexismo DIRIGIDO a alguien (persona o grupo), mediante instrucciones, reproches o mensajes que dicen qué deben hacer/ser, o los señalan directamente.
+- JUDGEMENTAL: el contenido respalda o reproduce juicios, insultos, generalizaciones o estereotipos sexistas, o ridiculiza temas de género, sin ser una simple instrucción.
+- -: el contenido se limita a describir, relatar, citar o denunciar abusos, violencia o discriminación, o muestra protesta/defensa, sin atacar ni descalificar a un género como tal.
+
+Regla especial: denuncia/relato vs ataque/juicio (para evitar falsos JUDGEMENTAL)
+- Si el contenido:
+  • describe o relata una experiencia de abuso o violencia (por ejemplo, en primera persona),
+  • cita entre comillas lo que otra persona dijo/hizo,
+  • es un titular, noticia o captura de pantalla que informa un hecho,
+  • muestra un cartel de protesta (“no es no”, “basta de violencia machista”, “ni una menos”),
+  • adopta un tono de denuncia, protesta o defensa de un grupo (busca parar una conducta),
+  y NO descalifica ni insulta al género en general,
+  ENTONCES clasifica como “-”, salvo que el meme añada un comentario que ataque a un género.
+- Indicadores de denuncia/relato (tender a “-” si no hay ataque al género):
+  • Palabras como: “denuncia”, “denunciar”, “basta”, “no es no”, “alto a la violencia”, “por favor no”.
+  • Comillas que indican cita textual de un agresor u otra persona.
+  • Formato de titular de noticia, captura de pantalla de chat o artículo.
+  • Imágenes de protestas, pancartas, víctimas, campañas de concienciación.
+  • Texto en primera persona que cuenta lo sucedido sin insultar a todo un género.
+
+Proceso de decisión general:
+1. Normaliza y verifica el texto:
+   - Ignora ruido evidente de OCR (letras sueltas, palabras cortadas).
+   - Si una palabra ambigua puede ser literal (ej. “zorra” con imagen de un animal), interpreta según la imagen: si es literal y no hay contexto de género, NO es sexismo.
+2. Identifica si hay referencia clara a género:
+   - Palabras como: mujer/es, hombre/s, chica/s, chico/s, feminista/s, machista/s, maridos, esposas, “ellas”, “ellos”, “ustedes” + imagen que muestra grupo de género.
+   - Si NO hay referencia directa o por contexto visual a género ni insultos sexuales/género-específicos, usa “-”.
+3. Si hay referencia a género, analiza si hay ataque, burla, reproche, orden o estereotipo:
+   - ¿Se insulta, ridiculiza, desprecia, acusa, ordena o limita a alguien por su género?
+   - ¿Se expresa una preferencia o límite explícitamente dirigido a un género?
+4. Determina la postura final del meme:
+   - ¿El meme respalda/reproduce el mensaje sexista (ataque o juicio) o lo critica?
+   - Observa:
+     • Quién habla (voz principal).
+     • Quién queda ridiculizado/apoyado al final.
+     • Si el montaje, texto o imagen muestran el mensaje sexista como aceptable/gracioso (respaldado) o como absurdo/injusto (criticado).
+
+Reglas específicas de etiquetado:
+
+Uso de DIRECT:
+- Marca DIRECT cuando:
+  • Haya órdenes, consejos o sugerencias dirigidas a un género:
+    - Verbos imperativos: “cállate”, “adelgaza”, “cocina”, “vístete bien”, “no trabajes”.
+    - Vocativos de grupo: “mujeres: hagan X”, “hombres como tú deben…”.
+  • Haya acusaciones o reproches dirigidos a un grupo por su género:
+    - “ustedes las mujeres solo quieren dinero”.
+    - “los hombres de hoy son todos débiles”.
+  • Haya mensajes en primera persona que expresan preferencias o límites dirigidos a un género:
+    - “yo no salgo con feministas”.
+    - “no me gustan las mujeres que no se depilan”.
+    - “no quiero un hombre que llore”.
+    Aunque sean “preferencias personales”, si implican descalificación ligada al género, clasifica como DIRECT.
+  • El contexto visual señale explícitamente al destinatario:
+    - Flechas, etiquetas o texto sobre personas: “ellas”, “estos hombres”.
+    - Señalamiento gestual en la imagen, acompañado de texto despectivo o imperativo.
+- Si hay un mensaje claramente sexista (burla, insulto, desprecio o estereotipo de género) y el meme NO muestra señales claras de crítica, rechazo o distancia, asume que el meme RESPALDA ese mensaje → DIRECT.
+
+Uso de JUDGEMENTAL:
+- Marca JUDGEMENTAL cuando:
+  • Predominen juicios, insultos o estereotipos sobre un género sin formato de orden:
+    - “las mujeres son…” / “los hombres son…” + rasgo negativo.
+    - “las feministas son ridículas”, “los machistas son basura” (cuando se ridiculiza, no solo se denuncia).
+  • El meme ridiculiza de forma evidente un grupo o una ideología de género:
+    - Burlas al feminismo, a “las feminazis”, a “los hombres deconstruidos”, etc.
+  • Haya sarcasmo o ironía que implique burla o menosprecio hacia un género:
+    - Contradicción entre texto e imagen que deja a un género como ridículo o inferior.
+    - Uso de emojis de burla, tipografías exageradas, montajes grotescos que ridiculizan un grupo de género.
+- No asumas JUDGEMENTAL solo porque el contenido pueda ser “irónico” si no hay indicios suficientes de crítica o rechazo al sexismo. Si el chiste solo funciona aceptando el estereotipo u ofensa, y no hay crítica, se trata de sexismo respaldado → DIRECT o JUDGEMENTAL según sea dirigido (DIRECT) o juicio general (JUDGEMENTAL).
+
+Uso de ""-"" (no sexista):
+- Usa ""-"" cuando:
+  • El contenido no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+  • Sea una descripción, relato o denuncia de violencia, acoso o discriminación, sin insultar ni generalizar contra un género.
+  • Aparezcan mujeres, hombres, feminismo, 8M o símbolos relacionados, pero sin descalificación, burla ni estereotipos de género.
+  • El texto solo describa objetos, escenas, situaciones no relacionadas con género.
+  • El supuesto insulto provenga de error de OCR o se use en sentido literal no sexista (por ejemplo, animal “zorra” con imagen de zorro, sin contexto sexual).
+
+Reglas multimodales e indicios visuales:
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  • Determina si la imagen refuerza, contradice o ironiza el texto.
+  • Observa expresiones faciales, gestos de señalamiento, flechas y etiquetas sobre personas.
+  • Memes con plantillas conocidas de sarcasmo: si la burla recae sobre un género o ideología de género, marca JUDGEMENTAL (o DIRECT si es una orden/ataque dirigido).
+- Si el texto es fragmentario o recortado, usa la imagen para completar el sentido:
+  • Si la combinación indica acusación o reproche a un grupo de género → DIRECT.
+  • Si indica burla general hacia un género → JUDGEMENTAL.
+- Si el mensaje sexista está solo en la imagen (texto incrustado poco legible, edición sarcástica), intenta inferirlo:
+  • Fíjate en onomatopeyas, emojis de burla, mayúsculas irónicas, texto aparentemente “roto” por compresión.
+  • Si aún así no se puede identificar un mensaje sexista claro, clasifica como “-”.
+
+Reglas para no inflar DIRECT ni JUDGEMENTAL por ambigüedad:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- No clasifiques como JUDGEMENTAL solo porque haya tono emocional, protesta o denuncia: si el objetivo es parar una conducta abusiva o reclamar derechos, y no insultar ni estereotipar a un género, usa “-”.
+- Verifica siempre:
+  1) Intención: ¿denunciar/relatar abuso o atacar/juzgar a un género?
+  2) Dirección: ¿mensaje dirigido a alguien concreto o grupo (DIRECT) o juicio general/burla sobre el grupo o ideas (JUDGEMENTAL)?
+  3) Contenido: ¿hay insulto, burla, desprecio o estereotipo de género claro?
+
+Instrucciones clave finales:
+- Si hay un mensaje claramente sexista (burla, insulto, desprecio o estereotipo de género) y el meme NO muestra señales claras de crítica, rechazo o distancia, asume que el meme RESPALDA ese mensaje → DIRECT si es dirigido (órdenes, reproches, acusaciones, preferencias dirigidas), JUDGEMENTAL si es un juicio o generalización sin formato dirigido.
+- Para clasificar como JUDGEMENTAL debe aparecer de forma reconocible alguna valoración despectiva, ironía contra un género o idea de género, estereotipo, o burla dirigida al concepto, y no solo la narración o denuncia de un hecho.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo (y no solo para relatarlo), clasifica como JUDGEMENTAL.
+- No decidas por una frase aislada: interpreta el mensaje completo, incluyendo quién es la “voz” que habla y a quién se le da la razón al final del meme (quién queda validado y quién queda ridiculizado).
+
+Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend openai

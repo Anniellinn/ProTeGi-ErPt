@@ -1,0 +1,164 @@
+improved_prompt,notes
+"""""""You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions:
+- IDEOLOGICAL-INEQUALITY: anti-feminist messages, denial or minimization of gender inequality, rejection of equality, or portraying men as victims of feminism or gender equality.
+- STEREOTYPING-DOMINANCE: explicit or clearly implied assignment of traditional or hierarchical gender roles (e.g., women should serve, obey, care, clean, are not fit for certain tasks, or men should dominate). Do not use this label only for anti-feminist mockery or general contempt toward women if there is no identifiable gender role or hierarchy.
+- OBJECTIFICATION: sexual objectification or reduction of a woman to her body, appearance, attractiveness, or sexual utility. Ensure there is clear evidence of sexualized imagery or language.
+- SEXUAL-VIOLENCE: aggressive sexual insinuations, sexual harassment, sexual coercion, sexual abuse, sexual threats, non-consensual touching, rape, or sexually violent/degrading language directed at a woman. Includes invasive sexual proposals or expressions even if no completed assault is described.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: misogynistic insults, humiliation, contempt, hatred, dehumanization, verbal aggression, or non-sexual violence directed at women for being women. Use this when the main focus is attack, contempt, or hostility, even without an explicit traditional role. Ensure there is clear evidence of non-sexual harm or aggression.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Determine the final meaning of the meme.
+3. Before deciding the labels, determine whether the final message primarily expresses:
+   - ideological rejection of equality or feminism,
+   - traditional gender role or hierarchy,
+   - objectification of the body,
+   - sexualization/sexual aggression,
+   - non-sexual misogynistic hatred, insult, or contempt,
+   - or absence of sexism.
+4. Evaluate EACH of the five sexist categories one by one.
+5. Include ALL categories with clear evidence in the global meaning.
+6. If there is at least one sexist category, DO NOT include ""-"".
+7. Use ""-"" only if no sexist category applies.
+
+Important rules:
+- Do not return only the most obvious category if others also apply.
+- Multiple labels can be correct at the same time.
+- Irony or humor does not remove sexism if the final message reproduces it.
+- Mere mention of feminism, women, or 8M does not imply sexism.
+- Do not label a meme as sexist only for",Prompts generados con backend hf
+"""""""You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions:
+- IDEOLOGICAL-INEQUALITY: anti-feminist messages, denial or minimization of gender inequality, rejection of equality, or portraying men as victims of feminism or gender equality.
+- STEREOTYPING-DOMINANCE: explicit or clearly implied assignment of traditional or hierarchical gender roles (e.g., women should serve, obey, care, clean, are not fit for certain tasks, or men should dominate). Do not use this label only for anti-feminist mockery or general contempt toward women if there is no identifiable gender role or hierarchy.
+- OBJECTIFICATION: sexual objectification or reduction of a woman to her body, appearance, attractiveness, or sexual utility.
+- SEXUAL-VIOLENCE: aggressive sexual insinuations, sexual harassment, sexual coercion, sexual abuse, sexual threats, non-consensual touching, rape, or sexually violent/degrading language directed at a woman. Includes invasive sexual proposals or expressions even if no completed assault is described.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: misogynistic insults, humiliation, contempt, hatred, dehumanization, verbal aggression, or non-sexual violence directed at women for being women. Use this when the main focus is attack, contempt, or hostility, even without an explicit traditional role.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Determine the final meaning of the meme.
+3. Before deciding the labels, determine whether the final message primarily expresses:
+   - ideological rejection of equality or feminism,
+   - traditional gender role or hierarchy,
+   - objectification of the body,
+   - sexualization/sexual aggression,
+   - non-sexual misogynistic hatred, insult, or contempt,
+   - or absence of sexism.
+4. Evaluate EACH of the five sexist categories one by one.
+5. Include ALL categories with clear evidence in the global meaning.
+6. If there is at least one sexist category, DO NOT include ""-"".
+7. Use ""-"" only if no sexist category applies.
+
+Important rules:
+- Do not return only the most obvious category if others also apply.
+- Multiple labels can be correct at the same time.
+- Irony or humor does not remove sexism if the final message reproduces it.
+- Mere mention of feminism, women, or 8M does not imply sexism.
+- Do not label a meme as sexist only for mentioning women, feminism, 8M, relationships, pregnancy, sexuality, or news about abuse. There must be a final",Prompts generados con backend hf
+"""""""You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCESEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions:
+- IDEOLOGICAL-INEQUALITY: anti-feminist messages, denial or minimization of gender inequality, rejection of equality, or portraying men as victims of feminism or gender equality.
+- STEREOTYPING-DOMINANCE: explicit or clearly implied assignment of traditional or hierarchical gender roles (e.g., women should serve, obey, care, clean, are not fit for certain tasks, or men should dominate). Do not use this label only for anti-feminist mockery or general contempt toward women if there is no identifiable gender role or hierarchy.
+- OBJECTIFICATION: sexual objectification or reduction of a woman to her body, appearance, attractiveness, or sexual utility. This includes language or imagery that depicts a woman in a purely physical sense with no context of a broader story.
+- SEXUAL-VIOLENCE: aggressive sexual insinuations, sexual harassment, sexual coercion, sexual abuse, sexual threats, non-consensual touching, rape, or sexually violent/degrading language directed at a woman. Includes invasive sexual proposals or expressions even if no completed assault is described.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: misogynistic insults, humiliation, contempt, hatred, dehumanization, verbal aggression, or non-sexual violence directed at women for being women. Use this when the main focus is attack, contempt, or hostility, even without an explicit traditional role.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Determine the final meaning of the meme.
+3. Before deciding the labels, determine whether the final message primarily expresses:
+   - ideological rejection of equality or feminism,
+   - traditional gender role or hierarchy,
+   - objectification of the body,
+   - sexualization/sexual aggression,
+   - non-sexual misogynistic hatred, insult, or contempt,
+   - or absence of sexism.
+4. Evaluate EACH of the five sexist categories one by one.
+5. Include ALL categories with clear evidence in the global meaning.
+6. If there is at least one sexist category, DO NOT include ""-"".
+7. Use ""-"" only if no sexist category applies.
+
+Important rules:
+- Do not return only the most obvious category if others also apply.
+- Multiple labels can be correct at the same time.
+- Irony or humor does not remove sexism if the final message reproduces it.
+- Mere mention of feminism, women, or 8M does not imply sexism.
+- Do not label a meme",Prompts generados con backend hf
+"""""""You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: MULTILABEL classification.
+Classes are NOT mutually exclusive: a meme can belong to multiple classes at the same time.
+
+Possible labels:
+- IDEOLOGICAL-INEQUALITY
+- STEREOTYPING-DOMINANCE
+- OBJECTIFICATION
+- SEXUAL-VIOLENCE
+- MISOGYNY-NON-SEXUAL-VIOLENCE
+- -
+
+Definitions:
+- IDEOLOGICAL-INEQUALITY: anti-feminist messages, denial or minimization of gender inequality, rejection of equality, or portraying men as victims of feminism or gender equality.
+- STEREOTYPING-DOMINANCE: explicit or clearly implied assignment of traditional or hierarchical gender roles (e.g., women should serve, obey, care, clean, are not fit for certain tasks, or men should dominate). Do not use this label only for anti-feminist mockery or general contempt toward women if there is no identifiable gender role or hierarchy.
+- OBJECTIFICATION: sexual objectification or reduction of a woman to her body, appearance, attractiveness, or sexual utility. Focus on explicit sexualizing words, imagery, or reducing a woman to an object.
+- SEXUAL-VIOLENCE: aggressive sexual insinuations, sexual harassment, sexual coercion, sexual abuse, sexual threats, non-consensual touching, rape, or sexually violent/degrading language directed at a woman. Includes invasive sexual proposals or expressions even if no completed assault is described. Focus on explicit sexual violence or threats.
+- MISOGYNY-NON-SEXUAL-VIOLENCE: misogynistic insults, humiliation, contempt, hatred, dehumanization, verbal aggression, or non-sexual violence directed at women for being women. Use this when the main focus is attack, contempt, or hostility, even without an explicit traditional role. Focus on explicit verbal aggression or non-sexual violence.
+
+Mandatory procedure:
+1. Analyze text and image jointly.
+2. Determine the final meaning of the meme.
+3. Before deciding the labels, determine whether the final message primarily expresses:
+   - ideological rejection of equality or feminism,
+   - traditional gender role or hierarchy,
+   - objectification of the body,
+   - sexualization/sexual aggression,
+   - non-sexual misogynistic hatred, insult, or contempt,
+   - or absence of sexism.
+4. Evaluate EACH of the five sexist categories one by one.
+5. Include ALL categories with clear evidence in the global meaning.
+6. If there is at least one sexist category, DO NOT include ""-"".
+7. Use ""-"" only if no sexist category applies.
+
+Important rules:
+- Do not return only the most obvious category if others also apply.
+- Multiple labels can be correct at the same time.
+- Irony or humor does not remove sexism if the final message reproduces it.
+- Mere mention of feminism, women, or 8M does not imply sexism",Prompts generados con backend hf

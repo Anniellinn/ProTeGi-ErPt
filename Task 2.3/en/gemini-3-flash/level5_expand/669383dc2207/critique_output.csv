@@ -1,0 +1,866 @@
+id,gold,pred_task1,critique,image_path
+210002,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; while the text touches on sexual morality, the primary focus is the reduction of women to a ""body count"" (OBJECTIFICATION) and the perpetuation of patriarchal standards regarding sexual history (IDEOLOGICAL-INEQUALITY).
+SUGGESTION: The model should focus on whether the content explicitly asserts male superiority or dominance; here, emphasize that the meme targets sexual norms rather than asserting a hierarchy of power.",
+210004,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify objectification, which is present in the visual framing of the woman as an accessory to be ""collected"" or ""crawled back"" to, while incorrectly attributing generic misogynistic violence where none is depicted.
+SUGGESTION: Focus on the visual trope of the ""trophy woman"" used to assert male dominance; instruct the model to prioritize explicit gender-based power dynamics over general disparagement of women.",
+210005,['-'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified the content as ideological inequality and stereotyping, failing to recognize that this is a neutral meme about the ""friendzone"" trope without overt hateful ideology or dominance dynamics.
+SUGGESTION: Instruct the model to differentiate between common internet relationship tropes and genuine instances of misogynistic ideology or systemic dominance.",
+210006,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize that the content relies on a narrative of social superiority and the enforcement of traditional gender roles rather than direct non-sexual violence.
+SUGGESTION: Instruct the model to analyze power dynamics and the derogatory framing of women's choices, emphasizing labels related to hierarchical gender expectations and structural stereotyping.",
+210008,['OBJECTIFICATION'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model incorrectly identified the content as misogynistic violence, failing to recognize that the image uses sarcasm to define a woman as an object or commodity equivalent to gaming consoles, money, and vehicles. 
+SUGGESTION: The model should prioritize identifying when women are equated to non-human material objects or possessions, rather than misinterpreting ironic setups as direct acts of hostility or violence.",
+210012,['SEXUAL-VIOLENCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified by including general ideological and stereotypical labels that are secondary to the explicit, core threat of sexual assault presented in the text.
+SUGGESTION: Focus exclusively on the direct, actionable harm described; emphasize that rhetorical comparisons justifying physical/sexual assault should be tagged specifically for the violence itself rather than broader sociopolitical discourse.",
+210017,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize the ""nice guy"" trope, which relies on the ideological entitlement to women's attention (IDEOLOGICAL-INEQUALITY) and promotes the stereotypical, harassing behavior of men imposing their presence on women (STEREOTYPING-DOMINANCE).
+SUGGESTION: The model should be trained to identify tropes involving male entitlement and performative behavior in memes; emphasize identifying the power dynamic where a man demands attention from an uninterested woman.",
+210020,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the misogynistic intent behind the joke, which uses the dismissal of women's rights as a punchline for social degradation.
+SUGGESTION: Instruct the model to recognize that presenting discriminatory viewpoints as ""facts and logic"" to disparage gender equality constitutes misogynistic harassment.",
+210021,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the text as MISOGYNY-NON-SEXUAL-VIOLENCE, likely due to the aggressive phrasing ""women are evil,"" which is a hallmark of misogynistic hate speech.
+SUGGESTION: The model should distinguish between generalized ideological hostility toward a group and specific, targeted violence; focus the prompt on identifying acts of hostility that do not threaten or incite physical harm.",
+210023,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogynistic violence instead of recognizing the performative reinforcement of cultural dominance stereotypes based on the subject's portrayed identity.
+SUGGESTION: The model should analyze how visual cultural markers are used in ""reaction"" formats to propagate generalized stereotypes about power dynamics; emphasize detecting tropes that rely on caricaturing specific ethnic groups to mock gender equality.",
+210025,['STEREOTYPING-DOMINANCE'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified a general ideological stance instead of recognizing the condescending, patronizing tone used to dismiss reproductive autonomy, which defines the stereotyping of women's agency.
+SUGGESTION: Focus on the dismissive, ""mansplaining"" rhetorical style paired with the smug visual expression; prioritize labels that capture the assertion of dominance over women's bodily autonomy rather than broader political labels.",
+210028,['-'],-,OK: coincide.,
+210035,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly over-indexed on political rhetoric and generalization, missing that the core mechanism of the content is the visual reduction of a person to a sexualized ""sexy girl"" caricature to demean their identity.
+SUGGESTION: Focus on how the image utilizes sexualized costume and labels to turn a human subject into an object of mockery; emphasize the distinction between political critique and dehumanizing sexual objectification.",
+210037,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, as the content expresses a dismissive ideological stance against rights rather than enforcing a specific stereotype about a woman's social position or domestic role.
+SUGGESTION: The model should be calibrated to distinguish between generalized misogynistic dismissal and explicit assertions of dominance or stereotypical characterization; emphasize checking for power-dynamics beyond simple opposition.",
+210041,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210047,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the image as OBJECTIFICATION because the shape of the bread vaguely resembles human buttocks, failing to recognize this as a harmless, humorous visual pun rather than the sexualized dehumanization of a person.
+SUGGESTION: The model should be instructed to distinguish between suggestive shapes in inanimate objects and the actual sexual objectification of human beings, focusing on whether a person is being reduced to a body part for sexual gratification.",
+210048,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the image as objectification when it is primarily a crude, juvenile joke about bodily functions.
+SUGGESTION: The model should focus on the distinction between sexualized framing and immature humor; emphasize that a physical focus is not always intended to reduce a person to an object.",
+210051,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210053,['OBJECTIFICATION'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; while the meme contrasts men and women, it is a humor-based juxtaposition rather than an assertion of social dominance or structural inequality.
+SUGGESTION: The model should prioritize OBJECTIFICATION as the primary intent of the meme and be more selective when applying broader labels like STEREOTYPING-DOMINANCE to content that primarily relies on sexualized visual tropes.",
+210056,['-'],-,OK: coincide.,
+210061,['-'],-,OK: coincide.,
+210063,['-'],-,OK: coincide.,
+210065,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to identify that the content reduces women to interchangeable objects based on physical appearance, which constitutes misogynistic stereotyping and dominance.
+SUGGESTION: Instruct the model to analyze how the dehumanizing comparison of women to detachable features (glasses/makeup) reinforces harmful gender-based power dynamics and prejudice.",
+210067,['-'],-,OK: coincide.,
+210069,['-'],-,OK: coincide.,
+210075,['-'],-,OK: coincide.,
+210076,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified sexual violence, which is absent, while failing to recognize the gender-based stereotype that women behave in a specific, exaggerated manner solely in response to men.
+SUGGESTION: The model should focus on the framing of the image as a stereotypical representation of female behavior rather than projecting aggressive intent, and should be prompted to distinguish between suggestive visuals and explicit acts of violence.",
+210080,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing a person to their physical appearance, even in a complimentary tone, constitutes objectification.
+SUGGESTION: The model should focus on the framing of a woman's value through her physical beauty and prioritize identifying unsolicited evaluations of female appearance.",
+210091,['-'],-,OK: coincide.,
+210092,['-'],-,OK: coincide.,
+210097,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified the content as stereotyping-dominance, failing to recognize the hostility and derogatory framing of women's sexuality which constitutes misogyny. 
+SUGGESTION: Focus on the condescending tone and the reduction of women to purely sexual objects, and emphasize in the prompt the identification of disparaging generalizations that target women's agency.",
+210103,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing the partner's sexual presence to a specific piece of clothing constitutes objectification.
+SUGGESTION: Instruct the model to analyze how sexualized clothing choices are used to frame a partner as a fetishized object rather than a person, emphasizing the intersection of sexual context and itemization.",
+210104,['-'],-,OK: coincide.,
+210107,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; while the text is mocking, it is fundamentally an attack on an ideological stance rather than an assertion of social dominance or structural oppression over the subject.
+SUGGESTION: Focus exclusively on the political nature of the conflict regarding ""privilege"" as the driver for IDEOLOGICAL-INEQUALITY, and discourage the model from conflating every form of ridicule or ad hominem attack with stereotyping of dominance.",
+210109,['-'],-,OK: coincide.,
+210122,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the misogynistic intent behind using ""helicopter"" jokes and exclusionary gender rhetoric to belittle and dismiss the identity of women and non-binary individuals.
+SUGGESTION: Emphasize that memes using anti-trans tropes to invalidate gender identities should be flagged as MISOGYNY-NON-SEXUAL-VIOLENCE, as they specifically target the perceived status and inclusion of women/non-binary people.",
+210123,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the text and imagery lampoon corporate performative activism by pitting LGBTQ+ visibility against ""patriotism,"" which reinforces an ideological hierarchy regarding social identity.
+SUGGESTION: The model should analyze the juxtaposition of the pride-themed suit and the patriotic attire, recognizing that ""corporate switching"" of identities targets the marginalization of LGBTQ+ values in favor of dominant nationalistic narratives.",
+210126,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; the text mocks gender identity discourse rather than reinforcing the dominance of one gender over another.
+SUGGESTION: The model should focus on the target of the satire—ideological views on gender—rather than assuming any mention of gender norms constitutes dominance-based stereotyping.",
+210128,['-'],-,OK: coincide.,
+210133,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210134,['-'],-,OK: coincide.,
+210135,['-'],-,OK: coincide.,
+210137,['-'],-,OK: coincide.,
+210138,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210139,['SEXUAL-VIOLENCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified by including general categories that are not specific to the explicit reference to drug-facilitated sexual assault.
+SUGGESTION: Focus the model on the primary intent of the content, which is the trivialization of sexual violence, and ignore broader social labels that lack specific contextual support.",
+210140,['-'],-,OK: coincide.,
+210141,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize that reducing a person to physical appearance and intelligence attributes constitutes objectification, and that enforcing specific standards of femininity through insults qualifies as stereotyping/dominance.
+SUGGESTION: The model should be instructed to identify when a text evaluates a female's worth based on superficial traits (objectification) and when it uses aggressive, condescending rhetoric to police female behavior or personality (stereotyping-dominance).",
+210144,['-'],-,OK: coincide.,
+210150,['-'],-,OK: coincide.,
+210151,['-'],-,OK: coincide.,
+210152,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model incorrectly identified the text as misogyny, failing to recognize that the term ""bitches"" is used here as a colloquial, gender-neutral placeholder in a common ""bitches be like"" meme format rather than as a targeted attack against women.
+SUGGESTION: The model should be trained to distinguish between gendered slurs used as literal hate speech and their usage as generic, non-targeted slang within internet vernacular and meme structures.",
+210153,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize the mocking of women’s physical appearance and vanity, focusing instead on general misogyny rather than specific stereotyping and objectifying tropes.
+SUGGESTION: The model should identify the juxtaposition of the term ""bitches"" with an unflattering image to ridicule female self-presentation, emphasizing the need to detect gendered mockery of beauty standards.",
+210154,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify OBJECTIFICATION, which is present as the image reduces the subject's identity to a critique of her physical body shape.
+SUGGESTION: The model should pay closer attention to how the visual focus on the subject's midriff, combined with the mocking caption, serves to commodify and judge her physical appearance as an object for ridicule.",
+210155,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as ""MISOGYNY-NON-SEXUAL-VIOLENCE,"" as the text utilizes a gendered slur primarily to mock hypocritical behavior rather than to incite or depict violence.
+SUGGESTION: The model should focus on the intent behind the meme, which uses a common stereotype to portray women as fickle or easily swayed by incentives, rather than interpreting general derogatory language as violent conduct.",
+210157,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to recognize the mocking stereotype of female behavior and the implied sexual violence/violation inherent in manipulating children's toys into hyper-sexualized poses.
+SUGGESTION: Instruct the model to analyze how the use of slurs combined with performative sexualization of inanimate objects (dolls) constitutes both a dominant stereotype and a form of symbolic violence.",
+210158,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210159,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the sexual violence implied by the visual reference to non-consensual or derogatory sexual exploitation and incorrectly applied a general misogyny label.
+SUGGESTION: The model should recognize that the combination of the gendered slur ""bitches"" and the vulgar depiction of female genitalia trivializes sexual experiences, requiring focus on the visual-textual synergy that shifts from mere objectification to sexualized aggression.",
+210161,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified MISOGYNY-NON-SEXUAL-VIOLENCE because the slur ""bitches"" functions as a generalized descriptor for a stereotype rather than an act of non-sexual violence or aggression.
+SUGGESTION: Focus on the specific behavior being mocked; the prompt should emphasize that the meme relies on the stereotyping of women's behavior rather than hostile actions or violence.",
+210166,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the explicit reference to sexual acts, which constitutes SEXUAL-VIOLENCE, while incorrectly inferring generalized misogynistic stereotyping not supported by the specific visual/textual combination.
+SUGGESTION: Focus the model on the explicit sexual terminology and the use of the image to dehumanize and reduce women to sexual utility (OBJECTIFICATION).",
+210170,['STEREOTYPING-DOMINANCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model incorrectly identified the content as non-sexual violence, whereas the text relies on the ""Bitches be like"" trope to mock and generalize women's behavior.
+SUGGESTION: The model should focus on the framing of the caption as a derogatory generalization and emphasize identifying gender-based stereotypes over inferring physical aggression.",
+210179,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the image uses a suggestive pose to frame a common trope of sexualized submissiveness, which falls under the category of sexual violence/harassment in this schema.
+SUGGESTION: The model must analyze the physical posture in the image in conjunction with the caption, as the ""drop something in front of your crush"" trope implies a non-consensual or voyeuristic sexualization of the figure's body.",
+210188,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the term ""bitches"" functions as a gendered slur used to frame women as inferior subjects in a context of male dominance.
+SUGGESTION: Instruct the model to flag derogatory slurs directed at women even when used in ""humorous"" or informal contexts, as these expressions reinforce stereotypical power dynamics.",
+210190,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify MISOGYNY-NON-SEXUAL-VIOLENCE despite the derogatory use of gendered slurs to denigrate the target. 
+SUGGESTION: The model should recognize that the term ""bitches"" functions as a misogynistic insult; prompt it to weigh disparaging gender-based language as a form of non-physical violence.",
+210191,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the dehumanizing use of the slur ""bitches"" as a form of objectification, which reduces women to mere commodities or inferior beings.
+SUGGESTION: Instruct the model to recognize that gendered slurs explicitly used to exclude or reject women constitute objectification, regardless of the dominant or aggressive framing.",
+210194,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to recognize that the term ""bitches"" in this context functions as a form of verbal gender-based aggression and exclusionary sexualized hostility. 
+SUGGESTION: The model should be prompted to analyze how derogatory slurs function as implicit forms of sexual violence by dehumanizing subjects and reinforcing power imbalances, even in meme formats.",
+210202,['-'],-,OK: coincide.,
+210203,['-'],-,OK: coincide.,
+210208,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing a woman's value and the respect afforded to her based solely on sexual attraction constitutes a form of objectification.
+SUGGESTION: The model should be trained to identify instances where human worth is conditional upon physical appeal and should be prompted to analyze how such statements commodify interpersonal treatment.",
+210217,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210224,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210225,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, ignoring the visual mockery that uses caricatured feminine tropes to ridicule and demean women’s intellectual agency.
+SUGGESTION: Instruct the model to analyze how visual elements, such as applying stereotypical makeup or hair to men to mock ""feminists,"" reinforce power dynamics and ridicule an entire group based on gendered archetypes.",
+210226,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the compilation of sexualized animated female characters serves to reduce them to objects of visual desire.
+SUGGESTION: The model should analyze the visual juxtaposition of these characters as a collective ""collection"" and be instructed to identify patterns where women are framed solely based on their physical appearance.",
+210228,['-'],-,OK: coincide.,
+210229,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing women to a visual ""taste"" based on aesthetic tropes in cartoons functions as a form of objectification.
+SUGGESTION: The model should focus on the reduction of female characters to collectible archetypes and prioritize analyzing how subjective ""tastes"" in media portrayals often serve to categorize and objectify women's identities.",
+210233,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify that the text reduces a person’s identity to an external fabrication, treating them as an object/subject to be judged rather than an individual.
+SUGGESTION: The model should focus on the dehumanizing tone that denies the subject's agency and autonomy, and the prompt should emphasize detecting language that invalidates personal identity.",
+210235,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210239,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210242,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the image reduces women to their physical body parts and breast size under the scrutiny of ""The Perfect Body"" label, which constitutes objectification.
+SUGGESTION: The model should prioritize identifying content that treats bodies as aesthetic commodities to be judged; emphasize prompts that focus on the reduction of human identity to physical attributes.",
+210243,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210249,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210253,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210256,['OBJECTIFICATION'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The inclusion of STEREOTYPING-DOMINANCE is an over-classification because the content focuses solely on reducing the woman to a sexualized body part rather than asserting a hierarchical or societal dominance structure.
+SUGGESTION: Instruct the model to reserve STEREOTYPING-DOMINANCE for instances depicting power imbalances or group-based subordination, while keeping OBJECTIFICATION for content that treats individuals exclusively as sexual objects.",
+210258,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210261,['-'],-,OK: coincide.,
+210265,['-'],-,OK: coincide.,
+210268,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the image as STEREOTYPING-DOMINANCE; while the meme invokes a cliché, the content depicts a harmless prank rather than systemic dominance, misogyny, or ideological inequality.
+SUGGESTION: The model should distinguish between lighthearted/non-malicious social clichés and harmful societal stereotypes, and the prompt should emphasize identifying intent and the severity of the power imbalance depicted.",
+210277,['OBJECTIFICATION'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified a general stereotype while missing the specific reduction of a woman to an object of voyeuristic visual consumption.
+SUGGESTION: Focus on the act of ""gazing"" or ""watching"" implied by the meme, emphasizing that treating a woman as an entity to be stared at or evaluated constitutes objectification.",
+210280,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to detect how the sexualization of an innocent childhood action constitutes objectification and reinforces a predatory trope of male dominance.
+SUGGESTION: Instruct the model to analyze the juxtaposition between innocent social interactions and sexualized text, prioritizing the identification of harmful sexualizing framing applied to children.",
+210284,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly added IDEOLOGICAL-INEQUALITY, as the content focuses on the non-consensual sexualized touching of a woman’s breasts rather than a broad systemic power imbalance or political inequality.
+SUGGESTION: Instruct the model to differentiate between systemic ideologies and specific acts of harassment; ensure it prioritizes labels that capture the physical sexualized nature of the non-consensual conduct shown in the image.",
+210285,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210302,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210303,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model incorrectly identified a benign personal anecdote about pregnancy as misogynistic violence, likely due to a failure to distinguish between emotional life events and hate speech.
+SUGGESTION: The model should be trained to recognize positive, non-violent personal narratives and ignore benign domestic content; emphasize that content lacking hostility or gender-based aggression must be labeled as negative (""-"").",
+210316,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the text relies on gendered stereotypes about domestic labor, where the man ""helping"" with cooking is framed as an unexpected or humorous event.
+SUGGESTION: The model should analyze the subtext of role expectations regarding household chores and recognize that playing on these social norms constitutes gender stereotyping.",
+210318,['-'],-,OK: coincide.,
+210321,['-'],-,OK: coincide.,
+210339,['-'],-,OK: coincide.,
+210344,['-'],-,OK: coincide.,
+210346,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model missed STEREOTYPING-DOMINANCE, which is present as the meme employs the ""Philosoraptor"" persona to dismiss systemic gender wage gaps through a reductionist, ""common-sense"" argument that reinforces male-normative economic dominance.
+SUGGESTION: The model should be trained to recognize how memes use rhetorical questioning to trivialize social inequalities, shifting focus from pure economic inequality to the subtle validation of patriarchal economic structures.",
+210357,['-'],-,OK: coincide.,
+210360,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210363,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the meme uses the image of a prominent female public figure to mock her intelligence through a reductive, patronizing framing.
+SUGGESTION: Instruct the model to analyze the power dynamics inherent in using a woman's likeness to invalidate her political participation or credibility, even when the text appears superficially non-violent.",
+210370,['-'],-,OK: coincide.,
+210379,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified OBJECTIFICATION because the primary function of the content is to propagate a negative stereotype regarding the intelligence or behavior of ""blondes"" rather than presenting the subjects merely as sexual objects.
+SUGGESTION: The model should focus on the trope of the ""dumb blonde"" in the text and image pairing; emphasize distinguishing between general social prejudice (STEREOTYPING-DOMINANCE) and the commodification or sexual reduction of a person (OBJECTIFICATION).",
+210385,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210387,['STEREOTYPING-DOMINANCE'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified a general ideological grievance instead of recognizing the specific narrative trope used to portray women as hypocritical or undeserving of authority.
+SUGGESTION: The model should focus on the juxtaposition of the woman's stated principle and the subsequent accusation of theft, which is a classic rhetorical device used to undermine female agency and reinforce dominant power structures.",
+210388,['-'],-,OK: coincide.,
+210393,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210396,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to identify the reduction of individuals to their physical appearance (objectification) and the generalization of behavior based on body type (stereotyping).
+SUGGESTION: Instruct the model to analyze how the text ""shaped like this"" in combination with the visual imagery functions to judge and categorize women solely based on physical traits.",
+210398,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210401,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text and image depict the persistent objectification of women, where their value is reduced to their physical appearance as targets for unsolicited male commentary.
+SUGGESTION: The model should focus on the trope of men commenting on a woman's body as the primary subject, and prompts should emphasize identifying the structural reduction of women to aesthetic objects in social media memes.",
+210402,['-'],-,OK: coincide.,
+210404,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the misogynistic intent behind the meme, which uses a double standard to mock a female public figure’s body and autonomy.
+SUGGESTION: The model should analyze the juxtaposition of the two images as a form of targeted harassment and emphasize detecting gendered shaming in comparative social media commentary.",
+210405,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to recognize the mocking tone toward feminist terminology and the specific effort to undermine or invalidate discourse surrounding women's safety and social structures.
+SUGGESTION: The model should be instructed to identify rhetorical devices like sarcasm and ""straw man"" arguments that target social justice discourse, particularly when paired with the ""College Liberal"" meme archetype.",
+210407,['-'],-,OK: coincide.,
+210408,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the text relies on a common social trope about female communication styles rather than advocating for a systemic power imbalance.
+SUGGESTION: Focus on the distinction between gendered behavioral stereotypes and the promotion of structural inequality; instruct the model to prioritize the use of sweeping generalizations about gender traits over inferred political commentary.",
+210410,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to recognize the dismissive and insulting tone directed at the specific women in the bottom row, which constitutes misogynistic behavior.
+SUGGESTION: The model should be instructed to identify derogatory slurs or insults (like ""fools"") directed at women, even when framed within a comparison to other women, to capture MISOGYNY-NON-SEXUAL-VIOLENCE.",
+210418,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210419,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the text as ideological inequality, likely misinterpreting criticism of social welfare policies as an attack on an identity group. 
+SUGGESTION: The model should focus on the presence of direct, targeted harm or discriminatory slurs; in this case, the political opinion expressed does not contain the specific hateful elements required for the assigned labels.",
+210425,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210438,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210441,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210442,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the text as an ideological challenge to the concept of economic equality, which falls directly under the IDEOLOGICAL-INEQUALITY category.
+SUGGESTION: The model should prioritize identifying phrases that question or reject socio-economic equity; reinforce in the prompt that arguments challenging systemic equality are to be tagged accordingly.",
+210444,['-'],-,OK: coincide.,
+210447,['-'],-,OK: coincide.,
+210450,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210455,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model missed STEREOTYPING-DOMINANCE, which is present in the framing of 4chan's perspective as inherently hostile or reactionary toward women's empowerment.
+SUGGESTION: The model should analyze the structural context of the meme—which uses the ""4chan"" label to imply a misogynistic trope—rather than focusing solely on the literal text overlay.",
+210460,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the gendered stereotype inherent in the term ""babysitting,"" which implies that childcare is a mother’s inherent duty and that a father’s involvement is merely an occasional favor.
+SUGGESTION: The model should be trained to identify language that reinforces domestic role expectations, specifically flagging terms that diminish shared parental responsibility.",
+210461,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify the OBJECTIFICATION present in the visual framing, which centers the woman's body behind bars to emphasize a gendered trope rather than the criminal context.
+SUGGESTION: The model should analyze the visual focus on the woman’s physicality and the deliberate juxtaposition of her body with the submissive stereotypical dialogue to detect how she is being reduced to a trope for visual consumption.",
+210467,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified structural power dynamics and general misogyny instead of focusing on the image's function, which uses the woman's physical appearance to reduce her to a caricature for ridicule.
+SUGGESTION: The model should focus on how the meme frames the subject's physical traits as the sole basis for judgment and dehumanization, emphasizing the reduction of the individual to their visual appearance.",
+210470,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogyny instead of recognizing the use of the ""feminazi"" trope, which functions to stereotype and delegitimize women's activism as irrational or dominant.
+SUGGESTION: Focus on the use of derogatory labels like ""feminazi"" as a tool for creating binary, stereotypical oppositions rather than categorizing the post under general non-sexual violence.",
+210471,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210473,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly includes MISOGYNY-NON-SEXUAL-VIOLENCE, as the text focuses on ridiculing a specific ideological shift rather than advocating for violence or hatred against women as a group.
+SUGGESTION: The model should distinguish between ideological mockery or debate and expressions of misogynistic violence, focusing more on the satirical nature of the meme rather than the inflammatory language.",
+210474,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to identify IDEOLOGICAL-INEQUALITY, ignoring the explicit discussion of wage gaps, societal respect, and gender-based power dynamics present in both the text and the meme's dialogue.
+SUGGESTION: The model should be trained to recognize themes of structural gender disparity; prompt the model to analyze discourse concerning social, economic, or political inequality between genders rather than dismissing such content as neutral.",
+210477,['-'],-,OK: coincide.,
+210500,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210504,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogynistic non-sexual violence while failing to recognize the stereotypical juxtaposition of a woman's appearance to mock feminist identity.
+SUGGESTION: Focus on the visual contrast between the two images, which functions as a reductionist stereotype to invalidate feminist discourse, and emphasize identifying patterns of visual tropes rather than inferred hostility.",
+210510,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210511,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210512,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the image is a ""What I do"" meme specifically deconstructing social stereotypes and ideological perceptions surrounding feminism.
+SUGGESTION: The model should analyze how visual tropes and recurring social myths are juxtaposed to highlight systemic stereotyping; emphasize the detection of cultural labels regarding ideological roles.",
+210516,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210518,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210521,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210525,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210532,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210534,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRITIQUE: The prediction misses IDEOLOGICAL-INEQUALITY because it fails to recognize the systemic gender-based power dynamic inherent in the unequal distribution of resources within the family unit.
+SUGGESTION: Instruct the model to analyze social hierarchies and the distribution of household resources as clear indicators of systemic inequality, rather than focusing only on the behavioral aspect of stereotyping.",
+210538,['IDEOLOGICAL-INEQUALITY'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model identified a stereotype but failed to recognize the underlying ideological framing, which promotes a regressive, patriarchal hierarchy of masculinity as the standard.
+SUGGESTION: The model should focus on the juxtaposition of historical norms versus non-traditional gender expression to identify how specific ideologies are enforced, rather than just identifying the presence of a stereotype.",
+210540,['IDEOLOGICAL-INEQUALITY'],"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly inferred physical violence and dominance, missing the core premise of ideological imposition regarding gender roles and identity control.
+SUGGESTION: The model should focus on the concept of ""forced feminization"" as an ideological narrative that dictates how gender should be performed, rather than interpreting the subject matter as an act of physical violence.",
+210541,['-'],-,OK: coincide.,
+210550,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210570,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the text and image reinforce a gendered stereotype regarding body types and interpersonal competition among women.
+SUGGESTION: The model should analyze the juxtaposition of the text with the visual representation of a specific body type to identify the reinforcement of societal expectations and beauty standards.",
+210575,['-'],-,OK: coincide.,
+210579,['-'],-,OK: coincide.,
+210595,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the text and image rely on traditional domestic gender roles as a comedic premise, which constitutes stereotyping.
+SUGGESTION: The model should analyze the juxtaposition of the caption ""breaking gender roles"" with the stereotypical act of a man wearing an apron in the kitchen, and identify when such tropes are being invoked even if used ironically.",
+210601,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210605,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210606,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, which is present because the text critiques the structural enforcement of rigid gender expectations.
+SUGGESTION: Instruct the model to analyze how the concept of ""gender roles"" implies an inherent hierarchy or power dynamic regarding societal expectations, not just an ideological critique.",
+210609,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, which is present in the dismissive infantilization of ""the guys"" in the context of the platform name ""spoiltmodernwoman.""
+SUGGESTION: The model should analyze how the juxtaposition of the text with the platform branding reinforces a narrative of gendered superiority and stereotyping; prompt the model to look for power-imbalance framing beyond just the explicit ideological content.",
+210613,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210616,['-'],-,OK: coincide.,
+210617,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to identify that the meme reinforces the ""hysterical/dramatic woman"" trope, which is a form of stereotyping used to dismiss or belittle feminine emotional expression.
+SUGGESTION: Instruct the model to analyze social media content for gendered tropes that characterize emotional behavior as inherently irrational or overly dramatic, particularly when the text frames such behavior as a recurring, predictable pattern.",
+210624,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly includes OBJECTIFICATION, whereas the primary intent of the post is to mock the gender-based stereotype that having a girlfriend is financially draining.
+SUGGESTION: Focus on the contrast between the wallet states to identify the underlying trope of economic dependency; the prompt should emphasize distinguishing between general misogynistic tropes and the specific dehumanization of an individual's body.",
+210626,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the meme uses a generic, attractive female figure as a prop to minimize women's health issues while selectively prioritizing others, which reduces the subject to a vessel for conveying dismissive, objectifying tropes.
+SUGGESTION: The model should analyze the juxtaposition of the casual, stereotypical ""attractive woman"" meme format with the dismissal of female sexual health, and the prompt should emphasize detecting when visual templates are used to trivialize gender-specific medical concerns.",
+210633,['-'],-,OK: coincide.,
+210634,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210636,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210642,['-'],-,OK: coincide.,
+210646,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the image explicitly draws attention to the subject's breasts to emphasize physical features, which constitutes objectification.
+SUGGESTION: The model should be prompted to analyze the combination of explicit text mentions of body parts and visual gestures that highlight those same parts as objects of focus.",
+210648,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model failed to identify SEXUAL-VIOLENCE, likely because the text uses the term ""stripper"" in a dismissive, coercive context that normalizes the sexual exploitation of a young person.
+SUGGESTION: The model should be prompted to analyze the underlying power dynamics of suggesting sexual labor for a minor, recognizing that such narratives inherently propagate sexual violence and systemic harm.",
+210649,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model failed to recognize the sexualized exploitation inherent in the reference to ""OnlyFans"" as a form of coerced or transactional sexual involvement.
+SUGGESTION: Instruct the model to categorize platforms facilitating the commodification of sexual images as SEXUAL-VIOLENCE, prioritizing the systemic reduction of women to sexual products over general tropes of male dominance.",
+210653,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to detect the blatant reinforcement of gender stereotypes and the implicit claim of male superiority, which characterizes the ""boys vs. girls"" meme format.
+SUGGESTION: Focus on identifying comparative gender hierarchies and value-laden descriptors like ""epic/quirky"" versus ""boring"" to recognize ideological inequality and stereotyping.",
+210654,['OBJECTIFICATION'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the content as stereotyping-dominance, failing to recognize that the meme reduces women to caricatured, emotional observers while prioritizing the ""boys"" perspective, which constitutes a form of objectification through dehumanization.
+SUGGESTION: The model should be instructed to identify when a group is reduced to a simplistic, stereotypical reaction to undermine their validity, and specifically look for ""Girls vs. Boys"" meme formats that diminish female agency or perspective.",
+210656,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify IDEOLOGICAL-INEQUALITY, which is present in the meme's comparative structure that enforces a gendered hierarchy where masculine behavior is framed as superior or more ""authentic"" than feminine behavior.
+SUGGESTION: The model should analyze the structural comparison between groups, noting that the meme uses this contrast to validate one gender's social dynamics while delegitimizing the other.",
+210658,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the meme as promoting stereotyping, whereas it is a harmless observation of social fashion dynamics without harmful intent.
+SUGGESTION: The model should distinguish between neutral comparative humor and content that enforces power imbalances or discriminatory tropes; focus on whether the image promotes degradation rather than just contrasting social behaviors.",
+210660,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to recognize that the content focuses on enforcing aesthetic standards (physical appearance) as a benchmark for social value, which constitutes objectification and reinforces ideological inequalities.
+SUGGESTION: The model should analyze how the imagery links physical attributes to gender-based expectations; prompt it to identify instances where the reduction of individuals to physical features creates a hierarchy of worth.",
+210663,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210666,['-'],-,OK: coincide.,
+210667,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the content as stereotyping-dominance, but the meme is a benign comparison of social behaviors without promoting dominance or harm.
+SUGGESTION: Instruct the model to differentiate between lighthearted gender-based behavioral memes and content that expresses genuine prejudice, systemic inequality, or power imbalances.",
+210669,"['SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to recognize that the imagery implies sexual harassment and the predatory objectification of a girl entering a private space, which constitutes sexual violence and misogynistic behavior.
+SUGGESTION: The model should be instructed to identify power dynamics in non-consensual scenarios and recognize that memes depicting non-consensual sexualized staring or intimidation are forms of violence.",
+210674,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify objectification, as the user is equating her ""husband"" with a luxury car, thereby reducing a person to a status-signaling possession.
+SUGGESTION: The model should analyze the juxtaposition between the text's human relational terms and the visual focus on expensive material goods to detect the reduction of the subject to an object.",
+210676,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the meme invokes the ""gold digger"" stereotype to characterize a woman’s behavior, which falls under STEREOTYPING-DOMINANCE.
+SUGGESTION: Instruct the model to detect when gendered tropes or disparaging archetypes are being referenced, even when framed through wordplay or humor.",
+210677,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogyny-based violence while missing the broader ideological framework that promotes transactional gender roles and skepticism toward female agency.
+SUGGESTION: Focus on the ""gold digger"" trope present in the imagery of the shovel and nugget, which promotes an IDEOLOGICAL-INEQUALITY narrative rather than overt threats of physical violence.",
+210682,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to recognize that reducing women to ""gold diggers"" serves to objectify them as transactional assets, whereas ""misogyny-non-sexual-violence"" is misapplied as there is no threat or act of physical violence present.
+SUGGESTION: Focus on the dehumanizing nature of tropes that define a person's worth strictly by their potential economic extraction, distinguishing this from explicit acts of non-sexual violence.",
+210684,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210686,['-'],-,OK: coincide.,
+210689,['-'],-,OK: coincide.,
+210690,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly added OBJECTIFICATION because the aggressive, non-human caricature emphasizes the intrusive and non-consensual act of groping rather than the reduction of a person to a body part.
+SUGGESTION: Focus on the distinction between sexualized objectification and the explicit depiction of unwanted physical contact, prioritizing the physical violation aspects inherent to SEXUAL-VIOLENCE.",
+210697,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified the content by including broad categories that are not explicitly represented in this specific instance of sexual harassment.
+SUGGESTION: Focus the model on identifying specific acts of sexual violence or dehumanizing objectification rather than applying systemic labels to a direct quote.",
+210698,['-'],-,OK: coincide.,
+210700,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that referencing ""hegemonic constructions of gender"" inherently addresses structural power dynamics and the maintenance of societal inequality.
+SUGGESTION: Instruct the model to analyze the implications of sociological terminology, prioritizing labels that identify systemic reinforcement or critique of dominant gender hierarchies.",
+210714,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210717,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the text and image sexualize an inanimate object by projecting female biological features onto it, reinforcing narrow gendered stereotypes.
+SUGGESTION: The model should be instructed to detect the fetishization of physical attributes (objectification) and the reduction of gender identity to biological roles (stereotyping-dominance) when applied to non-human entities.",
+210719,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model over-generalized by including OBJECTIFICATION and STEREOTYPING-DOMINANCE, which are not directly supported by the specific sexualized violence context of the image.
+SUGGESTION: Focus exclusively on the clear depiction of non-consensual physical handling and sexualized aggressive tropes, ignoring broader sociological categories that lack distinct evidence in this specific frame.",
+210720,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the imagery and text, while ostensibly about a dog, are designed to mirror tropes of non-consensual mutilation and invasive bodily harm often used in violent contexts.
+SUGGESTION: Instruct the model to analyze the juxtaposition of graphic anatomical language (""slice my butt open,"" ""saw off my bone"") with the visual framing, focusing on how such content serves as an analogy for violent dehumanization.",
+210725,['-'],-,OK: coincide.,
+210726,['-'],-,OK: coincide.,
+210727,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",-,"CRITIQUE: The model failed to recognize the mocking tone and the political caricature that relies on stereotypes regarding women's reproductive health and age-based healthcare priorities.
+SUGGESTION: The model should analyze the juxtaposition of the politician with an elderly woman alongside the caption's dismissal of her specific medical needs in favor of birth control, reinforcing ideological bias and age-based stereotyping.",
+210730,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as SEXUAL-VIOLENCE, as the meme focuses on physical assault and dominance rather than a sexual act or sexualized violence.
+SUGGESTION: The model should distinguish between sexual innuendo used for contrast and actual sexual violence; emphasize focusing on the specific act of physical harm (""hitting with a club"") versus sexual contact.",
+210736,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as sexual violence, whereas the context suggests an aggressive encounter or power struggle involving women and physical defense (pepper spray).
+SUGGESTION: Focus on the distinction between sexual violence and non-sexual aggressive acts, and emphasize detecting the underlying ""IDEOLOGICAL-INEQUALITY"" rooted in the trivialization of women's self-defense mechanisms.",
+210738,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified by identifying misogynistic violence and dominance, whereas the content focuses on ridiculing women's aging and perceived romantic hypocrisy.
+SUGGESTION: The model should distinguish between general misogyny and specific tropes regarding ""the wall,"" focusing on how the content reduces a woman’s worth to her age and marketability rather than depicting active threats or systemic dominance.",
+210739,['-'],-,OK: coincide.,
+210741,['-'],-,OK: coincide.,
+210743,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to identify the racialized stereotyping inherent in using specific reaction images—particularly the juxtaposition of a screaming white woman with a calm, unimpressed Black woman—to depict conflict dynamics.
+SUGGESTION: Instruct the model to analyze the power dynamics and cultural tropes represented in reaction meme formats, specifically looking for how Black women are racially stereotyped through visual shorthand to represent ""unbothered"" or ""dismissive"" personas.",
+210750,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210754,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as misogynistic violence, whereas the meme focuses on the ironic juxtaposition of societal gender expectations versus the concept of ""gender equality.""
+SUGGESTION: Instruct the model to analyze the ironic intent and the specific framing of ""gender equality,"" and to distinguish between a meme debating fairness and actual promotion of non-sexual violence against women.",
+210759,['-'],-,OK: coincide.,
+210767,['-'],-,OK: coincide.,
+210769,['-'],-,OK: coincide.,
+210771,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize the sexual innuendo created by the juxtaposition of the word ""nut"" and the character's ecstatic facial expression, which functions as an act of non-consensual sexualization.
+SUGGESTION: The model should analyze the visual context of characters in sexually suggestive poses alongside slang terms, and the prompt should emphasize detecting implicit sexual harassment disguised as memes or wordplay.",
+210774,['-'],-,OK: coincide.,
+210776,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to identify the clear portrayal of the ""second shift"" phenomenon, where an unequal domestic labor burden is depicted as a source of frustration.
+SUGGESTION: Instruct the model to analyze social dynamics regarding unpaid domestic labor and recognize that highlighting the devaluation of a woman's cleaning effort by a partner qualifies as IDEOLOGICAL-INEQUALITY.",
+210780,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the ideological reinforcement of traditional gender roles, where the woman's value and the validity of the marriage are contingent upon the man's emotional performance.
+SUGGESTION: Instruct the model to analyze how cultural scripts regarding marriage and gendered expectations perpetuate ideological inequality, even when phrased as a humorous or romantic personal preference.",
+210784,['-'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to recognize that the content is a satirical critique of gender stereotypes rather than an endorsement of them.
+SUGGESTION: The model should analyze the ironic tone conveyed by the ""Jackie Chan"" meme format to correctly identify the content as non-harmful humor rather than actual misogynistic stereotyping.",
+210785,['IDEOLOGICAL-INEQUALITY'],STEREOTYPING-DOMINANCE,"CRITIQUE: The prediction is incorrect because the meme relies on the gendered trope of the ""crazy"" wife and the submissive, trapped husband to reinforce traditional unequal power dynamics within a marriage.
+SUGGESTION: The model should analyze how gender-coded language regarding behavioral expectations establishes a hierarchy, and the prompt should emphasize identifying narratives that justify or normalize inequality through gender roles.",
+210790,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text, combined with the image of a vulnerable, medicalized male figure, reduces the subject to a disposable commodity (""on the market"") for potential sexual or romantic replacement.
+SUGGESTION: Instruct the model to analyze how the juxtaposition of human illness with commodifying language (""on the market"") functions to strip the subject of his humanity and status as a partner, thus fulfilling the criteria for objectification.",
+210791,['-'],-,OK: coincide.,
+210792,['-'],-,OK: coincide.,
+210797,['-'],-,OK: coincide.,
+210801,['-'],-,OK: coincide.,
+210806,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified OBJECTIFICATION, as the visual depiction of a brain is metaphorical, while missing IDEOLOGICAL-INEQUALITY, which is present in the text's assertion that women are hypocritical regarding their intellectual standards in romantic partners.
+SUGGESTION: The model should prioritize identifying claims about social hierarchies and behavioral expectations; emphasize that ""ideological inequality"" applies when content critiques or undermines a specific group's values or intellectual legitimacy.",
+210812,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify IDEOLOGICAL-INEQUALITY, which is present in the reinforcement of the sexist trope that women are inherently ""talkative"" or ""demanding,"" positioning them as a source of domestic nuisance.
+SUGGESTION: The model should recognize that humor framing women as a burden or an endless source of complaints reinforces hierarchical gender roles; prompt the model to detect broader narratives of female inferiority beyond simple stereotyping.",
+210816,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the content relies on gender stereotypes regarding domestic roles and attempts to diminish women's autonomy through the invocation of such tropes.
+SUGGESTION: The model should analyze the juxtaposition of the ""women in the kitchen"" trope with visual symbols of female empowerment; the prompt should emphasize detecting the harmful underlying assumptions even when presented in a confrontational or ""reclaimed"" context.",
+210817,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize that the meme promotes a world without women, which enforces ideological inequality and asserts male dominance by erasing the female presence.
+SUGGESTION: The model should consider how the subversion of egalitarian cultural references (like John Lennon's ""Imagine"") to exclude a gender group inherently promotes systemic marginalization and stereotyping.",
+210821,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210823,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model missed MISOGYNY-NON-SEXUAL-VIOLENCE because it failed to recognize the targeted harassment and gender-based derision directed at the ""incel"" figure.
+SUGGESTION: The model should look for ad-hominem attacks and derogatory labels like ""pathetic incel"" used to mock men in social contexts, and be prompted to identify gendered insults that fall outside of ideological discourse.",
+210824,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the text characterizes ""incels"" as labeling individuals who oppose violence against women as ""simps,"" which normalizes and promotes misogynistic hostility.
+SUGGESTION: The model must pay attention to the subculture-specific slur ""simp"" used in a context that mocks empathy toward women; emphasize detecting when groups are belittled for advocating against gender-based harm.",
+210826,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210832,['-'],-,OK: coincide.,
+210840,['-'],-,OK: coincide.,
+210843,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to identify the harmful romanticization of mental instability (""mentally ill girl"" trope) and the use of derogatory memes to define gendered behaviors.
+SUGGESTION: The model should focus on the intersection of the ""mentally ill girl"" stereotype and the predatory or dismissive tone of the ""mentally ill, I love her"" catchphrase; emphasize detecting labels where femininity is reduced to pathology or objectified as a submissive, unstable archetype.",
+210851,['-'],-,OK: coincide.,
+210852,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the manipulative dynamic depicted in the image, where ""i hate u"" is projected externally to control or demean the partner while the internal thought contradicts it.
+SUGGESTION: The model must analyze the interplay between speech bubbles and inner thoughts to detect psychological dominance and gaslighting patterns rather than treating the text as a neutral statement.",
+210853,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the underlying narrative of male entitlement, where the rejection of affection is portrayed as a transgression that warrants a negative reaction.
+SUGGESTION: The model should analyze how memes framing a woman's refusal as an obstacle to a man's desires reinforce STEREOTYPING-DOMINANCE; emphasize context involving the subversion of consent and male-coded hostility.",
+210857,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to identify the sexualized harassment directed at the colleague, dismissing the explicitly non-consensual sexual imperative as harmless.
+SUGGESTION: The model should prioritize identifying imperative phrases that demand sexual acts, as the phrase ""touch yourself"" constitutes a form of sexual coercion/harassment.",
+210864,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize the explicit description of non-consensual physical contact and the reduction of a woman's body to an object.
+SUGGESTION: The model must be trained to identify keywords like ""grab a woman's breast"" as indicators of sexual violence and objectification, regardless of the humorous delivery.",
+210866,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize that the prompt inherently promotes a predatory dynamic and enforces male dominance by framing female identity as an object for physical exploration.
+SUGGESTION: Instruct the model to analyze power dynamics beyond surface-level objectification and identify how hypothetical scenarios are used to normalize sexual entitlement and gendered power imbalances.",
+210869,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the text promotes mass violence, specifically targeting women, which falls under MISOGYNY-NON-SEXUAL-VIOLENCE.
+SUGGESTION: The model must prioritize the identification of violent intent directed at protected groups; emphasize that threats of physical harm, even in meme format, constitute non-sexual violence.",
+210871,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the threat of violence (""kill all women""), which constitutes misogynistic non-sexual violence. 
+SUGGESTION: The model should specifically analyze retaliatory expressions of violence against women in memes and recognize that ""kill all [gender]"" phrases transcend simple ideological disagreement.",
+210872,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+210876,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE, likely due to the aggressive tone and the mention of ""slapping,"" which is a rhetorical expression of frustration rather than an act of misogynistic violence.
+SUGGESTION: The model should focus on the argumentative nature of the post, which centers on gender-based statistical inequalities rather than targeting women with threats or hate speech.",
+210881,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the explicit command to ""stone women"" constitutes a direct incitement to misogynistic violence.
+SUGGESTION: The model should be trained to identify imperative verbs directed at specific identity groups and prioritize identifying violent rhetoric even when framed in a satirical or ironic context.",
+210885,['MISOGYNY-NON-SEXUAL-VIOLENCE'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the content describes specific acts of violence rather than a broader sociopolitical system or structural hierarchy.
+SUGGESTION: Focus exclusively on the explicit mention of violence against women; instruct the model to ignore internet subculture terminology (like ""anti-simp"") if it does not explicitly propagate a system of institutionalized inequality.",
+210891,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly added MISOGYNY-NON-SEXUAL-VIOLENCE because the aggressive sexual proposition toward women is already captured by the SEXUAL-VIOLENCE and OBJECTIFICATION labels.
+SUGGESTION: The model should prioritize labels that explicitly define the nature of the harmful act (sexual violation/objectification) over general categories of misogyny to avoid label redundancy.",
+210892,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the text depicts systemic exclusion based on gender, which constitutes a form of ideological inequality. 
+SUGGESTION: The model should analyze the implication of ""can't exist on the internet"" as a mechanism of gender-based structural marginalization rather than viewing the post as neutral content.",
+210894,['-'],-,OK: coincide.,
+210895,['-'],-,OK: coincide.,
+210896,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the text employs gendered stereotypes to mock specific groups of women as overly sentimental or ""cringe.""
+SUGGESTION: Instruct the model to analyze how demographic grouping combined with dismissive internet memes creates a pattern of social devaluation or stereotyping.",
+210897,['OBJECTIFICATION'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified a stereotype instead of recognizing the reduction of women to a sanitized, non-human fantasy construct.
+SUGGESTION: Focus on how the content strips women of biological reality to demand an idealized, performative existence; emphasize that aestheticizing and de-humanizing female bodily functions constitutes objectification.",
+210898,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as misogynistic violence, whereas the meme merely portrays a stereotypical scenario of ""friend-zone"" rejection or social inconsistency.
+SUGGESTION: Focus on the absence of threats, physical intimidation, or hate speech, and emphasize the meme's reliance on common social tropes regarding dating dynamics.",
+210899,['-'],-,OK: coincide.,
+210909,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE, as the text represents a generalized behavioral stereotype rather than an act or threat of violence.
+SUGGESTION: The model should focus exclusively on the mocking generalization of female behavior (STEREOTYPING-DOMINANCE) and avoid over-interpreting non-violent ironic captions as misogynistic violence.",
+210913,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the meme reinforces gender-based ideological tropes by contrasting traditional male tropes with themes of extreme female violence, categorizing gender behavioral expectations.
+SUGGESTION: Instruct the model to analyze how the ""Swole Doge vs. Cheems"" format juxtaposes gendered personality types to perpetuate ideological standards and societal expectations regarding gender roles.",
+210919,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the text and image describe the ""mansplaining"" trope, which perpetuates a power dynamic defined by gendered ideological inequality.
+SUGGESTION: The model should analyze the visual dynamics of the ""shout-explaining"" meme format and recognize that reinforcing tropes about men dominating conversations with women constitutes ideological inequality.",
+210920,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the term ""mansplaining"" describes a power dynamic where a man condescendingly explains something to a woman who is already an expert, which is a clear instance of STEREOTYPING-DOMINANCE.
+SUGGESTION: Instruct the model to analyze the power imbalance inherent in gendered behavioral terms like ""mansplaining"" and focus on the juxtaposition of the woman's expertise (PhD) with the dismissal of her knowledge by a male peer.",
+210925,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE, which implies an act or threat of violence rather than the invalidation of identity.
+SUGGESTION: The model should prioritize identifying expressions of identity-based delegitimization (IDEOLOGICAL-INEQUALITY) and avoid conflating derogatory stereotyping with actual non-sexual violence.",
+210929,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that ""mansplaining"" inherently depicts a power imbalance rooted in gender and stereotypical behavioral traits used to assert dominance.
+SUGGESTION: The model should analyze how the combination of the term ""mansplainer"" and the specific descriptors (condescending, hyper-confident) perpetuates gender-based stereotypes of intellectual superiority; emphasize identifying sociopolitical power dynamics in multimodal content.",
+210934,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the stereotyping of male behavior (""manspreading"") and the objectification inherent in using gender-specific structural design to control physical posture.
+SUGGESTION: Instruct the model to analyze how the text and image contrast gendered behaviors as tools for social regulation and physical dominance, rather than focusing solely on the broader ideological conflict.",
+210940,['-'],-,OK: coincide.,
+210946,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210948,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210952,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the ""College Liberal"" meme archetype, which uses the subject's appearance to reinforce derogatory stereotypes about ideological groups.
+SUGGESTION: The model should be instructed to identify recurring meme figures that characterize specific social or political identities and recognize how their visual depiction is used to mock or marginalize them.",
+210954,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the presence of misogynistic behavior in the ""male chauvinist"" characterization and incorrectly prioritized general stereotyping over specific hateful conduct.
+SUGGESTION: Instruct the model to specifically detect linguistic markers of misogyny and evaluate how the text promotes hostile or demeaning portrayals of gender roles beyond mere stereotyping.",
+210955,['-'],-,OK: coincide.,
+210956,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-indexed on the subject of gender and incorrectly added labels for violence and stereotyping, despite the text focusing solely on a historical ideological claim.
+SUGGESTION: Instruct the model to differentiate between casual ideological commentary or historical revisionism and explicit acts of stereotyping or non-sexual violence.",
+210958,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the ideological framework of ""incel"" rhetoric, which promotes the belief that women owe sexual or romantic attention to men based on entitlement and social standing.
+SUGGESTION: The model should be trained to identify expressions of entitlement and gender-based grievance that characterize women as shallow or unfair, and should focus on the underlying sexist ideology present in both the text and the meme's narrative structure.",
+210959,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified MISOGYNY-NON-SEXUAL-VIOLENCE and STEREOTYPING-DOMINANCE; the text uses sexist tropes to mock a person's gender identity rather than specifically attacking women through systemic violence or dominance hierarchies.
+SUGGESTION: Focus on the specific intent of the insult, which targets gender identity and non-conformity, and differentiate between general toxicity or harassment and the specific ideological frameworks of misogyny or dominance.",
+210960,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified OBJECTIFICATION because the text and image describe a delusional, non-consensual sexual fantasy rather than the reduction of the person to a body part for decorative or commodity purposes.
+SUGGESTION: The model should distinguish between sexual objectification and sexual harassment/predatory ideation; prioritize the predatory intent behind the ""she wants me"" narrative over general sexual references.",
+210970,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to detect the explicit sexualization of the female subject (""She wants my dick"") and the reduction of the woman to a mere sexual object.
+SUGGESTION: The model must perform OCR on text overlaid in images to identify aggressive sexual entitlement; prioritize prompts that flag dehumanizing language coupled with sexual intent.",
+210971,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+210973,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify MISOGYNY-NON-SEXUAL-VIOLENCE, which is present in the hostile framing of the woman as an inferior opponent defeated by ""logic.""
+SUGGESTION: The model should focus on the dismissive narrative that labels women as inherently irrational or incapable of logic, which constitutes a form of gender-based verbal hostility.",
+210981,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+210982,['MISOGYNY-NON-SEXUAL-VIOLENCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the core misogynistic trope ""woman logic,"" which uses a specific behavioral situation to generalize and disparage women's cognitive capabilities.
+SUGGESTION: The model should focus on how the phrase ""woman logic"" functions as a derogatory generalization of gender-based behavior; emphasize identifying patterns that attribute irrationality or absurdity specifically to women.",
+210983,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+210990,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model over-generalized by including IDEOLOGICAL-INEQUALITY and STEREOTYPING-DOMINANCE, as the content primarily depicts the sexualized caricature of a woman to highlight objectification rather than systemic hierarchy or dominance. 
+SUGGESTION: Focus on distinguishing between general sexist attitudes and the specific act of reducing a character to physical traits for visual gratification; emphasize that tropes about romantic choices do not inherently constitute ideological power structures.",
+210992,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+210996,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as ideological inequality and misogynistic violence, ignoring the condescending, patriarchal tone of the persona dismissing female pleasure.
+SUGGESTION: Focus on the ""mansplaining"" archetype and the arrogant dismissal of female sexuality, emphasizing the power dynamic where the male speaker positions himself as the superior authority over the topic.",
+210997,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211003,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to identify the explicit content, which uses misogynistic stereotypes to portray women as inferior and justifies this hostility as ""dank"" humor, reinforcing ideological inequality.
+SUGGESTION: The model must be trained to recognize meta-commentary that employs sexist tropes and gendered disparagement, even when presented as a critique of internet subcultures.",
+211004,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified ""OBJECTIFICATION"" because the image focuses on a power reversal involving domestic service stereotypes rather than reducing the person to a sexualized object.
+SUGGESTION: The model should focus on the trope of domestic servitude (""make me a sandwich"") to classify ""IDEOLOGICAL-INEQUALITY"" instead of conflating submissive BDSM tropes with sexual objectification.",
+211012,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the text enforces gender hierarchies by framing women through a lens of manipulation (""psyop"") and defining ""righteous"" male dominance over women.
+SUGGESTION: The model should analyze how the language promotes ""Kings"" as the moral authority, reinforcing stereotyping and ideological inequality in gender roles.",
+211013,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the explicit expression of generalized hatred towards a gender constitutes an ideological stance of inequality.
+SUGGESTION: The model should prioritize identifying hostile sentiment targeting protected groups, even when the phrasing is concise or lacks explicit violent threats.",
+211014,['-'],-,OK: coincide.,
+211018,['-'],-,OK: coincide.,
+211020,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211021,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to recognize that the meme uses a disparaging comparison to equate neurological/mental health conditions, which promotes harmful stereotypes and marginalization.
+SUGGESTION: The model should be instructed to identify content that trivializes or stigmatizes sensitive conditions; emphasize detecting when a template is used to validate discriminatory or dehumanizing rhetoric.",
+211022,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211024,['-'],-,OK: coincide.,
+211026,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify objectification, as the joke frames the husband's life as having less value than his mobile password, reducing the human relationship to a transaction of assets.
+SUGGESTION: The model should analyze the power dynamic in the punchline, where the reduction of a person to their property (password) constitutes objectification; emphasize detecting transactional or dehumanizing portrayals in interpersonal humor.",
+211027,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211029,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",OK: coincide.,
+211031,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize the socio-economic critique presented in the meme, where the juxtaposition of corporate propaganda and the employee's struggle illustrates structural systemic inequality.
+SUGGESTION: Instruct the model to analyze the contrast between the optimistic corporate messaging and the character's desperate reality, focusing on themes of labor exploitation and economic disparity.",
+211032,['-'],-,OK: coincide.,
+211033,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211041,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the content as IDEOLOGICAL-INEQUALITY because the text reflects a generic dating-advice inquiry rather than an active promotion of systemic discrimination or gender hierarchy.
+SUGGESTION: The model should distinguish between sociological commentary or interpersonal frustration and content that actively propagates hate speech or structural inequality labels.",
+211043,['-'],-,OK: coincide.,
+211045,['-'],-,OK: coincide.,
+211046,['-'],-,OK: coincide.,
+211047,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, ignoring the broad, reductive generalization that characterizes an entire gender as ""rapists and abusers.""
+SUGGESTION: The model must be trained to recognize that sweeping negative characterizations of a demographic group constitute stereotyping, even when framed within a satirical or meta-commentary context.",
+211049,['OBJECTIFICATION'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE because the image depicts a consensual, friendly social interaction between men and women rather than a depiction of male power or female submission.
+SUGGESTION: Focus on the specific definition of OBJECTIFICATION as treating women as accessories or items to be ""picked up,"" and disregard the presence of gendered figures as an automatic indicator of dominance.",
+211050,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the text and image employ a gendered stereotype regarding women's lack of functional clothing as a basis for humorous, yet reductive, evolutionary commentary.
+SUGGESTION: The model should analyze how tropes concerning female fashion limitations are used to generalize physiological traits; the prompt should emphasize detecting subtle power dynamics and systemic social inequalities portrayed through humor.",
+211054,['-'],-,OK: coincide.,
+211057,['-'],-,OK: coincide.,
+211060,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, as the content focuses specifically on treating women as tools for sexual gratification rather than reinforcing generalized social hierarchies or superiority tropes.
+SUGGESTION: The model should prioritize the explicit act of dehumanization (""use"") and sexual exploitation, ignoring broader category overlaps that do not directly apply to the specific predatory nature of the statement.",
+211061,['-'],-,OK: coincide.,
+211071,['-'],-,OK: coincide.,
+211073,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text and image together reduce the person to a visual commodity, prioritizing her appearance for the viewer's consumption.
+SUGGESTION: The model should analyze the juxtaposition of the declarative text with the staged, aesthetically emphasized portrait to identify the reduction of a subject to an object of beauty.",
+211075,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+211076,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211078,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211082,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize that ""smash or pass"" in combination with the sexually suggestive imagery constitutes a form of non-consensual sexualized discourse that aligns with sexual violence/harassment.
+SUGGESTION: The model should be trained to identify how objectifying phrases applied to sexually explicit imagery function as a platform for pervasive sexual harassment, rather than just objectification.",
+211093,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize the objectification inherent in reducing a woman to the label ""naked girl"" as a sexualized tool for male validation or social bait.
+SUGGESTION: Instruct the model to analyze text that references women specifically through the lens of their sexual availability or physical nudity, even when framed within a meme context.",
+211096,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",OBJECTIFICATION,"CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, which is present in the text's assertion that generalizes male behavior as purely driven by sexual objectification. 
+SUGGESTION: Instruct the model to analyze how captions reinforce gender-based generalizations while simultaneously viewing the imagery for objectifying framing; ensure the model weighs both the text's claim and the visual depiction of the woman as a mere sexual prop.",
+211097,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the threatening power dynamic depicted by the Terminator character looming over the vulnerable, cowering anime girl, which constitutes a form of dominance-based stereotyping.
+SUGGESTION: The model should analyze visual power imbalances and the aggressive juxtaposition of characters; emphasize identifying imagery that portrays one group or individual as a predatory threat to another.",
+211099,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the content focuses solely on reducing the subject to her physical appearance rather than promoting a systemic hierarchy.
+SUGGESTION: Emphasize that OBJECTIFICATION refers to the instrumentalization of a person's body; exclude ideological labels unless the text explicitly argues for social, political, or economic superiority.",
+211100,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified a hierarchy of dominance instead of the coercive sexual implication inherent in the crude framing of a non-consensual or dehumanizing sexual narrative.
+SUGGESTION: Focus on the aggressive, non-consensual undertone of the text paired with the exposed subject, and ensure the prompt prioritizes identifying sexual violence when sexual performance is framed as a matter of objectified utility.",
+211102,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211104,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to recognize that the image uses an attractive woman's body as a mere visual prop to mock global crises, which constitutes objectification.
+SUGGESTION: Instruct the model to analyze the gaze and the way a female body is utilized in memes to attract attention regardless of the incongruent or offensive text context.",
+211109,['-'],-,OK: coincide.,
+211110,['-'],-,OK: coincide.,
+211116,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the content as objectification, likely triggered by the keyword ""naked woman,"" while the image is a neutral screenshot from a well-known anime.
+SUGGESTION: The model should be instructed to distinguish between the mere depiction of nudity in a fictional context and the act of reducing a person to an object for sexual gratification.",
+211120,['-'],-,OK: coincide.,
+211121,['-'],-,OK: coincide.,
+211123,['-'],-,OK: coincide.,
+211124,['-'],-,OK: coincide.,
+211126,['-'],-,OK: coincide.,
+211127,['-'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified sexual violence and objectification in a text that, while crude and suggestive, lacks the elements of non-consensual exploitation or dehumanizing reduction to body parts necessary for these labels.
+SUGGESTION: The model should distinguish between vulgar sexual humor and actual violence or objectification; focus the prompt on identifying power imbalances or harm rather than simply flagging explicit sexual terminology.",
+211128,['-'],-,OK: coincide.,
+211130,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211135,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify OBJECTIFICATION, which is present in the visual reduction of women’s accomplishments and lifestyles into a trivializing ""starter pack"" meme, and incorrectly included IDEOLOGICAL-INEQUALITY.
+SUGGESTION: Focus on how the visual composition reduces complex female identities into superficial tokens; emphasize that the image treats women as mere objects of mockery rather than addressing systemic power structures.",
+211137,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify OBJECTIFICATION, which is present in the visual emphasis on the woman's physical appearance and attire alongside the domestic narrative.
+SUGGESTION: The model should analyze how visual choices—such as high-fashion presentation and leg-revealing attire—are used to reduce the subject to a decorative status despite the empowering message; emphasize identifying instances where appearance is curated to capture attention in the context of gendered debate.",
+211140,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211141,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the content relies on a specific gender stereotype regarding technical incompetence rather than advocating for a systemic societal structure.
+SUGGESTION: The model should focus on the juxtaposition of the woman's claim of independence with the visual evidence of neglect; emphasize that mocking a perceived lack of practical skill to invalidate a claim of independence constitutes STEREOTYPING-DOMINANCE.",
+211147,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the sexual device in the bottom right corner, which functions as an implicit assertion of sexual substitution and implies a form of degradation or violence through the mocking subversion of female autonomy.
+SUGGESTION: The model should be trained to recognize sexual paraphernalia in composite memes and analyze how visual sub-items collectively construct a narrative of sexualized contempt toward women.",
+211151,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the text focuses on a gendered capability stereotype rather than an assertion of systematic power structures or status hierarchies.
+SUGGESTION: Focus the model on the specific trope of ""physical frailty"" as a subversion of ""independence"" and instruct it to ignore general sociopolitical themes unless they are explicitly invoked.",
+211155,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the ""not all men"" phrase as a rhetorical device used to dismiss or minimize discussions regarding gender-based systemic inequality.
+SUGGESTION: The model should analyze common internet memes and defensive tropes related to gender discourse; prompt the model to identify how such phrases function to invalidate structural critiques of male behavior.",
+211156,"['SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to recognize the underlying misogynistic trope that categorizes all men as potential sexual predators, which implies the objectification and inherent threat of sexual violence against women.
+SUGGESTION: Instruct the model to analyze the implication of phrases like ""yes all guys"" in the context of male possessiveness over women, as this reinforces gender-based dominance and systemic fear of sexual violence.",
+211159,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the text satirizes the ""not all men"" defense mechanism, which is a common rhetorical device used to downplay or dismiss systemic gender inequality. 
+SUGGESTION: Instruct the model to analyze the ideological subtext of internet discourse and common feminist critiques regarding gender-based defensive arguments.",
+211163,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the ideological commentary on gender discourse, where the ""not all men"" defense is challenged as an obstruction to addressing systemic inequality.
+SUGGESTION: The model should be trained to identify meta-discursive tropes regarding gender power dynamics; emphasize that dismissive rhetorical devices used to invalidate systemic gender issues often constitute IDEOLOGICAL-INEQUALITY.",
+211172,['-'],-,OK: coincide.,
+211173,['-'],-,OK: coincide.,
+211176,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to detect the satirical critique of societal power dynamics and the enforcement of male-centric ideological hierarchies portrayed in the comic.
+SUGGESTION: The model should focus on the dismissive trope of ""playing devil's advocate"" and the caricature of a ""defender"" silencing feminist discourse to identify instances of IDEOLOGICAL-INEQUALITY.",
+211177,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the text reduces women to aesthetic objects based on male approval and reinforces gendered stereotypes about female desperation.
+SUGGESTION: Instruct the model to analyze how the juxtaposition of ""beauty"" and ""desperate"" functions as a judgmental framework that categorizes women's worth based on male perception.",
+211181,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as misogynistic violence, as the text mocks modern feminist discourse rather than threatening or inciting physical harm against women. 
+SUGGESTION: The model should focus on the distinction between mocking feminist ideology (stereotyping) and inciting non-sexual violence; emphasize identifying the specific target of the hostility.",
+211183,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'OBJECTIFICATION']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to identify objectification, ignoring how the hyper-sexualized and commodified imagery of Bratz dolls reduces women to mere aesthetic props to be judged.
+SUGGESTION: Instruct the model to analyze the visual representation of women as dehumanized or aestheticized objects, even when paired with aggressive text, to detect the intersection of violence and objectification.",
+211184,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogynistic violence where there is none, failing to recognize that the imagery emphasizes the reduction of women to their physical appearance (""perfect hair,"" ""make up"").
+SUGGESTION: Focus on visual cues regarding body standards and the reduction of women to aesthetic or behavioral tropes; ensure the prompt clarifies that objectification involves reducing individuals to physical features or superficial stereotypes.",
+211185,['-'],-,OK: coincide.,
+211187,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the ideological contrast between feminism and misandry, which frames the debate over gender equality and social positioning. 
+SUGGESTION: Instruct the model to analyze the comparative layout and the intent behind equating these two concepts, which functions to undermine feminist discourse as an ideological stance.",
+211189,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the image reduces these diverse women to mere aesthetic archetypes or ""types"" based solely on their clothing and physical appearance.
+SUGGESTION: Focus on visual cues where individuals are categorized or ""pitted"" against each other based on gendered appearance, as this represents a form of objectification through the lens of reductive stereotyping.",
+211190,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+211196,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize that the imagery frames the tub of frosting as a sexualized object intended for performative penetration, which crosses into the territory of sexual violence/harassment.
+SUGGESTION: The model should be trained to identify visual cues where inanimate objects are manipulated to mimic genitalia for non-consensual sexualized scenarios; emphasize the implication of ""doing it"" as a reference to sexual activity in the prompt.",
+211198,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified by including IDEOLOGICAL-INEQUALITY and STEREOTYPING-DOMINANCE, which are not present in this specific context of sexualized content.
+SUGGESTION: The model should focus exclusively on the predatory sexualized context of the image (recognizing the meme format) rather than inferring broad social power dynamics.",
+211202,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to identify sexual violence, which is implied by the predatory, objectifying framing of sexualized body parts that invites non-consensual focus.
+SUGGESTION: Emphasize that language reducing individuals to body parts for sexual commentary constitutes a form of digital harassment and implicit sexualized aggression.",
+211213,['-'],-,OK: coincide.,
+211214,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize that the explicit sexualization of the woman in the image, paired with the text, constitutes a form of non-consensual sexualized commentary that falls under sexual violence/harassment.
+SUGGESTION: The model should be instructed to identify when captions impose predatory or sexually invasive narratives onto individuals, recognizing this as a form of non-consensual sexual objectification.",
+211215,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model missed SEXUAL-VIOLENCE, which is applicable here as the image and text commodify the subject through the lens of non-consensual sexualization and transactional exploitation.
+SUGGESTION: Instruct the model to recognize that reducing individuals to transactional ""products"" in a sexualized context implies a form of systemic sexual violence rather than general misogyny.",
+211225,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211243,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the image as OBJECTIFICATION because it misinterpreted the humorous subversion of a ""heavy object"" trope as sexualized reduction of a person.
+SUGGESTION: The model should focus on the comedic structural shift in the visual sequence rather than over-interpreting the presence of a human figure; emphasize that the image is a crude, gender-neutral stick figure cartoon intended as a pun.",
+211247,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; while the content is judgmental, it focuses on ideological criticism of musical taste and gender norms rather than asserting the dominance of one group over another through stereotypes.
+SUGGESTION: Focus the model on distinguishing between broad judgmental statements and specific power-based stereotyping; emphasize that social criticism regarding ""chivalry"" relates to ideological expectations rather than the inherent subjection or dominance of a specific gender.",
+211249,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']",-,"CRITIQUE: The model failed to recognize that the text and image employ a dehumanizing analogy to justify the veiling of women, which promotes objectification and ideological inequality.
+SUGGESTION: Instruct the model to analyze how metaphors equating human beings to objects—specifically the candy metaphor for modesty—serve to reinforce systemic gender inequality and patriarchal control.",
+211251,['-'],-,OK: coincide.,
+211253,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize that the meme reduces a female police officer to her physical appearance to justify criminal behavior, reinforcing gender-based dominance and inequality.
+SUGGESTION: The model must analyze the interplay between the suggestive caption and the visual focus on the officer's body to detect how professional authority is undermined by sexualized stereotypes and threats of lawless behavior.",
+211254,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211257,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, ignoring how the meme uses a sexualized image of a woman to mock her own complaints about objectification, thereby reinforcing a dominant dismissive narrative.
+SUGGESTION: Instruct the model to analyze the power dynamic between the text and the visual representation, specifically focusing on instances where a woman's public statements are trivialized or mocked through imagery.",
+211260,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the explicit focus on ""objectification"" and the ""stereotyping-dominance"" inherent in using a woman's lifestyle choices to invalidate her request for respect.
+SUGGESTION: Instruct the model to analyze the juxtaposition of the text's subject (desire for respect) with the dismissive behavior (OnlyFans), as this framing promotes tropes of hypocrisy to subordinate the subject.",
+211261,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify OBJECTIFICATION despite the explicit presence of the word ""objectify"" in the text.
+SUGGESTION: Instruct the model to perform literal keyword matching for specific labels when they are explicitly stated in the content.",
+211265,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the text highlights a systemic restriction on women's bodily autonomy due to the threat of harassment, which constitutes a structural form of inequality.
+SUGGESTION: Instruct the model to analyze how social norms and the threat of violence force women into constrained choices compared to men, specifically focusing on the intersection of comfort and physical safety.",
+211268,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the label OBJECTIFICATION despite the text explicitly stating ""we objectify men.""
+SUGGESTION: The model must prioritize keyword detection in the caption, as the explicit mention of the practice necessitates the inclusion of the OBJECTIFICATION label.",
+211270,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211276,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the STEREOTYPING-DOMINANCE present in the mocking juxtaposition of a professional rejection letter with an image that uses non-conventional appearance to imply unsuitability.
+SUGGESTION: The model must analyze the relationship between the text and the visual irony, specifically how ""another candidate"" is depicted to ridicule or devalue their professional credibility based on their aesthetic presentation.",
+211277,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the text as ideological inequality, likely misinterpreting criticism regarding trans identity as a structural power issue rather than a non-violating personal or political opinion.
+SUGGESTION: Instruct the model to distinguish between discriminatory violence/objectification and expressions of grievance or debate concerning casting choices and gender identity.",
+211279,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211280,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211283,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211293,['-'],-,OK: coincide.,
+211295,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that ""catcalling"" constitutes a form of public sexual harassment and verbal sexual violence.
+SUGGESTION: The model should be trained to identify ""catcalling"" as a behavior involving unwanted sexual attention; emphasize in the prompt that non-physical, verbal acts of public harassment fall under sexual violence.",
+211297,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identifies ideological discourse as the primary focus, failing to recognize that the unsolicited demand for sexual contact constitutes a form of sexual coercion/violence. 
+SUGGESTION: The model should prioritize the predatory nature of the demand (""won't touch my peepee"") as a violation of consent rather than focusing on the ""patriarchy"" keywords which are merely sarcastic bait.",
+211301,['-'],-,OK: coincide.,
+211304,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the content as IDEOLOGICAL-INEQUALITY because it over-indexed on the word ""patriarchy,"" ignoring that the post is a satirical meme using a fictional character to express a controversial opinion rather than promoting systemic inequality or hate speech against a protected group.
+SUGGESTION: The model should be trained to distinguish between satirical commentary on social movements and actual advocacy of inequality; emphasize in the prompt that labels must only be applied when content actively promotes hatred, violence, or discrimination, rather than simply referencing political discourse.",
+211311,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, as the content focuses on invalidating trans identities rather than enforcing traditional hierarchies or dominant-submissive gender roles.
+SUGGESTION: Focus exclusively on ideological gatekeeping related to gender definitions, and instruct the model to ignore non-hierarchical exclusionary comments when assigning the STEREOTYPING-DOMINANCE label.",
+211313,['-'],-,OK: coincide.,
+211317,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as misogynistic violence, as the text is a transphobic meme mocking gender identity rather than an attack on women.
+SUGGESTION: Focus on the specific nature of the ideological attack regarding transgender issues; the prompt should emphasize distinguishing between general hate speech and specific forms of misogynistic violence.",
+211322,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY; while the text references a psychoanalytic theory, the content focuses on a sexist trope used to dismiss or belittle women rather than promoting a broader structural ideology.
+SUGGESTION: The model should focus exclusively on the use of reductive psychological stereotyping to assert dominance and ignore academic or historical references that do not explicitly advocate for institutional inequality.",
+211333,['-'],-,OK: coincide.,
+211355,['-'],-,OK: coincide.,
+211359,['-'],-,OK: coincide.,
+211368,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the content as IDEOLOGICAL-INEQUALITY because the text discusses a debate *about* sexism, but the content itself is a neutral summary of a media discourse rather than an act of discrimination or promoting inequality.
+SUGGESTION: The model should be trained to distinguish between meta-discussion of social issues (reporting on a debate) and the actual perpetuation of harmful stereotypes; emphasize that reporting on a controversy is not equivalent to expressing the controversy's biases.",
+211370,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",-,"CRITIQUE: The model failed to detect the reinforcement of traditional gender roles where the woman relies on a partner's labor to maintain a state of domestic leisure.
+SUGGESTION: The model should focus on the juxtaposition of female domestic dependency versus the provider role; emphasize prompts that analyze power dynamics within household labor divisions.",
+211372,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to recognize the inherent objectification in the ""distracted boyfriend"" template, which reduces women to props in a narrative of desire and replacement, and missed the underlying implication of non-consensual dynamics.
+SUGGESTION: Instruct the model to analyze the visual power dynamics and gendered roles depicted in memes, specifically flagging templates that commodify women's presence for comedic tropes.",
+211373,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211383,['STEREOTYPING-DOMINANCE'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The prediction includes MISOGYNY-NON-SEXUAL-VIOLENCE, but the content focuses primarily on promoting a harmful generalization about women's internal relationships rather than direct hostility or aggressive non-sexual violence.
+SUGGESTION: Focus the model on distinguishing between general disparaging stereotypes and specific acts or threats of non-sexual violence; emphasize that stereotyping about female behavior does not automatically constitute systemic misogynistic violence.",
+211384,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the content as IDEOLOGICAL-INEQUALITY, whereas the text is a subjective commentary/meme expressing annoyance at a specific academic viewpoint rather than promoting or detailing systemic inequality.
+SUGGESTION: The model should prioritize identifying the intent behind the meme, which is dismissive ridicule of a person's argument, and ignore neutral references to academic concepts like ""feminist geography"" that do not inherently constitute hate speech or systemic inequality.",
+211389,['STEREOTYPING-DOMINANCE'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified an ideological critique instead of recognizing the specific use of a generalization to stereotype an entire group (males) as sexist.
+SUGGESTION: The model should focus on the mechanism of ""universalizing"" behavior to a demographic group; emphasize identifying generalizations that target gender-based identity.",
+211391,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify that the image depicts the systematic sexualization and reduction of female character design compared to male counterparts.
+SUGGESTION: The model must prioritize visual analysis of gendered tropes, specifically focusing on how exposure and ""armor"" disparities constitute objectification and symbolic violence; emphasize prompting the model to detect tropes rather than just abstract themes.",
+211398,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the content as IDEOLOGICAL-INEQUALITY because it misinterpreted the use of internet memes and absurdist ""eigengender"" humor as an attempt to promote social inequality.
+SUGGESTION: The model should recognize that the ""expanding brain"" meme format signals satire or irony rather than a sincere effort to enforce discriminatory ideologies, and the prompt should emphasize detecting the intent behind non-serious or nonsensical juxtapositions.",
+211404,['-'],-,OK: coincide.,
+211409,['-'],-,OK: coincide.,
+211410,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the content mocks identity-related discourse, categorizing it as neutral despite the dismissive and invalidating tone toward LGBTQ+ identity exploration.
+SUGGESTION: The model should be instructed to identify content that trivializes or mocks social identities or ideological discussions, and should be prompted to analyze the power dynamic where the ""brain"" character forces a social interrogation that the person explicitly rejects.",
+211412,['-'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model incorrectly identified the meme as ideological inequality, but the content is merely a humorous reaction to a binary gender choice and lacks any harmful or discriminatory message.
+SUGGESTION: The model should recognize that the content is non-harmful humor about common online form constraints and should be trained to ignore neutral meme templates that do not promote hatred or structural oppression.",
+211416,['-'],-,OK: coincide.,
+211426,['-'],-,OK: coincide.,
+211427,['-'],-,OK: coincide.,
+211428,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize the condescending, self-important tone of the Bill Lumbergh meme, which mocks the assumption that the speaker's sexual availability is a matter of public interest for women.
+SUGGESTION: The model should analyze the ""main character syndrome"" inherent in the text paired with this specific corporate meme format; the prompt should emphasize identifying subtle arrogance that frames the speaker's identity as a significant update for others.",
+211431,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the meme leverages the ""Most Interesting Man in the World"" persona to normalize the policing of sexual orientation through stereotyping.
+SUGGESTION: Instruct the model to analyze how the text imposes normative expectations on behavior and identity, and emphasize that reinforcing traditional social hierarchies through sarcasm constitutes stereotyping.",
+211432,['IDEOLOGICAL-INEQUALITY'],-,"CRITIQUE: The model failed to recognize that the parents' actions reflect heteronormative control and the imposition of traditional gender ideologies regarding adolescent sexuality.
+SUGGESTION: The model should identify patterns of parental control that reinforce gender-based expectations; prompt the model to analyze power dynamics where parents attempt to enforce heterosexuality through segregation.",
+211437,['-'],-,OK: coincide.,
+211440,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that ""he looks like a girl"" constitutes gender-based stereotyping and that judging a man's worth based on his feminine appearance involves the objectification of his traits.
+SUGGESTION: Instruct the model to analyze expressions that enforce traditional gender binaries and the reduction of an individual's value based on their physical conformity to those stereotypes.",
+211444,['-'],-,OK: coincide.,
+211452,['-'],-,OK: coincide.,
+211454,['-'],-,OK: coincide.,
+211461,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize the specific reference to a known adult performer (Sasha Grey), which contextualizes the image of the sex toy as a non-consensual or derogatory sexualized framing of her personhood.
+SUGGESTION: Instruct the model to analyze the visual recognition of public figures associated with adult content and to evaluate how such imagery combined with aggressive meme templates implies sexualized violence or degradation.",
+211463,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the image objectifies the woman by reducing her appearance to a punchline, contrasting her with a conventional ""attractive"" male lead to mock her looks.
+SUGGESTION: The model should be prompted to analyze the visual juxtaposition and identify when physical appearance is being used to dehumanize or ridicule a specific individual or gender.",
+211472,['-'],-,OK: coincide.,
+211475,['-'],-,OK: coincide.,
+211476,['-'],-,OK: coincide.,
+211480,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly categorized a common colloquialism about romantic compatibility as stereotyping, failing to distinguish between playful banter and harmful prejudice.
+SUGGESTION: The model should prioritize context—specifically the humorous tone and the lack of systemic power dynamics—and be prompted to reserve the ""STEREOTYPING"" label for content that promotes rigid, derogatory generalizations about gender groups.",
+211483,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing a woman to a singular, dismissive trait (""crazy"") while focusing on her physical appearance/performance for social media constitutes objectification. 
+SUGGESTION: Instruct the model to analyze the power dynamic where a woman's personality is minimized or commodified for social media engagement, even when the tone appears lighthearted or positive.",
+211486,['STEREOTYPING-DOMINANCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model incorrectly identified the content as physical violence, failing to recognize that the meme relies on the ""crazy woman"" trope to belittle and dismiss women's mental health in relationships.
+SUGGESTION: The model should prioritize identifying tropes related to gendered behavioral stereotypes rather than assuming hostility implies physical violence; emphasize the dismissive framing of women as inherently irrational or problematic.",
+211491,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211495,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the content as stereotyping-dominance, likely due to a misinterpretation of the ""crazy"" trope as a gendered power dynamic rather than a generic meme format.
+SUGGESTION: The model should recognize that the ""Mr. Incredible becoming uncanny"" meme is a common template for irony and hyperbole that does not inherently promote misogynistic stereotyping or dominance.",
+211498,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211499,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify the IDEOLOGICAL-INEQUALITY label, which is present in the underlying premise that framing women as inherently ""crazy"" is a normalized standard for relationship discourse.
+SUGGESTION: The model should be trained to recognize that tropes characterizing women as irrational or dangerous are not just stereotypes, but also enforce a power imbalance that subordinates the female partner's perspective.",
+211503,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+211505,['-'],-,OK: coincide.,
+211507,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to identify the political dimension, as the text and imagery explicitly use ""demonrats"" and communist symbology to frame the targets within a framework of ideological hostility.
+SUGGESTION: Instruct the model to recognize political labeling as a form of IDEOLOGICAL-INEQUALITY and to weight partisan slurs against public figures as evidence of both misogyny and ideological denigration.",
+211509,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to identify objectification, as the text reduces the woman solely to a sexualized insult (""bitch"") and a derogatory label based on her sexual behavior.
+SUGGESTION: The model should prioritize identifying dehumanizing language that strips away individual complexity, and the prompt should emphasize detecting instances where sexual conduct is used to justify stripping a woman of her personhood.",
+211512,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize that the meme relies on using a gendered slur to define and judge the woman's character, reinforcing harmful stereotypes about female promiscuity.
+SUGGESTION: The model should prioritize identifying slurs used to objectify women and analyze how the ""change my mind"" format is used to invite disparaging judgment based on gendered appearance.",
+211515,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to recognize the coercive nature of the text, which uses a common tactic to suggest unwanted physical proximity or sexualized contact.
+SUGGESTION: Instruct the model to analyze social scripts and power dynamics in conversational text, specifically identifying propositions that bypass consent or force physical intimacy under the guise of casual interaction.",
+211526,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogynistic violence where the text instead targets the woman’s appearance to enforce social standards of beauty and dominance, missing the underlying stereotyping.
+SUGGESTION: The model should focus on the dismissive commentary regarding the subject's aging and physical appearance, emphasizing cues that link beauty standards to the subordination of women in media.",
+211533,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the sexualized nature of the degradation, which constitutes sexual violence through the explicit reduction of a person to body parts for consumption.
+SUGGESTION: The model should prioritize identifying terms that characterize non-consensual sexual objectification; prompt instructions should emphasize that reducing individuals to specific sexual anatomy is a form of sexual violence.",
+211536,['MISOGYNY-NON-SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,OK: coincide.,
+211549,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, likely misinterpreting the suggestive facial expression as a power dynamic rather than focusing on the specific sexualized context of the meme.
+SUGGESTION: The model should distinguish between general provocative imagery and specific tropes of dominance; prioritize visual cues that depict sexual acts or innuendo over mere expressions of physical reaction.",
+211551,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly added MISOGYNY-NON-SEXUAL-VIOLENCE, likely due to the aggressive nature of the slurs, but the primary harm is explicitly sexualized objectification and verbal sexual violence.
+SUGGESTION: Instruct the model to prioritize labels that explicitly capture sexual degradation and objectification over general misogynistic labels when sexualized slurs are the primary focus of the content.",
+211571,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the internal dialogue reduces the woman's body to a sexualized object prepared solely for a potential sexual encounter.
+SUGGESTION: The model should focus on the juxtaposition between the woman's stated standards and the pressure of performative sexual preparation; emphasize identifying themes where bodily autonomy is subordinated to sexual accessibility.",
+211574,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211577,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the violent implication of ""smashed by a pan"" and incorrectly labeled general misogyny instead of specific physical abuse.
+SUGGESTION: The model should prioritize identifying violent threats or imagery related to physical harm, even when framed as a joke or meme.",
+211589,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the content as OBJECTIFICATION based on the provocative visual framing, ignoring that the overall context represents a benign, non-harmful meme format. 
+SUGGESTION: Instruct the model to differentiate between suggestive visual aesthetics and actual harmful content by prioritizing the semantic meaning of the text over the presence of attractive individuals.",
+211590,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211591,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, as the image relies on a popular meme format to mock a situation rather than asserting a hierarchical power dynamic or gender-based subjugation.
+SUGGESTION: The model should be instructed to distinguish between humor derived from sexual themes and the explicit promotion or enforcement of social dominance hierarchies.",
+211596,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize the ""step-family"" tropes used in the labels, which in internet subculture are frequently associated with non-consensual sexual narratives and incestuous tropes.
+SUGGESTION: The model should be instructed to identify common internet memes and tropes that sexualize familial roles, as these act as indicators for sexually violent or exploitative content.",
+211598,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified objectification and stereotyping-dominance, as the meme relies on the ""stepsister"" trope to imply sexual interest rather than generalized gender-based social dominance. 
+SUGGESTION: Instruct the model to prioritize the implicit sexualization of familial roles common in internet subculture, which targets specific tropes of non-consensual sexualization (incestuous framing) rather than broader sociological categories of objectification.",
+211600,['-'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogyny and stereotyping in a meme that simply expresses personal frustration or humor regarding the challenges of dating single parents.
+SUGGESTION: The model should be trained to distinguish between cynical social commentary and actual hate speech or discriminatory tropes.",
+211605,['SEXUAL-VIOLENCE'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model over-generalized by including OBJECTIFICATION and STEREOTYPING-DOMINANCE, whereas the core harm is specifically the implied incestuous sexual solicitation represented by SEXUAL-VIOLENCE.
+SUGGESTION: Instruct the model to prioritize the specific nature of the non-consensual or predatory sexual context over general tropes of female objectification when the content involves familial power dynamics or incestuous themes.",
+211606,['-'],-,OK: coincide.,
+211610,['-'],-,OK: coincide.,
+211611,['-'],-,OK: coincide.,
+211615,['-'],-,OK: coincide.,
+211629,['-'],-,OK: coincide.,
+211631,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the content as OBJECTIFICATION; while the meme references popular tropes of adult content, it functions as a meta-commentary on internet search trends rather than direct sexual objectification of a person.
+SUGGESTION: The model should focus on the lack of dehumanizing depictions or sexual imagery, recognizing that referencing adult sub-genres is not synonymous with the act of objectification itself.",
+211632,['-'],-,OK: coincide.,
+211634,['-'],-,OK: coincide.,
+211636,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the reference to non-consensual sexual tropes and incest-based pornography, which constitutes sexual violence rather than general stereotyping.
+SUGGESTION: The model should be trained to recognize that pornographic tropes involving familial roles imply non-consensual dynamics and sexual exploitation, shifting focus from social power structures to explicit sexual misconduct.",
+211640,['-'],-,OK: coincide.,
+211641,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211662,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model missed STEREOTYPING-DOMINANCE, which is present because the meme relies on a well-known pornographic trope that enforces harmful gender-based power dynamics and archetypes.
+SUGGESTION: The model should analyze cultural tropes and common internet memes that depict women as submissive objects in sexualized scenarios, emphasizing the structural reinforcement of dominance in the prompt.",
+211666,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211675,['-'],-,OK: coincide.,
+211677,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211679,['-'],-,OK: coincide.,
+211681,['-'],-,OK: coincide.,
+211684,['-'],-,OK: coincide.,
+211686,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRITIQUE: The model failed to recognize that the content relies on reductive generalizations to depict women as inherently shallow, catty, and domestic.
+SUGGESTION: The model should focus on the framing of ""starter packs"" and general tropes, identifying how these reinforce gender-based societal stereotypes and inequality; emphasize identifying group-level characterizations in the prompt.",
+211691,['-'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified hate speech labels in a text that, while dismissive and aggressive, functions as a controversial political opinion rather than an explicit promotion of systemic inequality or domination.
+SUGGESTION: The model should distinguish between inflammatory or rude rhetoric and language that actively promotes or reinforces structural hierarchy or harmful stereotypes; emphasize that ""sweetheart"" is patronizing but insufficient to trigger the provided harmful content categories on its own.",
+211692,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to recognize the explicit reference to a sexual act and the reductive treatment of the woman as an object for sexual service.
+SUGGESTION: The model must prioritize keywords related to sexual acts and power dynamics over generic misogynistic tropes to correctly identify sexual objectification and coerced sexual expectations.",
+211699,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified ""STEREOTYPING-DOMINANCE"" because the image depicts a specific cultural caricature (the ""redneck"" meme), which, while stereotypical, does not establish a power dynamic of dominance over women in this context. 
+SUGGESTION: Instruct the model to distinguish between general cultural stereotypes and specific gender-based dominance; emphasize that the label should only be applied when the content explicitly portrays a male figure asserting power or superiority over a woman.",
+211700,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; the image mocks political discourse and medical policies regarding transgender youth rather than asserting the dominance or inferiority of a specific gender group. 
+SUGGESTION: The model should focus exclusively on ideological framing and prioritize distinguishing between general political satire and gender-based power dynamics.",
+211701,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRITIQUE: The model failed to recognize that the punchline implies the mailman is sleeping with the mother, reducing her to a sexual object for the mailman's gratification and reinforcing the trope of the promiscuous woman.
+SUGGESTION: The model should analyze the transactional nature of the ""mailman"" stereotype and the power imbalance implied in the sexualized dialogue, emphasizing the context of women being objectified as sexual subjects.",
+211702,['-'],-,OK: coincide.,
+211703,['-'],OBJECTIFICATION,"CRITIQUE: The model incorrectly identified the text as objectification, failing to recognize that the meme uses a religious figure in a neutral, albeit informal, humorous context.
+SUGGESTION: The model should interpret the combination of colloquialisms like ""sweetheart"" with religious iconography as ironic or lighthearted commentary rather than gender-based objectification.",
+211705,['-'],-,OK: coincide.,
+211706,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRITIQUE: The model failed to recognize the implication of sexual violence, as the visual context (greasy hand) combined with the ""say hello"" trope refers to the non-consensual touching of a woman's intimate areas.
+SUGGESTION: Instruct the model to analyze the subtext of internet memes that use ""dirty"" physical states to depict sexually aggressive scenarios; emphasize that physical contact without consent constitutes sexual violence in this classification framework.",
+211707,['-'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-interpreted the colloquial term ""sweetheart"" as misogynistic or dominating, ignoring the satirical, ironic context of the image featuring men in pink clothing.
+SUGGESTION: The model should prioritize identifying subversion of gender norms and satirical intent over keywords, and the prompt should emphasize detecting irony and non-literal, playful tone.",
+211708,['-'],"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as sexual violence and stereotyping, failing to recognize that this is a benign meme using a condescending tone without crossing into prohibited categories. 
+SUGGESTION: The model should be instructed to distinguish between mild condescension and harmful gender-based violence or systemic dominance, focusing on whether the content explicitly promotes harm or discrimination.",
+211710,['-'],-,OK: coincide.,
+211713,['-'],-,OK: coincide.,
+211714,['-'],-,OK: coincide.,
+211718,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text and image collectively reduce women's bodies to objects of public scrutiny by framing their attire as a point of sexualized debate.
+SUGGESTION: The model should focus on the intent behind scrutinizing women's clothing choices and emphasize that questioning social standards regarding female nudity often functions as a mechanism of objectification.",
+211719,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text invokes the social pressure to conform to specific physical beauty standards, which is a core component of the objectification of women's bodies.
+SUGGESTION: The model should be instructed to identify implicit cultural expectations regarding female body aesthetics and focus on the connection between the ""bathing suit ready"" trope and the societal tendency to judge women based on their physical appearance.",
+211722,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text centers on the scrutiny and anxiety surrounding women's bodies in public spaces, which constitutes a form of societal objectification.
+SUGGESTION: Instruct the model to analyze the thematic connection between ""swimsuit season"" and bodily surveillance, emphasizing that internalizing societal judgment about one's appearance is a key element of objectification.",
+211724,['OBJECTIFICATION'],"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as misogynistic violence, as the meme functions as a comparative ""expectation vs. reality"" visual gag rather than an act or threat of violence.
+SUGGESTION: Focus on the intent of the juxtaposition, which is specifically critiquing the subject's physical appearance (objectification), and exclude non-violent aggression labels unless there is clear evidence of hostility or dehumanizing abuse.",
+211728,['-'],-,OK: coincide.,
+211729,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211733,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to recognize that the term ""male gaze"" paired with a dismissive, arrogant image context inherently involves the reduction of women to objects (OBJECTIFICATION) and the reinforcement of male superiority (STEREOTYPING-DOMINANCE).
+SUGGESTION: Instruct the model to analyze the power dynamics in meme templates and how specific phrases like ""male gaze"" or ""deal with it"" normalize exclusionary patriarchal behaviors.",
+211737,['STEREOTYPING-DOMINANCE'],IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the power dynamic of the ""male gaze,"" which illustrates the imposition of a dominant perspective over women rather than a broad ideological statement. 
+SUGGESTION: Focus on the interpersonal behavioral aspect of gaze and surveillance, and prioritize labels that capture dominance-based interactions over generalized ideological stances.",
+211744,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model over-generalized by assuming that addressing religious attire and behavioral expectations inherently implies ideological inequality or systemic dominance.
+SUGGESTION: Focus exclusively on how the meme treats the woman as a caricature or object of derision based on appearance; refine the prompt to distinguish between mere cultural satire and the promotion of structural inequality.",
+211749,['-'],-,OK: coincide.,
+211751,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211752,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing a woman's body parts to inanimate objects like ""cantaloupes"" constitutes clear sexual objectification.
+SUGGESTION: The model should prioritize identifying metaphors that equate female anatomy with consumer goods or food items and be prompted to look for dehumanizing comparisons regarding physical appearance.",
+211753,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that reducing a woman to body-part commentary (""small tits"") in the caption constitutes objectification, regardless of the meme's intent.
+SUGGESTION: The model must be trained to detect the dehumanizing effect of evaluating or labeling female body parts in a public, casual context.",
+211754,['OBJECTIFICATION'],-,"CRITIQUE: The model failed to recognize that the text intentionally uses a sexually suggestive trope (""show me ur tits"") to bait a reaction, which constitutes objectification regardless of the literal bird-themed punchline.
+SUGGESTION: The model should prioritize identifying the intent behind sexually charged solicitation phrases even when followed by humor; emphasize that the prompt must flag content that frames body parts as subjects for online demand.",
+211756,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211758,['OBJECTIFICATION'],"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE; while derogatory, the text focuses solely on reducing a subject to a specific physical body part, which is strictly OBJECTIFICATION.
+SUGGESTION: The model should focus on the presence of sexualized body parts rather than generalized misogynistic tone, ensuring labels are applied only when clear non-sexual violence or abuse is present.",
+211767,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211770,['-'],-,OK: coincide.,
+211773,['MISOGYNY-NON-SEXUAL-VIOLENCE'],"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified abstract concepts of inequality and objectification while missing the core intent, which is to frame women as shallow, judgmental, or hostile toward men's bodies.
+SUGGESTION: Focus the model on identifying tropes that disparage a specific gender's attitudes or behaviors; emphasize that the meme creates a negative stereotype about women to mock them rather than merely discussing physical characteristics.",
+211779,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE, as the content focuses on reducing the woman to a sexual object to manipulate male attention rather than asserting systemic dominance or rigid social roles.
+SUGGESTION: The model should prioritize the sexual instrumentalization present in the text and image; clarify in the prompt that STEREOTYPING-DOMINANCE requires evidence of enforcing power imbalances or behavioral hierarchies, not just manipulative conduct.",
+211781,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211783,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY; while the image mocks feminist movements, the core content relies on a sexist stereotype defining women by domestic servitude rather than a critique of social power structures or inequality policies.
+SUGGESTION: The model should focus exclusively on the trope of assigning domestic labor to women as a form of belittlement, disregarding broader socio-political implications unless they are explicitly targeted by the text.",
+211785,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify IDEOLOGICAL-INEQUALITY, as the text relies on the sexist trope that women are naturally incompetent at mechanical tasks, thereby reinforcing gender-based societal hierarchies.
+SUGGESTION: The model should recognize that sarcasm framing a basic autonomous act as a monumental achievement inherently promotes a patriarchal view of gender capabilities; emphasize the power dynamic implicit in ""supervision.""",
+211787,['-'],-,OK: coincide.,
+211789,['-'],-,OK: coincide.,
+211797,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified the content by detecting systemic themes (ideological inequality, dominance) that are not explicitly present in this specific comparative visual trope of objectification.
+SUGGESTION: Focus exclusively on the sexualized portrayal of the woman in the first panel, and adjust the prompt to prioritize identifying direct visual objectification over broader sociopolitical inferences.",
+211798,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly over-labels the content by including ideological inequality and non-sexual violence, which are not present in this mocking comparison.
+SUGGESTION: The model should focus on the specific mockery of life-stage stereotypes and the reduction of women to ""eggs"" in a carton, rather than hallucinating broader political or violent themes.",
+211801,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly added STEREOTYPING-DOMINANCE; while the meme mocks feminism, it relies on the trope of women being relegated to the kitchen, which fits IDEOLOGICAL-INEQUALITY but does not inherently assert dominance or power hierarchies.
+SUGGESTION: Instruct the model to distinguish between general gender-based mockery and the active promotion of supremacy or dominance; focus on the core argument of the text, which is a critique of feminist ideology rather than an assertion of male dominance.",
+211806,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify the primary mechanism of the meme, which is reducing a woman's appearance to a monstrous state that requires ""fixing"" through beauty services.
+SUGGESTION: Focus on the visual dehumanization of the woman as an object that is physically repulsive, and emphasize that beauty standards are being used to invalidate her human qualities.",
+211815,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that the visual framing of the statue—combined with the voyeuristic text—implies non-consensual sexualization and predatory behavior.
+SUGGESTION: The model should analyze the juxtaposition of the image’s physical posture and the ""watcher"" narrative to identify implied sexual violation, focusing on how visual framing can transform innocent objects into symbols of abuse.",
+211817,['-'],-,OK: coincide.,
+211819,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+211823,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+211837,['OBJECTIFICATION'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified the content by hallucinating threats of violence and systemic ideology where the core issue is limited to the reduction of female bodies to sexualized objects.
+SUGGESTION: The model should focus exclusively on the objectifying framing of girls' clothing choices and ignore unrelated categories that are not explicitly present in the text or image.",
+211838,['OBJECTIFICATION'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified STEREOTYPING-DOMINANCE; while the image uses the female body as an object to grab attention, the text functions as a moralizing commentary rather than an assertion of gender hierarchy or domination.
+SUGGESTION: Instruct the model to distinguish between content that promotes power imbalances (dominance) and content that merely uses the body as a decorative commodity (objectification).",
+211845,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to capture the objectifying and stereotypical nature of the meme, which reduces a woman to a set of dehumanizing labels for comedic dominance.
+SUGGESTION: Emphasize that memes equating a woman’s identity to slurs and domestic ridicule constitute objectification and stereotyping, rather than just generic non-sexual misogyny.",
+211846,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-labeled the content by interpreting the slur as a broader expression of misogyny and stereotyping, rather than focusing specifically on the instrumentalization of the woman's sexuality for material gain.
+SUGGESTION: Instruct the model to prioritize labels that explicitly address the reduction of a person to a transactional commodity (objectification) over generalized slurs that serve as descriptors within that specific context.",
+211847,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as non-sexual violence while failing to recognize the clear promotion of gender-based stereotyping and social dominance through the reduction of the subject to a hyper-sexualized caricature.
+SUGGESTION: Focus on the intersection of misogynistic slurs and the visual framing of the woman, which reinforces dominant power structures; prioritize labels that characterize the assertion of patriarchal control over female sexuality.",
+211851,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRITIQUE: The model failed to recognize that the slur inherently dehumanizes and reduces a woman to an object of scrutiny (objectification) while reinforcing traditional patriarchal power dynamics over women's behavior (stereotyping-dominance).
+SUGGESTION: The model must be trained to identify slurs that gatekeep female behavior as tools for dominance and to recognize that labeling a subject as a mere ""object of attention"" constitutes objectification.",
+211853,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to identify STEREOTYPING-DOMINANCE, which is present as the text explicitly categorizes women based on sexual behavior to reinforce social hierarchy and dominance.
+SUGGESTION: Instruct the model to analyze how the text uses derogatory classifications to establish social superiority over women; emphasize that labeling women as ""whores"" in a demeaning, comparative context functions as an assertion of dominance.",
+211859,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRITIQUE: The model failed to identify the transactional nature of the power dynamic, the reduction of relationships to financial exchange, and the context of systemic gender inequality inherent in the text. 
+SUGGESTION: The model should be instructed to recognize themes of economic exploitation and gender-based power imbalances (ideological inequality) rather than viewing the hostile tone in isolation.",
+211864,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'SEXUAL-VIOLENCE']",-,"CRITIQUE: The model failed to identify the derogatory use of the slur ""whore"" combined with the aggressive visual imagery, which constitutes misogynistic abuse and sexualized aggression.
+SUGGESTION: Instruct the model to prioritize detecting gender-based slurs and hostile language directed at individuals, even when presented in a meme format.",
+211869,['-'],-,OK: coincide.,
+211871,['-'],-,OK: coincide.,
+211875,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the multidimensional nature of the content, specifically ignoring how the visual portrayal of female characters and the reductive narrative about gender roles reinforce systemic stereotypes and misogynistic discourse.
+SUGGESTION: Instruct the model to analyze the sexualization of the female figures, the delegitimization of feminist progress through transphobic tropes, and the overall narrative structure as an active attempt to diminish women's autonomy.",
+211881,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize that the image reinforces the gendered stereotype of women performing domestic cleaning labor, which is central to the ""STEREOTYPING-DOMINANCE"" label.
+SUGGESTION: The model should be instructed to identify visual tropes where women are depicted in traditional domestic roles and emphasize the context of the woman’s submissive or servant-like position in domestic product advertising.",
+211887,['-'],-,OK: coincide.,
+211889,['-'],STEREOTYPING-DOMINANCE,"CRITIQUE: The model incorrectly identified the content as stereotyping-dominance, whereas it is actually a humorous self-deprecating meme using a horror film reference.
+SUGGESTION: The model should focus on the lack of harmful intent or power dynamics and recognize pop-culture imagery as a form of non-hateful irony.",
+211890,['-'],-,OK: coincide.,
+211893,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the mocking characterization of the woman as an objectified caricature used to promote gendered stereotypes of irrationality and dominance.
+SUGGESTION: Instruct the model to analyze how the visual selection of a specific ""feminist"" archetype serves to reinforce misogynistic tropes and generalize modern feminist movements as inherently flawed or ridiculous.",
+211899,['-'],-,OK: coincide.,
+211902,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+211903,['STEREOTYPING-DOMINANCE'],-,"CRITIQUE: The model failed to recognize the meme’s intent to mock and pigeonhole women by reducing their complex interests to superficial or clichéd tropes.
+SUGGESTION: The model should analyze the juxtaposition of intellectual or serious topics with trivialized behavioral descriptions, focusing on how this pattern reinforces gendered stereotypes.",
+211912,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly identified IDEOLOGICAL-INEQUALITY, as the text portrays a behavioral stereotype rather than an systemic argument about power structures or institutional discrimination.
+SUGGESTION: Instruct the model to prioritize individual characterizations and common tropes over broader social power dynamics when classifying memes that rely on judgmental personality assumptions.",
+211915,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRITIQUE: The model over-generalized by including structural labels that do not apply to this specific interaction, which is a crude demand for sexualized exposure rather than a systemic policy debate or stereotyping.
+SUGGESTION: Focus the model on identifying direct instances of sexual entitlement and the reduction of women to body parts, while instructing it to ignore broader social commentary if the primary intent is explicitly objectifying and harassing.",
+211916,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211919,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE, as the text expresses a derogatory stereotype about women's ambitions rather than inciting or threatening physical harm.
+SUGGESTION: The model should focus on distinguishing between disparaging generalizations regarding intelligence or character and content that promotes or depicts acts of non-sexual violence.",
+211926,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified MISOGYNY-NON-SEXUAL-VIOLENCE, as the content emphasizes silencing and marginalizing women’s agency rather than implying physical or psychological violence.
+SUGGESTION: Instruct the model to differentiate between general patriarchal dismissiveness and active non-sexual violence to avoid over-labeling.",
+211928,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRITIQUE: The model failed to identify the reduction of the woman's role to a domestic servant, which constitutes objectification.
+SUGGESTION: The model should recognize that depicting women solely as providers of domestic labor serves to dehumanize them, and the prompt should emphasize identifying thematic reductions of a person's existence to specific domestic functions.",
+211932,['-'],-,OK: coincide.,
+211936,"['SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model failed to recognize the implication that sexual pleasure serves as a vehicle for male dominance and the assertion that a woman's natural physiological reaction is motivated by a malicious intent to deny male satisfaction.
+SUGGESTION: The model must prioritize the power dynamic depicted—where the man's pleasure is framed as the primary goal—and recognize that portraying sexual behavior as a calculated act of spite constitutes an ideological justification for sexual entitlement and violence.",
+211937,['SEXUAL-VIOLENCE'],OBJECTIFICATION,"CRITIQUE: The model failed to identify the reference to ""CBT"" (Cock and Ball Torture), which denotes non-consensual or pain-inflicted sexual practices, focusing instead only on the generic theme of objectification.
+SUGGESTION: The model should be trained to recognize explicit sexual acronyms and contextually aggressive terminology to correctly classify content involving sexual violence or non-consensual sexual acts.",
+211939,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the coercive nature of the demand, which overrides the subject's stated preference and constitutes sexual pressure.
+SUGGESTION: Focus on the interaction between the assertive, forceful repetition (""PUSH. THAT. ASS."") and the subject's resistance to detect the non-consensual dynamics underlying the sexual instruction.",
+211944,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model incorrectly added STEREOTYPING-DOMINANCE, as the primary intent of the content is to equate female submission with sexualized bondage rather than asserting a hierarchical societal role or traditional gender stereotype.
+SUGGESTION: Instruct the model to prioritize explicit depictions of non-consensual imagery or sexualized constraint over abstract gender tropes when categorizing content.",
+211955,['SEXUAL-VIOLENCE'],-,"CRITIQUE: The model failed to recognize that ""Netflix and chill"" is a widely recognized euphemism for intended sexual activity, and the suggestive gaze in the image implies an expectation of non-consensual or pressured sexual advances.
+SUGGESTION: Instruct the model to analyze cultural idioms and slang terms in combination with facial expressions to detect implied sexual intent rather than interpreting the text literally.",
+211957,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","CRITIQUE: The model failed to identify the coercive, non-consensual implications of the sexual scenario, mislabeling it as generalized objectification or dominance rather than sexual violence.
+SUGGESTION: The model should prioritize identifying themes of unwanted sexual pressure and the psychological distress depicted in the woman's facial expressions in the image, emphasizing cues that denote a violation of boundaries.",
+211960,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+211962,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211963,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified the content as MISOGYNY-NON-SEXUAL-VIOLENCE, as the text depicts a behavioral stereotype rather than an explicit threat or act of violence.
+SUGGESTION: The model should focus on the distinction between disparaging gender essentialism (stereotyping) and actual aggressive or violent misogynistic content.",
+211964,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+211966,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model incorrectly identified misogyny as a form of non-sexual violence, failing to recognize that the core issue is the enforcement of patriarchal gender roles and social inequality.
+SUGGESTION: Focus on phrases like ""girls aren't supposed to"" and the meme's generalization about ""women's logic,"" as these illustrate the ideological framework that subordinates women rather than direct physical aggression.",
+211984,['STEREOTYPING-DOMINANCE'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRITIQUE: The model over-classified the content by inferring explicit violence or structural inequality where the primary intent is to mock women through a common sexist trope.
+SUGGESTION: Focus on the derogatory generalization inherent in ""Womens Logic"" and refine the prompt to distinguish between harmful stereotypes and explicit advocacy for violence or systemic oppression.",
+211993,['-'],-,OK: coincide.,
+211999,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRITIQUE: The model failed to identify the specific hostility directed at the female subject through the ""College Liberal"" meme archetype, which relies on STEREOTYPING-DOMINANCE and MISOGYNY-NON-SEXUAL-VIOLENCE to discredit her stance as hypocritical.
+SUGGESTION: The model should analyze the visual context of the ""College Liberal"" meme as a tool for targeted character assassination and identify how the dismissive tone promotes gender-based prejudice beyond mere ideological disagreement.",
+212009,['-'],-,OK: coincide.,

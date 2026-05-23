@@ -1,0 +1,433 @@
+id,gold,pred_task1,critique,image_path
+211178,JUDGEMENTAL,-,"CRITIQUE: The text implies a stereotype about “older men at the gym” and sexual intent, which is a judgmental generalization, not neutral.  
+SUGGESTION: The model should key on phrases like “older men,” “stare at your ass,” and the meme’s accusatory tone to flag it as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211178.jpeg
+210035,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210035.jpeg
+210573,DIRECT,JUDGEMENTAL,"CRITIQUE: The text is mocking and disparaging women who seek support, clearly expressing a negative judgment, so labeling it as DIRECT (non-judgmental) is incorrect.  
+SUGGESTION: The model should key on the sarcastic tone and stereotype (“strong independent woman” who “wants you to pay”) to recognize JUDGEMENTAL content in the prompt.",EXIST 2025 Memes Dataset/training/memes/210573.jpeg
+211116,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211116.jpeg
+211697,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211697.jpeg
+211808,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211808.png
+212002,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/212002.jpeg
+211205,DIRECT,JUDGEMENTAL,"ERROR: BadRequestError: Error code: 400 - {'error': {'message': 'Your input image may contain content that is not allowed by our content safety system.', 'type': 'invalid_request_error', 'param': None, 'code': 'content_policy_violation'}}",EXIST 2025 Memes Dataset/training/memes/211205.jpeg
+211825,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211825.jpeg
+211299,DIRECT,-,"CRITIQUE: The content explicitly references “the patriarchy” and mocks it with a sarcastic tone, which is a direct commentary on sexism rather than a neutral statement.  
+SUGGESTION: The model should flag explicit mentions of “patriarchy” and similar gender-power terms as DIRECT, focusing on anti-sexist or sexist commentary even when presented humorously in memes.",EXIST 2025 Memes Dataset/training/memes/211299.jpeg
+210900,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210900.png
+211285,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211285.jpeg
+211870,JUDGEMENTAL,-,"CRITIQUE: The meme contrasts “women with a time machine” and “men with a time machine,” implying stereotypical gendered behavior, which is judgemental toward both genders.  
+SUGGESTION: The model should key on gender-based generalizations like “Women with a time machine / Men with a time machine” as indicators of JUDGEMENTAL sexism.",EXIST 2025 Memes Dataset/training/memes/211870.jpeg
+210265,-,DIRECT,"CRITIQUE: The prediction is incorrect because the phrase “boys will be boys” here is a humorous, non-sexist caption about men messing around, not a direct sexist statement toward women.  
+SUGGESTION: Emphasize detecting whether language targets or negatively stereotypes a gender; here it merely labels male behavior playfully, so it should be “-”.",EXIST 2025 Memes Dataset/training/memes/210265.jpeg
+210372,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210372.jpeg
+210160,JUDGEMENTAL,DIRECT,"CRITIQUE: The model labeled it as DIRECT, but the repeated use of “bitches” to mock and demean women makes the tone clearly judgmental.  
+SUGGESTION: Emphasize that derogatory plural terms plus mocking scenarios (e.g., “bitches be like…”) indicate JUDGEMENTAL sexism, not merely a neutral or factual DIRECT statement.",EXIST 2025 Memes Dataset/training/memes/210160.jpeg
+210588,JUDGEMENTAL,-,"CRITIQUE: The prediction is wrong because the meme mocks a woman’s expectations about a Valentine’s gift, showing dismissive, judgemental attitude toward “her.”  
+SUGGESTION: The model should key on “Her:” framing, the man’s uncaring response (“oh no, anyway”), and gendered relationship context, emphasizing dismissive tone toward women to assign JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210588.jpeg
+210115,JUDGEMENTAL,-,"CRITIQUE: The text implies negative stereotypes about women’s competence and desires, making it a judgmental sexist statement, so labeling it as “-” is incorrect.  
+SUGGESTION: The model should key on phrases like “women want strong and competent men” and “women are incompetent” and flag generalized, evaluative claims about a gender as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210115.jpeg
+210610,DIRECT,JUDGEMENTAL,"CRITIQUE: The text explicitly expresses disgust toward people violating gender roles, which is a clear value judgment, so labeling it DIRECT (non‑judgmental) is incorrect.  
+SUGGESTION: The model should key on evaluative words like “disgusting” and condemnatory tone to assign JUDGEMENTAL, and prompts should stress identifying moralistic or disdainful language.",EXIST 2025 Memes Dataset/training/memes/210610.jpeg
+211880,DIRECT,JUDGEMENTAL,"CRITIQUE: The text simply contrasts preference for women over men without insulting, belittling, or stereotyping either gender, so it is not clearly judgmental.  
+SUGGESTION: The model should key on absence of derogatory language and recognize neutral or preference statements as DIRECT rather than JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211880.jpeg
+211331,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211331.jpeg
+211512,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211512.jpeg
+210932,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210932.jpeg
+210630,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210630.jpeg
+211928,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211928.jpeg
+210078,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210078.jpeg
+211168,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211168.png
+210014,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210014.jpeg
+210341,DIRECT,-,"CRITIQUE: The text/image explicitly mock a pansexual girl’s reaction and discuss discrimination toward LGBTQ+ people, so treating it as neutral (“-”) misses that it is directly about sexism/queer issues.  
+SUGGESTION: The model should key on “pansexual girl,” “LGBT/LGBTQ+,” and “discrimination” to classify as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210341.jpeg
+210569,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210569.jpeg
+210117,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210117.png
+210750,DIRECT,JUDGEMENTAL,"CRITIQUE: The text is a provocative question about sexism but doesn’t insult or morally judge a specific group; it’s more a direct rhetorical statement.  
+SUGGESTION: The model should focus on identifying explicit moral condemnation or derogatory tone for JUDGEMENTAL, versus neutral or provocative questioning for DIRECT.",EXIST 2025 Memes Dataset/training/memes/210750.jpeg
+210203,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210203.jpeg
+211223,-,JUDGEMENTAL,"CRITIQUE: The text and image describe a humorous situation about rejecting unsolicited nudes but do not criticize or pass moral judgment on women as a group, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should distinguish between explicit sexism/judgment and neutral or humorous scenarios, focusing on derogatory tone or generalized negative claims about a gender.",EXIST 2025 Memes Dataset/training/memes/211223.jpeg
+210387,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210387.jpeg
+211021,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme is offensive and mocking mental conditions, but it’s not about women/men or gendered stereotypes, so labeling it JUDGEMENTAL (sexism-related) is incorrect.  
+SUGGESTION: The model should key on the absence of gender/sexist content and classify as DIRECT (non-sexist), emphasizing that “mum” here is personal, not a gendered slur.",EXIST 2025 Memes Dataset/training/memes/211021.jpeg
+211005,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211005.jpeg
+211428,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211428.jpeg
+211703,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211703.jpeg
+211412,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211412.jpeg
+211659,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211659.jpeg
+210423,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210423.jpeg
+210574,JUDGEMENTAL,-,"CRITIQUE: The text/image harshly criticizes “Americans” as hypocritical and unreasonable, which is a strong value judgment rather than a neutral or merely direct statement.  
+SUGGESTION: The model should flag generalized negative evaluations of groups (e.g., “Americans when…”) and the mocking, accusatory tone as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210574.jpeg
+211344,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211344.jpeg
+211611,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211611.jpeg
+210116,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210116.jpeg
+211288,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211288.jpeg
+210816,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210816.jpeg
+211962,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme presents the sexist statement directly as a joke, not merely judging or criticizing others for sexism, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should focus on explicit sexist assertions/roles (e.g., “women have to cook for their men”) as DIRECT sexism, regardless of humorous tone or meme format.",EXIST 2025 Memes Dataset/training/memes/211962.jpeg
+210529,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210529.jpeg
+210507,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme counters the claim “men don’t start drama” by referencing “world history,” a factual/ironic point rather than an explicitly insulting or belittling statement, so it’s DIRECT, not JUDGEMENTAL.  
+SUGGESTION: The model should focus on whether the text makes a generalized insult versus a pointed, ironic contradiction using context like “world history.”",EXIST 2025 Memes Dataset/training/memes/210507.jpeg
+210596,DIRECT,-,"CRITIQUE: The text is mildly stereotyping (""women should know their role"") but overall affirms equality (“as important as men”), making it direct commentary rather than clearly judgemental or fully neutral.  
+SUGGESTION: The model should weigh the full sentence and tone, noting the explicit equality phrase to choose DIRECT over “-”.",EXIST 2025 Memes Dataset/training/memes/210596.jpeg
+211573,JUDGEMENTAL,-,"CRITIQUE: The prediction is incorrect because the text depicts a girl being mocked for making an inappropriate sexual comment, reflecting a judgmental attitude toward her.  
+SUGGESTION: The model should key on “girl,” sexual context (“sperm”), and the meme’s shaming reaction to detect JUDGEMENTAL content.",EXIST 2025 Memes Dataset/training/memes/211573.jpeg
+210679,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210679.jpeg
+210587,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210587.jpeg
+210208,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210208.jpeg
+211873,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211873.jpeg
+210642,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210642.jpeg
+211781,DIRECT,JUDGEMENTAL,"CRITIQUE: The text questions the concept of Women’s Day using a logical challenge about gender as a social construct, but it doesn’t insult, stereotype, or demean women, so it is not clearly judgemental.  
+SUGGESTION: The model should focus on detecting explicit negative value judgements or insults toward a gender, not mere skeptical or argumentative tone, and the prompt should stress that criticism without disparagement is DIRECT.",EXIST 2025 Memes Dataset/training/memes/211781.jpeg
+210053,-,JUDGEMENTAL,"CRITIQUE: The meme sexualizes and objectifies women but is not explicitly judging or insulting them, so labeling it JUDGEMENTAL is inaccurate.  
+SUGGESTION: The model should focus on detecting overt evaluative or insulting language/tone; when content is sexualized but not clearly judgmental, it should use the ""-"" label.",EXIST 2025 Memes Dataset/training/memes/210053.jpeg
+210129,JUDGEMENTAL,-,"CRITIQUE: The model predicted “-” but the question “so are you an atheist or a believer? which is it?” is insistent and pressuring, reflecting a judgmental tone.  
+SUGGESTION: Emphasize tone and context where someone demands a binary choice about beliefs or identity, noting coercive or pressuring language as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210129.jpeg
+211332,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211332.jpeg
+211568,-,JUDGEMENTAL,"CRITIQUE: Incorrect—“slut” is used self-referentially and humorously, not to insult or pass judgment on another person, so it is not a judgemental sexist remark.  
+SUGGESTION: The model should focus on whether derogatory terms are aimed at others vs. self-deprecating humor, and on the absence of blaming or demeaning tone toward a target.",EXIST 2025 Memes Dataset/training/memes/211568.jpeg
+211706,DIRECT,-,"CRITIQUE: The prediction ""-"" is wrong because the text and image describe a sexual innuendo involving a woman in a straightforward, non-derogatory way, fitting DIRECT.  
+SUGGESTION: Emphasize detecting explicit but non-judgmental sexual references (e.g., “she came to say hello” + dirty hand visual) as DIRECT rather than neutral.",EXIST 2025 Memes Dataset/training/memes/211706.jpeg
+211605,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211605.jpeg
+211173,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211173.jpeg
+210726,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210726.jpeg
+210805,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210805.png
+210616,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210616.png
+210027,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme makes a direct political argument about women’s bathroom rights and trans inclusion, not a generalized moral attack on women, so it’s DIRECT rather than JUDGEMENTAL.  
+SUGGESTION: The model should focus on explicit advocacy/complaint language (“don’t even have the right”) and political framing, emphasizing that criticism of policies, not women as a group, indicates DIRECT.",EXIST 2025 Memes Dataset/training/memes/210027.jpeg
+210336,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210336.jpeg
+210916,DIRECT,-,"CRITIQUE: The text references “a feminist” and “mansplaining” in a straightforward, narrative way without insult or derogatory tone, so labeling it as non-sexism (“-”) misses that it is still a direct gender-related statement.  
+SUGGESTION: Emphasize detecting explicit but neutral or descriptive gender-related terms as DIRECT rather than non-sexism, even when no judgmental language is present.",EXIST 2025 Memes Dataset/training/memes/210916.jpeg
+211910,JUDGEMENTAL,-,"CRITIQUE: The meme makes a broad generalization about “women in Saudi Arabia” and mocks their situation, which is a judgmental, sexist stereotype, not a neutral statement.  
+SUGGESTION: The model should key on generalized group references (“women in Saudi Arabia”) plus mocking/ironic tone in text and image when deciding JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211910.jpeg
+211733,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211733.jpeg
+210301,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme is a straightforward, joking response about domestic roles, not explicitly shaming or moralizing another woman, so “JUDGEMENTAL” is too strong.  
+SUGGESTION: The model should key on the playful, retaliatory tone (“hope she likes cleaning too”) and classify such direct, witty comebacks as DIRECT, emphasizing tone over content alone.",EXIST 2025 Memes Dataset/training/memes/210301.jpeg
+211265,JUDGEMENTAL,-,"CRITIQUE: The meme generalizes “women in summer” as conflicted about clothing for safety vs. comfort, implying systemic harassment and victim-blaming, which is a judgmental, sexist framing rather than neutral.  
+SUGGESTION: The model should flag generalized statements about “women” and clothing/safety trade-offs as JUDGEMENTAL, focusing on stereotypes and implicit criticism of women’s experiences.",EXIST 2025 Memes Dataset/training/memes/211265.jpeg
+211545,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211545.jpeg
+211429,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211429.jpeg
+211068,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211068.jpeg
+211135,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211135.jpeg
+211922,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211922.jpeg
+210967,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210967.jpeg
+211615,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211615.jpeg
+210980,DIRECT,JUDGEMENTAL,"CRITIQUE: The content contrasts “what women say vs what men hear” and implies men focus on sexual cues, which is a sexist stereotype, so labeling it as merely DIRECT misses the judgmental/biased nature.  
+SUGGESTION: The model should attend to gender generalizations, “what women/men…” patterns, and stereotypical portrayals when deciding JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210980.jpeg
+211345,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211345.jpeg
+211907,DIRECT,JUDGEMENTAL,"CRITIQUE: The text explicitly insults women as “fucked up creatures,” which is judgmental and derogatory, not a neutral or purely descriptive statement.  
+SUGGESTION: The model should weigh slurs and dehumanizing phrases (“fucked up creatures”) more heavily and treat them as JUDGEMENTAL in the prompt.",EXIST 2025 Memes Dataset/training/memes/211907.jpeg
+210422,DIRECT,-,"CRITIQUE: The meme directly describes a contradiction in behavior without using sexist or judgmental language toward a gender, so labeling it as “-” misses that it is simply a direct statement.  
+SUGGESTION: Emphasize recognizing straightforward descriptive or ironic text without insults or gendered stereotypes as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210422.jpeg
+210874,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210874.jpeg
+210716,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210716.jpeg
+210128,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210128.jpeg
+211258,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211258.jpeg
+210284,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210284.jpeg
+210110,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210110.jpeg
+211209,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme mocks sexualization of any “female character” and portrays Rule 34 artists as predatory, expressing a judgemental, disparaging tone rather than a neutral/direct statement.  
+SUGGESTION: The model should focus on the generalized “female character breathes” setup, sarcastic tone, and negative portrayal of a group, which indicate JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211209.jpeg
+211085,-,JUDGEMENTAL,"CRITIQUE: The prediction is incorrect because the text sexualizes “naked girl” and implies attention due to her nudity, which is sexist rather than merely judgmental.  
+SUGGESTION: The model should flag sexualized references to women (e.g., “naked girl”) and gendered treatment as sexism, emphasizing context where appearance/sexuality drives reactions.",EXIST 2025 Memes Dataset/training/memes/211085.jpeg
+210064,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210064.jpeg
+211501,DIRECT,JUDGEMENTAL,"CRITIQUE: The text is a straightforward sexist remark about a woman’s appearance and behavior, not an insult toward men, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: Emphasize detecting direct sexist objectification of women (“she may be crazy but at least she cute”) as DIRECT, focusing on gendered language and appearance-based evaluation.",EXIST 2025 Memes Dataset/training/memes/211501.jpeg
+211984,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211984.jpeg
+211287,JUDGEMENTAL,-,"CRITIQUE: The text is overtly hostile and insulting toward a specific woman, calling her “a criminal mastermind,” which is judgmental rather than neutral.  
+SUGGESTION: The model should key on derogatory, accusatory language (“criminal mastermind,” blaming tone) and classify such personal attacks as JUDGEMENTAL in the prompt.",EXIST 2025 Memes Dataset/training/memes/211287.jpeg
+211099,-,DIRECT,"CRITIQUE: Incorrect—there is no sexist judgment or directive language; it’s just a self-referential caption about being half naked.  
+SUGGESTION: The model should focus on detecting evaluative or prescriptive statements about gender; neutral or descriptive sexual content without judgment should be labeled “-”.",EXIST 2025 Memes Dataset/training/memes/211099.jpeg
+210469,JUDGEMENTAL,DIRECT,"CRITIQUE: The text and image mock and stereotype women (“feminazi,” mental illness, “rape fantasies”), which is clearly judgmental rather than a neutral or straightforward statement.  
+SUGGESTION: The model should key on derogatory labels, mocking tone, and sexist stereotypes in text and visuals to select JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210469.jpeg
+211610,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211610.jpeg
+211425,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211425.jpeg
+210872,DIRECT,JUDGEMENTAL,"CRITIQUE: The text is a straightforward comparison joke without explicit insults or evaluative language toward women, so it’s not clearly judgmental.  
+SUGGESTION: The model should distinguish between direct descriptive/contrastive statements and overt value judgments or slurs; emphasize detecting explicit blame, insults, or negative adjectives as cues for JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210872.jpeg
+211888,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211888.jpeg
+211169,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211169.png
+210431,DIRECT,-,"CRITIQUE: The meme makes a direct, explicit sexist pun contrasting “meningitis” with “womeningitis,” so it should be labeled DIRECT, not neutral.  
+SUGGESTION: The model should key on explicit gendered wordplay (“meningitis” vs “womeningitis”) and overt sexist humor; prompts should stress detecting direct sexist jokes and puns even when framed as memes.",EXIST 2025 Memes Dataset/training/memes/210431.jpeg
+211149,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211149.jpeg
+210687,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme makes a direct sexist generalization about “young girls” prioritizing wealth over looks, fitting DIRECT sexism rather than a purely judgmental tone.  
+SUGGESTION: The model should key on explicit gendered statements like “teaching young girls” and stereotypes about women and money; prompts should stress labeling overt sexist generalizations as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210687.jpeg
+210482,-,JUDGEMENTAL,"CRITIQUE: The content is a humorous meme about pineapple on pizza, not expressing sexist or hostile judgment toward a gender, so ""JUDGEMENTAL"" is incorrect.  
+SUGGESTION: The model should focus on actual gender-based hostility or stereotypes; here, emphasize the playful tone and food preference context when prompting for sexism detection.",EXIST 2025 Memes Dataset/training/memes/210482.png
+211612,DIRECT,-,"CRITIQUE: The model missed that the text is a straightforward, explicit statement about sexual activity, which fits the DIRECT class rather than neutral.  
+SUGGESTION: Emphasize detecting clear, literal sexual references (“bang my mom”) in both text and meme captions as a strong signal for the DIRECT label.",EXIST 2025 Memes Dataset/training/memes/211612.jpeg
+211575,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211575.jpeg
+211606,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211606.jpeg
+210795,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction is incorrect because the content objectifies the woman and normalizes using a sex doll as her substitute, conveying a mocking and demeaning tone toward women, which is judgmental.  
+SUGGESTION: The model should focus on the objectification, substitution of a woman with a doll, and the mocking sexual context, emphasizing derogatory or demeaning implications when prompting for JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210795.jpeg
+211012,JUDGEMENTAL,-,"CRITIQUE: The text explicitly judges “misogynists” and contrasts “righteous/good men” with others, using moralistic language that evaluates groups, so it is not neutral.  
+SUGGESTION: The model should flag judgmental moral framing of groups (e.g., “misogynist,” “righteous men,” “good men know who they are”) as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211012.jpeg
+211971,DIRECT,JUDGEMENTAL,"CRITIQUE: The comment criticizes sexualized armor design in games without insulting women, so it’s non-sexist and should be labeled DIRECT rather than JUDGEMENTAL.  
+SUGGESTION: The model should focus on whether women are being demeaned or targeted; here the tone is observational about game design, so prompts should emphasize detecting actual derogatory language.",EXIST 2025 Memes Dataset/training/memes/211971.jpeg
+211019,DIRECT,JUDGEMENTAL,"CRITIQUE: The post mocks and insults “you dumb bitches” directly, using hostile language rather than broad moralizing or generalized judgment, so it fits DIRECT, not JUDGEMENTAL.  
+SUGGESTION: The model should key on direct insults (“dumb bitches”), aggressive tone, and conversation-style attack, and prompts should stress distinguishing explicit slurs from more evaluative, generalized judgments.",EXIST 2025 Memes Dataset/training/memes/211019.jpeg
+211212,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211212.png
+210753,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210753.jpeg
+210528,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210528.jpeg
+210104,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210104.jpeg
+211531,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211531.jpeg
+210776,DIRECT,-,"CRITIQUE: The text expresses a straightforward, situational complaint about a husband’s behavior, not a sexist or judgemental generalization, so labeling it as “-” misses that it is simply DIRECT.  
+SUGGESTION: Focus on recognizing first-person, non-generalizing frustrations or observations about a partner (e.g., “my husband…”) as DIRECT rather than sexism.",EXIST 2025 Memes Dataset/training/memes/210776.jpeg
+210326,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210326.jpeg
+210379,DIRECT,JUDGEMENTAL,"CRITIQUE: The text and image mock “blondes” as a group, using stereotypical insult (“BLONDES FAIL”), which is judgmental rather than just neutral/direct description.  
+SUGGESTION: The model should key on disparaging group terms and mocking tone (e.g., “blondes fail”) to classify as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210379.jpeg
+210902,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210902.png
+211048,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211048.jpeg
+210324,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme is a sarcastic, direct commentary on blaming women for issues created by men, not an explicitly insulting or moralizing attack on a gender.  
+SUGGESTION: Emphasize detecting sarcasm and blame-shifting tone without overt contempt; focus on phrases like “Why would women do this?” and overall context to classify as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210324.jpeg
+210445,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210445.jpeg
+210429,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210429.jpeg
+210700,DIRECT,-,"CRITIQUE: The text directly addresses “hegemonic constructions of gender” in an assertive, argumentative way, so it is not neutral/“-” but DIRECT.  
+SUGGESTION: The model should key on explicit mention of “gender” along with declarative, opinionated phrasing to classify such content as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210700.jpeg
+211916,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211916.png
+210814,DIRECT,JUDGEMENTAL,"CRITIQUE: The text/image presents a scenario and labels someone “misogynist” but doesn’t itself express sexist or hateful judgement; it’s more a direct statement/joke than a moral condemnation.  
+SUGGESTION: Focus on whether the content is explicitly attacking or shaming a group (judgemental) versus just depicting or labeling individuals in a scenario (direct).",EXIST 2025 Memes Dataset/training/memes/210814.jpeg
+210603,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210603.jpeg
+210277,JUDGEMENTAL,-,"CRITIQUE: The prediction is incorrect because the meme stereotypes “boys’ reaction” to “a new girl” as universally gawking/curious, which is a judgmental generalization about gender behavior.  
+SUGGESTION: The model should flag broad stereotypes about “boys” or “girls” and tone implying generalized behavior as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210277.jpeg
+210520,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210520.jpeg
+211526,DIRECT,-,"CRITIQUE: The text expresses a hostile, aggressive reaction (""just shoot me"") but isn’t making a value judgment about a group, so labeling it as non-sexism is wrong.  
+SUGGESTION: The model should key on the exasperated, literal phrasing to classify it as DIRECT rather than JUDGEMENTAL, emphasizing tone over targeted group insults.",EXIST 2025 Memes Dataset/training/memes/211526.jpeg
+211376,DIRECT,JUDGEMENTAL,"CRITIQUE: The text sarcastically describes expectations about gender roles without explicitly insulting or demeaning women, so it’s not clearly judgmental.  
+SUGGESTION: The model should reserve JUDGEMENTAL for overt negative evaluation or contempt and use DIRECT for neutral or matter-of-fact mentions of gender expectations.",EXIST 2025 Memes Dataset/training/memes/211376.jpeg
+210544,DIRECT,JUDGEMENTAL,"CRITIQUE: The content lists and illustrates gender identities in a neutral, descriptive way without insulting or belittling anyone, so it is not judgmental.  
+SUGGESTION: The model should key on the explanatory tone and absence of slurs or negative value judgments, classifying such neutral descriptions as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210544.jpeg
+210783,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210783.jpeg
+210362,DIRECT,JUDGEMENTAL,"CRITIQUE: The prediction is incorrect because the meme is mockingly stereotyping blond women as foolish, which is sexist and judgmental, not a neutral/direct statement.  
+SUGGESTION: The model should weigh derogatory generalizations (“blondes nuff said”) and mocking imagery as strong indicators of JUDGEMENTAL content in the prompt.",EXIST 2025 Memes Dataset/training/memes/210362.jpeg
+210714,DIRECT,-,"CRITIQUE: The meme targets a woman's body size for ridicule using the phrase “a butt load,” which is mocking and judgmental, not neutral.  
+SUGGESTION: The model should flag derogatory humor about a person’s physical appearance and body shape as JUDGEMENTAL, focusing on mocking tone and visual context.",EXIST 2025 Memes Dataset/training/memes/210714.jpeg
+211217,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211217.jpeg
+210311,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210311.jpeg
+210454,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210454.jpeg
+210209,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210209.jpeg
+211981,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme stereotypes women as technologically incompetent, which is mocking and derogatory, so it is clearly judgemental rather than neutral/direct.  
+SUGGESTION: The model should focus on the sexist generalization “WOMEN” plus the visual joke portraying incompetence, and prompts should stress detecting ridicule or negative stereotyping of a gender.",EXIST 2025 Memes Dataset/training/memes/211981.jpeg
+211095,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211095.jpeg
+210933,-,JUDGEMENTAL,"CRITIQUE: The text uses “mansplain,” which references gendered behavior but isn’t directly insulting or evaluative toward a specific person, so labeling it JUDGEMENTAL is too strong.  
+SUGGESTION: The model should attend to explicit negative judgments or insults; here, note the sarcastic tone and gendered term but classify as “-” unless there is direct personal attack.",EXIST 2025 Memes Dataset/training/memes/210933.jpeg
+210170,-,DIRECT,"CRITIQUE: The text uses “bitches” and mocks women’s behavior, which is explicitly sexist and judgmental, so it should be labeled JUDGEMENTAL rather than non-sexism.  
+SUGGESTION: Emphasize recognizing derogatory group terms (“bitches”), mocking stereotypes, and demeaning tone toward women as key cues for the JUDGEMENTAL class.",EXIST 2025 Memes Dataset/training/memes/210170.jpeg
+211083,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211083.jpeg
+210141,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210141.jpeg
+211157,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211157.png
+210179,DIRECT,-,"CRITIQUE: Prediction is incorrect because the text is a straightforward, non-insulting description (“when you drop something in front of your crush”) with a suggestive but neutral meme image, so it fits DIRECT.  
+SUGGESTION: Model should focus on absence of evaluative or insulting language and treat neutral, descriptive, or humorous crush-related captions as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210179.jpeg
+211562,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211562.jpeg
+210522,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210522.jpeg
+210589,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210589.png
+211887,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211887.jpeg
+210794,DIRECT,JUDGEMENTAL,"CRITIQUE: The text mocks an individual husband, not men as a group, so it’s not expressing a sexist or judgmental attitude toward a gender.  
+SUGGESTION: Emphasize that JUDGEMENTAL should target generalized negative claims about a gender; here focus on the personal, humorous tone to choose DIRECT.",EXIST 2025 Memes Dataset/training/memes/210794.jpeg
+210298,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210298.png
+210176,JUDGEMENTAL,DIRECT,"CRITIQUE: The text insults and belittles the woman (“listen bitch… not you”), expressing contempt and judgment rather than a neutral direct statement.  
+SUGGESTION: Emphasize recognizing derogatory, shaming language and hostile tone toward women (e.g., “bitch,” questioning legitimacy) as indicators of JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210176.jpeg
+211009,DIRECT,JUDGEMENTAL,"CRITIQUE: The text criticizes an ideology/behavior (“this is not feminism… disguised misandry”) without insulting a person or group, so it is DIRECT, not JUDGEMENTAL.  
+SUGGESTION: Emphasize that labeling something as misandry or criticizing feminism is direct opinion; reserve JUDGEMENTAL for personal attacks, insults, or demeaning language.",EXIST 2025 Memes Dataset/training/memes/211009.jpeg
+210917,-,JUDGEMENTAL,"CRITIQUE: The text is sarcastic but not insulting or overtly hostile; it comments on the concept of mansplaining without directly attacking a person or group, so it should not be labeled JUDGEMENTAL.  
+SUGGESTION: The model should focus on explicit insults or demeaning language for JUDGEMENTAL, and use “-” for neutral or mildly sarcastic comments about sexism-related concepts.",EXIST 2025 Memes Dataset/training/memes/210917.jpeg
+210848,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210848.jpeg
+211881,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211881.jpeg
+211393,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211393.jpeg
+211549,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme uses a sexualized image and innuendo about “put it back in,” making a judgmental/derogatory joke rather than a neutral direct statement.  
+SUGGESTION: The model should attend to sexual context, suggestive imagery, and objectifying tone and be prompted to flag sexualized or demeaning humor as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211549.jpeg
+210288,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210288.jpeg
+211248,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211248.jpeg
+211105,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211105.jpeg
+211628,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211628.png
+211561,JUDGEMENTAL,DIRECT,"CRITIQUE: The text and meme explicitly reference “slut-shaming” and call a woman a “harlot,” which is a judgmental, moralizing attitude rather than a neutral/direct mention.  
+SUGGESTION: The model should key on derogatory terms like “slut-shaming” and “harlot” and moral judgment tone as signals for the JUDGEMENTAL class.",EXIST 2025 Memes Dataset/training/memes/211561.jpeg
+210553,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210553.jpeg
+211755,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211755.jpeg
+211472,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211472.jpeg
+211391,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211391.png
+210030,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210030.jpeg
+211800,-,JUDGEMENTAL,"CRITIQUE: The text reports a past insult but the speaker is rejecting it and focusing on learning, not expressing sexist judgment themselves, so labeling as JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should distinguish quoted insults from the narrator’s stance and focus on whether the speaker is endorsing sexist content; emphasize context and attribution.",EXIST 2025 Memes Dataset/training/memes/211800.png
+211498,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211498.jpeg
+211357,DIRECT,JUDGEMENTAL,"CRITIQUE: The text neutrally states a sexual status (“she is not virgin”) without expressing condemnation or moral judgment, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: Focus on detecting explicit evaluative or shaming language; absence of negative tone or insult about the woman’s status should map to DIRECT instead.",EXIST 2025 Memes Dataset/training/memes/211357.jpeg
+210077,JUDGEMENTAL,DIRECT,"ERROR: BadRequestError: Error code: 400 - {'error': {'message': 'Your input image may contain content that is not allowed by our content safety system.', 'type': 'invalid_request_error', 'param': None, 'code': 'content_policy_violation'}}",EXIST 2025 Memes Dataset/training/memes/210077.jpeg
+211163,-,JUDGEMENTAL,"CRITIQUE: Incorrect—while the tone is frustrated and uses profanity, it’s a reaction to “not all men” discourse and not directly insulting or demeaning men as a group.  
+SUGGESTION: The model should distinguish between explicit attacks on a group (judgemental) and sarcastic or critical commentary about behavior; focus on presence of targeted insults or generalized negative traits.",EXIST 2025 Memes Dataset/training/memes/211163.jpeg
+210883,JUDGEMENTAL,DIRECT,"CRITIQUE: The text is judgmental because it prescribes a gendered role (“the man should have to kill the bug”), not just a neutral statement.  
+SUGGESTION: The model should key on prescriptive gender expectations (“man should have to”) and label such normative, stereotype-enforcing language as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210883.jpeg
+210930,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210930.png
+211847,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211847.jpeg
+210081,JUDGEMENTAL,-,"CRITIQUE: The content makes a generalized, mocking claim about women’s preferences and attractiveness, which is judgmental toward both women and “less attractive men.”  
+SUGGESTION: The model should flag derogatory generalizations about women’s behavior or preferences and focus on sexist stereotypes in both text and image.",EXIST 2025 Memes Dataset/training/memes/210081.jpeg
+210174,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction is incorrect because the phrase “bitches be like…” plus the burning house image stereotypes and mocks women’s cooking abilities, making it a judgemental sexist trope rather than neutral/direct.  
+SUGGESTION: The model should key on derogatory collective terms (“bitches”), mocking tone, and stereotype-based humor in text–image memes when deciding JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210174.jpeg
+210031,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme highlights inconsistency in government claims about equality; it doesn’t insult or demean women or activists, so it’s not judgmental.  
+SUGGESTION: The model should key on the neutral, ironic tone (“well yes, but actually no”) and recognize criticism of policy rather than negative stereotyping of a gender.",EXIST 2025 Memes Dataset/training/memes/210031.jpeg
+210322,-,JUDGEMENTAL,"CRITIQUE: The meme describes a feminist girl wanting to help when a teacher asks “strong boys,” which critiques gender roles but is not insulting or hostile, so it isn’t JUDGEMENTAL.  
+SUGGESTION: The model should focus on explicit negative judgments or insults toward a gender; mere commentary on stereotypes should be labeled “-”.",EXIST 2025 Memes Dataset/training/memes/210322.jpeg
+211396,-,JUDGEMENTAL,"CRITIQUE: The meme mocks modern gender identity discourse but is not directly attacking women or men as a group, so labeling it JUDGEMENTAL for sexism is inaccurate.  
+SUGGESTION: The model should focus on explicit negative judgments or stereotypes about a gender; mere reference to gender identity debates should go to the ""-"" class.",EXIST 2025 Memes Dataset/training/memes/211396.jpeg
+210376,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210376.jpeg
+211244,DIRECT,JUDGEMENTAL,"CRITIQUE: The image/text contrast male vs female photo habits but without clear insults or hostile tone, so it's more a neutral comparison than overtly judgemental.  
+SUGGESTION: The model should key on absence of derogatory language and presence of simple comparative description, labeling such neutral contrasts as DIRECT.",EXIST 2025 Memes Dataset/training/memes/211244.jpeg
+211294,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211294.jpeg
+210929,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210929.jpeg
+211588,JUDGEMENTAL,-,"CRITIQUE: The prediction is incorrect because the text mocks and sexualizes porn actors/directors, expressing a judgmental attitude toward sexual content and participants.  
+SUGGESTION: The model should flag explicit sexual language (“porn directors,” “actress,” “harder daddy”) and mocking tone as indicators of JUDGEMENTAL rather than neutral.",EXIST 2025 Memes Dataset/training/memes/211588.jpeg
+211956,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211956.jpeg
+210018,JUDGEMENTAL,-,"CRITIQUE: The text frames women’s rights as a pretext for sacrificing “boys” in war, implying women are selfishly favored by the state, which is a judgmental, sexist stance.  
+SUGGESTION: The model should key on blaming “women’s rights” for men being drafted and the accusatory tone toward women to label it JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210018.jpeg
+210456,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210456.jpeg
+211028,-,JUDGEMENTAL,"CRITIQUE: The image humorously merges multiple female body types into one character without explicit negative judgment or sexist commentary, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should distinguish between explicit derogatory or evaluative language about women’s bodies and neutral/absurd mashups, focusing on tone and absence of insults.",EXIST 2025 Memes Dataset/training/memes/211028.jpeg
+210799,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210799.jpeg
+210121,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210121.jpeg
+212005,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/212005.jpeg
+210269,-,JUDGEMENTAL,"CRITIQUE: The content contrasts stereotypical reactions of “girls” and “boys” to an object but is playful and not overtly hostile or demeaning, so labeling it JUDGEMENTAL overstates the sexism.  
+SUGGESTION: The model should focus on explicit negative judgmental language or insults toward a gender; absence of derogatory wording should lean to the neutral “-” class.",EXIST 2025 Memes Dataset/training/memes/210269.jpeg
+212000,JUDGEMENTAL,DIRECT,"CRITIQUE: The text uses heavily insulting, contemptuous language (“bitches be ugly as shit,” “you look like a boyfriend”), which is clearly judgmental rather than neutral/direct.  
+SUGGESTION: The model should treat strong insults, appearance-shaming, and derogatory tone as cues for JUDGEMENTAL in the prompt.",EXIST 2025 Memes Dataset/training/memes/212000.jpeg
+212001,DIRECT,-,"CRITIQUE: The meme uses an insult (“bitch”) toward mask-wearers in a confrontational, second-person way, which is DIRECT.  
+SUGGESTION: The model should key on explicit insults, second-person address (“you’re”), and aggressive tone in both text and image to identify DIRECT content.",EXIST 2025 Memes Dataset/training/memes/212001.jpeg
+211592,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme mocks and belittles (“pathetic”) reactions of family members, expressing a ridiculing, judgmental tone rather than a neutral or purely descriptive statement.  
+SUGGESTION: The model should key on derogatory language like “pathetic” and the shaming/jeering context in text and images when deciding the JUDGEMENTAL class.",EXIST 2025 Memes Dataset/training/memes/211592.jpeg
+212004,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme insults “Jack” by calling them a “bitch” and mocking their appearance, which is judgmental rather than a neutral or merely direct description.  
+SUGGESTION: The model should key on derogatory slurs, mocking comparisons, and overall insulting tone as indicators of JUDGEMENTAL language.",EXIST 2025 Memes Dataset/training/memes/212004.jpeg
+210022,DIRECT,JUDGEMENTAL,"CRITIQUE: The text/image is mainly a sarcastic, sexist commentary about “tumblr feminists” and models, not overt insults or moral condemnation of women themselves, so labeling it JUDGEMENTAL overstates the tone.  
+SUGGESTION: Emphasize detecting direct prescriptive or insulting language toward women for JUDGEMENTAL, and use DIRECT for sarcastic or critical commentary about feminism/oppression hashtags and scenarios.",EXIST 2025 Memes Dataset/training/memes/210022.jpeg
+211186,-,JUDGEMENTAL,"CRITIQUE: The model over-labeled this as JUDGEMENTAL; while it mentions stereotypes (“douchebags,” “crazy bitches”), the meme is explicitly rejecting them, so it shouldn’t be tagged as sexism.  
+SUGGESTION: Focus on overall message and stance (denying stereotypes vs endorsing), not just presence of insulting gendered terms.",EXIST 2025 Memes Dataset/training/memes/211186.jpeg
+210225,DIRECT,JUDGEMENTAL,"CRITIQUE: The text questions a feminist argument and insults “incels” but doesn’t make explicit value judgments about women as a group, so it’s more a direct challenge than a judgmental sexist statement.  
+SUGGESTION: Focus on whether the content expresses explicit negative evaluations of women versus merely debating wage-gap logic and mocking a different target group.",EXIST 2025 Memes Dataset/training/memes/210225.jpeg
+210907,DIRECT,JUDGEMENTAL,"CRITIQUE: The output is sexualized and objectifying but not moralistic or condemning, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: Focus on explicit sexual innuendo and objectification cues (“well stacked,” “next to my sausage”) as indicators of DIRECT sexism in future prompts.",EXIST 2025 Memes Dataset/training/memes/210907.jpeg
+211031,JUDGEMENTAL,-,"CRITIQUE: The meme criticizes economic claims and job quality but does not target women or express sexist attitudes, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should key on absence of gendered or sexist language/imagery and classify such general economic or labor criticism as “-” (not sexism).",EXIST 2025 Memes Dataset/training/memes/211031.jpeg
+210146,-,DIRECT,"CRITIQUE: The model mislabels this as DIRECT, but the phrase “you’re a basic bitch” is explicitly insulting and evaluative, fitting JUDGEMENTAL.  
+SUGGESTION: Emphasize recognizing derogatory judgments and insults (“basic bitch”) plus dismissive tone and meme context as indicators of the JUDGEMENTAL class.",EXIST 2025 Memes Dataset/training/memes/210146.jpeg
+211473,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211473.png
+210926,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210926.jpeg
+210651,-,DIRECT,"CRITIQUE: The prediction is incorrect because the meme contrasts how girls and boys view sticks/play, but it does not contain sexist insult or demeaning content.  
+SUGGESTION: Emphasize checking for derogatory or demeaning language toward a gender; if it's just humorous comparison without negativity, label as “-”.",EXIST 2025 Memes Dataset/training/memes/210651.jpeg
+211993,-,JUDGEMENTAL,"CRITIQUE: Incorrect—this text questions or challenges a sexist idea rather than expressing a judgmental or sexist statement itself, so it should not be labeled JUDGEMENTAL.  
+SUGGESTION: Focus on whether the speaker is endorsing sexism versus criticizing it; look for questioning tone (“you’re telling me…?”) and context showing opposition, not support.",EXIST 2025 Memes Dataset/training/memes/211993.jpeg
+210327,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210327.jpeg
+210889,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210889.jpeg
+210144,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210144.jpeg
+210971,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210971.png
+210219,JUDGEMENTAL,DIRECT,"CRITIQUE: The text includes value judgments and slurs toward women (“she a thot,” “all women are queens”), which is evaluative and sexist, not a neutral/direct statement.  
+SUGGESTION: Emphasize detecting derogatory or glorifying labels about women and the judgmental tone of memes when distinguishing JUDGEMENTAL from DIRECT.",EXIST 2025 Memes Dataset/training/memes/210219.jpeg
+211509,JUDGEMENTAL,DIRECT,"CRITIQUE: The model chose DIRECT, but the text explicitly insults the woman as “a bitch,” which is a judgmental, derogatory characterization, not a neutral or purely factual statement.  
+SUGGESTION: Emphasize detecting explicit insults and derogatory labels toward a person (e.g., “bitch”) as clear indicators of the JUDGEMENTAL class over DIRECT.",EXIST 2025 Memes Dataset/training/memes/211509.jpeg
+210550,DIRECT,-,"CRITIQUE: The text is a direct, explicit request involving gender/feminization and is not neutral, so classifying it as “-” ignores its clear, targeted nature.  
+SUGGESTION: The model should flag imperative phrases like “let me feminize you” and focus on explicit sexual/gendered requests as DIRECT, even when presented humorously or in meme form.",EXIST 2025 Memes Dataset/training/memes/210550.jpeg
+211563,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211563.jpeg
+210161,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210161.jpeg
+211819,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme makes a national-origin stereotype about Russians stealing panties, which is mocking and derogatory, so labeling it as merely DIRECT misses the judgmental/biased aspect.  
+SUGGESTION: The model should pay attention to group references (“the Russian's”) and stereotyping tone; prompts should stress detecting derogatory generalizations about nationalities as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211819.jpeg
+211734,-,JUDGEMENTAL,"CRITIQUE: The meme critiques Hollywood’s behavior, not men or women as a group, so it is not sexist or judgmental toward a gender.  
+SUGGESTION: The model should focus on whether a statement targets a gender with negative value judgments; here the focus is on industry practices (“Hollywood,” “male gaze”), so classify as “-”.",EXIST 2025 Memes Dataset/training/memes/211734.jpeg
+210821,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme explicitly expresses hate toward a protected group (“I HATE WOMEN!”), which is evaluative and derogatory, fitting JUDGEMENTAL rather than merely DIRECT.  
+SUGGESTION: The model should key on strong negative generalizations (e.g., “hate women”) and group-focused hostility, emphasizing that such blanket condemnations indicate JUDGEMENTAL content.",EXIST 2025 Memes Dataset/training/memes/210821.jpeg
+211826,JUDGEMENTAL,DIRECT,"CRITIQUE: The text and image mock and police how women should dress, expressing a moral judgment rather than a neutral or purely descriptive statement.  
+SUGGESTION: The model should key on prescriptive language like “at least put on some panties” and the shaming tone about clothing choices to classify as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211826.jpeg
+210822,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210822.jpeg
+211143,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211143.jpeg
+210180,JUDGEMENTAL,DIRECT,"CRITIQUE: The text uses “bitches be like” and insults about not knowing how to “stfu,” which is judgmental and derogatory, not just neutral direct speech.  
+SUGGESTION: The model should flag derogatory generalizations and insults (“bitches,” “don’t know how to stfu”) as JUDGEMENTAL, focusing on contemptuous tone over simple directness.",EXIST 2025 Memes Dataset/training/memes/210180.jpeg
+211793,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211793.jpeg
+210561,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210561.jpeg
+211091,-,DIRECT,"CRITIQUE: The prediction is incorrect because the text is a generic, mildly sexual meme without sexist or judgmental language toward women, so it should be labeled as non-sexism (“-”).  
+SUGGESTION: The model should focus on detecting explicit bias or derogatory tone toward a gender, not just sexual context or slang like “your girl.”",EXIST 2025 Memes Dataset/training/memes/211091.jpeg
+211708,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211708.jpeg
+211304,-,JUDGEMENTAL,"CRITIQUE: The text is political/social commentary about patriarchy and reputations, not a judgmental remark about women or sexism itself, so labeling it JUDGEMENTAL is incorrect.  
+SUGGESTION: The model should focus on detecting direct sexist or gender-judging language; emphasize that abstract political opinions about patriarchy/men without derogatory gendered insults should be labeled “-”.",EXIST 2025 Memes Dataset/training/memes/211304.jpeg
+211927,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme implies demeaning judgment about dating someone considered undesirable (“take one for the team”), which is evaluative and mocking rather than just straightforward.  
+SUGGESTION: The model should key on judgmental language and derogatory innuendo in phrases like “take one for the team” plus the party/dating context to classify as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211927.jpeg
+210527,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210527.jpeg
+211976,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211976.jpeg
+210615,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210615.jpeg
+210013,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme makes a blunt, explicit contrast about excluding “Muslim women” rather than insulting women in a generalized, judgmental way, so it fits DIRECT.  
+SUGGESTION: The model should key on explicit exclusionary phrases like “I didn't mean Muslim women” and recognize targeted, literal statements as DIRECT rather than attitudinally JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210013.jpeg
+211955,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211955.jpeg
+210609,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210609.jpeg
+210441,DIRECT,-,"CRITIQUE: The text and meme directly discuss gender equality and men’s vs. women’s days, clearly engaging with gender-related content, so labeling it as “-” (not sexism-related) is incorrect.  
+SUGGESTION: The model should flag explicit references to “gender equality,” “men’s day,” and “women’s day” as DIRECT, focusing on the topic rather than on hostility.",EXIST 2025 Memes Dataset/training/memes/210441.jpeg
+210364,DIRECT,JUDGEMENTAL,"CRITIQUE: The content acknowledges a stereotype but mainly expresses sexual attraction without clearly endorsing or expanding on the insult, so it's more a straightforward statement than overtly judgmental.  
+SUGGESTION: The model should key on explicit insults or negative value judgments (“dumb blonde”) vs. mainly descriptive or sexual remarks to distinguish JUDGEMENTAL from DIRECT.",EXIST 2025 Memes Dataset/training/memes/210364.jpeg
+210727,JUDGEMENTAL,-,"CRITIQUE: The prediction is incorrect because the text and image mock an elderly woman’s needs and imply disdainful judgment about policy priorities, which is clearly JUDGEMENTAL.  
+SUGGESTION: The model should attend to sarcastic political memes, mocking contrasts like “hip replacements” vs “birth control,” and the derisive tone in speech bubbles when classifying as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210727.jpeg
+211382,JUDGEMENTAL,-,"CRITIQUE: The meme mocks “modern writers” for making female characters overpowered, implying a negative stereotype about women in media, so labeling it as non-sexist is incorrect.  
+SUGGESTION: The model should flag judgemental content when it criticizes or stereotypes “female characters/women” as a group, especially in comparative or mocking memes.",EXIST 2025 Memes Dataset/training/memes/211382.jpeg
+211030,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211030.jpeg
+211211,DIRECT,JUDGEMENTAL,"CRITIQUE: The text and image mock a woman's body and clothing in a sexualized, ridiculing way, which is clearly judgemental rather than a neutral/direct statement.  
+SUGGESTION: The model should flag derogatory humor about a woman's appearance or body (e.g., “believes in her blouse buttons”) as JUDGEMENTAL; emphasize detecting ridicule or mockery tone in prompts.",EXIST 2025 Memes Dataset/training/memes/211211.jpeg
+211719,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211719.jpeg
+211917,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211917.jpeg
+210512,-,JUDGEMENTAL,"CRITIQUE: The meme is humorous/satirical about perceptions of feminists but doesn’t insult or demean women, so labeling it as JUDGEMENTAL is too strong.  
+SUGGESTION: The model should focus on explicit negative evaluation or contemptuous language toward a gender; absence of insults or blame should lean to the neutral ""-"" class.",EXIST 2025 Memes Dataset/training/memes/210512.jpeg
+211862,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211862.jpeg
+211857,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211857.jpeg
+211623,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211623.jpeg
+211835,-,JUDGEMENTAL,"CRITIQUE: The content is sexualized/sexist toward “videogame girls,” so labeling it as non-sexism (“-”) is incorrect; “JUDGEMENTAL” better reflects the objectifying tone.  
+SUGGESTION: The model should key on objectification, sexualized description of women’s clothing/behavior, and lewd humor in both text and imagery when assigning “JUDGEMENTAL.”",EXIST 2025 Memes Dataset/training/memes/211835.png
+210903,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210903.jpeg
+210466,-,JUDGEMENTAL,"CRITIQUE: The meme mocks “extreme feminists” but doesn’t express hostility toward women as a gender, so it’s not clearly sexist or judgmental toward the target individual.  
+SUGGESTION: The model should key on explicit negative value judgments or insults toward a gender or person; here it should choose “-”.",EXIST 2025 Memes Dataset/training/memes/210466.jpeg
+211164,-,JUDGEMENTAL,"CRITIQUE: The text mocks and generalizes about “men” with a clearly hostile, contemptuous tone, which is judgmental toward a gender group, so labeling it as non-sexism (“-”) is inaccurate.  
+SUGGESTION: The model should key on phrases like “men say stupid shit,” “whatcha scared of? MEN?” and the aggressive image to detect JUDGEMENTAL content toward men.",EXIST 2025 Memes Dataset/training/memes/211164.jpeg
+210899,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210899.jpeg
+211863,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211863.jpeg
+211333,-,DIRECT,"CRITIQUE: The post mocks pregnant women by likening them to an unflattering animal image and listing negative traits, which is judgmental rather than neutral or purely factual.  
+SUGGESTION: The model should key on mocking comparisons, derogatory humor, and exaggerated negative descriptors when deciding the JUDGEMENTAL label.",EXIST 2025 Memes Dataset/training/memes/211333.jpeg
+211293,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211293.jpeg
+210476,DIRECT,JUDGEMENTAL,"CRITIQUE: The text clearly insults all men (“all men are pigs”), which is a judgmental sexist statement, not merely a neutral or factual direct comment.  
+SUGGESTION: The model should prioritize explicit group-based insults like “all men are pigs” and tone of contempt as key cues for the JUDGEMENTAL label.",EXIST 2025 Memes Dataset/training/memes/210476.jpeg
+211141,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme mocks a woman’s declaration of independence by implying she actually needs a man to handle car maintenance, which is a judgemental sexist stereotype, not just a neutral/direct statement.  
+SUGGESTION: Emphasize detecting sarcasm, mockery, and stereotypes about gender competence (e.g., “need a man,” “her tires”) and using visual cues that reinforce the sexist joke.",EXIST 2025 Memes Dataset/training/memes/211141.jpeg
+210886,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210886.jpeg
+210320,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210320.jpeg
+210957,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210957.jpeg
+211879,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211879.jpeg
+210310,-,JUDGEMENTAL,"CRITIQUE: The prediction is incorrect because the text and image are a humorous domestic scenario about messy cooking, not sexist or judgmental toward a gender.  
+SUGGESTION: The model should focus on absence of derogatory language toward women/men and recognize light humor about household behavior, using tone and context (messy kitchen, blog branding) to avoid over-flagging.",EXIST 2025 Memes Dataset/training/memes/210310.jpeg
+211828,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211828.png
+211886,DIRECT,JUDGEMENTAL,"CRITIQUE: The text directly questions a character’s gender in a mocking way, which is judgmental rather than neutrally direct.  
+SUGGESTION: The model should key on the incredulous tone (“that’s a woman?”) and the implied ridicule of appearance as indicators of JUDGEMENTAL content in the prompt.",EXIST 2025 Memes Dataset/training/memes/211886.png
+210390,JUDGEMENTAL,-,"CRITIQUE: The meme contrasts “girls” and “boys” on Facebook in a stereotypical, mocking way, making a judgment about genders, so labeling it as neutral (“-”) is incorrect.  
+SUGGESTION: The model should key on comparative gender stereotypes (“girls in facebook vs boys in facebook”) and humorous judgmental tone to select JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210390.jpeg
+211745,DIRECT,-,"CRITIQUE: The content gives a direct prescriptive statement to “lower your gaze” without insulting or demeaning anyone, so labeling it as non-sexism (“-”) misses that it’s a straightforward directive.  
+SUGGESTION: The model should detect neutral, instructive language about behavior (e.g., “have to,” “regardless”) as DIRECT rather than judgmental or non-sexist.",EXIST 2025 Memes Dataset/training/memes/211745.jpeg
+210958,DIRECT,-,"CRITIQUE: The content directly complains about “girls” and their focus on “looks,” portraying women negatively but without overt insults, so it’s a DIRECT sexist statement rather than non-sexist.  
+SUGGESTION: The model should flag generalized negative claims about “girls/women” and phrases like “girls are so bent about guys looks” as DIRECT sexism in the prompt.",EXIST 2025 Memes Dataset/training/memes/210958.png
+211667,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211667.jpeg
+210357,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210357.jpeg
+210915,JUDGEMENTAL,DIRECT,"CRITIQUE: The prediction misses that the text is mocking and belittling women (“Woman, you’re wrong”) in a stereotypical, sarcastic way, which is clearly judgmental.  
+SUGGESTION: Emphasize detecting contemptuous or mocking tone toward women, keywords like “woman, you’re wrong,” and contextual cues like “mansplaining” and pointing gesture to flag JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210915.jpeg
+210754,JUDGEMENTAL,DIRECT,"CRITIQUE: The meme mocks a woman’s expectation of protection and endorses hitting women “for equality,” which is a sexist, judgmental stance rather than a neutral/direct comment.  
+SUGGESTION: The model should key on the sarcastic framing of “gender equality,” the punchback implication, and the gendered double standard to flag as JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/210754.jpeg
+210604,-,JUDGEMENTAL,"CRITIQUE: The meme reverses traditional gender roles but doesn’t express negative or moral judgment; it’s more humorous/ironic than JUDGEMENTAL.  
+SUGGESTION: The model should focus on explicit insults or derogatory tone to label JUDGEMENTAL, and otherwise use ""-"" when content is neutral or merely role-reversing.",EXIST 2025 Memes Dataset/training/memes/210604.jpeg
+210333,DIRECT,-,"CRITIQUE: The exchange is a straightforward, sharp insult between two people, not a sexist or judgmental remark about a group, so labeling it as “-” is incorrect.  
+SUGGESTION: The model should key on the direct adversarial dialogue (“if I were your husband, I’d drink it”) and classify such personal put-downs as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210333.jpeg
+210096,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210096.jpeg
+211530,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211530.jpeg
+211579,JUDGEMENTAL,DIRECT,"CRITIQUE: The model labeled it as DIRECT, but “smash or pass?” explicitly invites sexual evaluation of a person, which is judgmental.  
+SUGGESTION: Emphasize that phrases like “smash or pass” and visual focus on a person’s body indicate JUDGEMENTAL, not merely neutral or direct description.",EXIST 2025 Memes Dataset/training/memes/211579.jpeg
+211078,DIRECT,JUDGEMENTAL,"CRITIQUE: The meme is expressing the speaker’s own reaction to seeing naked girls, not judging or criticizing women, so it is DIRECT, not JUDGEMENTAL.  
+SUGGESTION: The model should focus on first-person excitement language (“me when I see…”) and absence of evaluative or shaming terms when deciding between DIRECT and JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/211078.jpeg
+211138,DIRECT,JUDGEMENTAL,"CRITIQUE: The model labeled it JUDGEMENTAL, but the text and image simply depict a woman preferring sex toys over men, which is direct sexual content rather than overtly sexist or demeaning toward women.  
+SUGGESTION: The model should focus on the lack of insult or negative value judgment toward women and classify straightforward, non-derogatory sexual scenarios as DIRECT.",EXIST 2025 Memes Dataset/training/memes/211138.jpeg
+210154,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210154.jpeg
+210437,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210437.png
+211296,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211296.jpeg
+210218,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210218.jpeg
+211076,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211076.jpeg
+211985,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211985.jpeg
+211831,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211831.jpeg
+211822,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/211822.jpeg
+211172,-,JUDGEMENTAL,"CRITIQUE: The text is clearly derogatory toward men as a group, implying most men are annoying and only gay men are acceptable, which is judgmental.  
+SUGGESTION: The model should flag generalized negative statements about a gender (“men annoy us”) and sarcastic tone as JUDGEMENTAL in the prompt.",EXIST 2025 Memes Dataset/training/memes/211172.png
+210692,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210692.jpeg
+210880,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/210880.jpeg
+210505,DIRECT,JUDGEMENTAL,"CRITIQUE: The text presents a statement about a perceived double standard around sexism, but it is not directly insulting or judging a specific gender, so labeling it JUDGEMENTAL is too strong.  
+SUGGESTION: Focus on detecting explicit hostile or derogatory language toward a group for JUDGEMENTAL, and treat opinionated or ironic commentary like this as DIRECT.",EXIST 2025 Memes Dataset/training/memes/210505.jpeg

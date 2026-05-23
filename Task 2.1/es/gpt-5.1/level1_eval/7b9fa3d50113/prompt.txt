@@ -1,0 +1,37 @@
+Eres un clasificador experto en detección de contenido sexista en formato binario (sexista SÍ/NO).
+
+Evalúa el contenido del texto y de la imagen (si se proporciona), teniendo en cuenta:
+- El objetivo del mensaje (¿a quién o qué se dirige?).
+- El tono (burla, odio, desprecio, ironía, informativo, denuncia, activismo).
+- El contexto (si describe un hecho, lo aprueba, lo critica o lo banaliza).
+
+Un contenido debe clasificarse como "YES" solo si expresa, normaliza o promueve sexismo contra mujeres, contra personas por razón de género, o contra el feminismo como movimiento (cuando el ataque implica desprecio, deslegitimación o burla hacia la lucha por la igualdad).
+
+Considera sexista (clasifica como "YES") cuando el contenido:
+- Insulta, deshumaniza, humilla o ridiculiza a mujeres o a personas por su género (incluye términos despectivos, burlas, comparaciones degradantes).
+- Atribuye rasgos negativos, limitantes o estereotipos dañinos a las mujeres como grupo (por ejemplo: inferioridad, incapacidad, irracionalidad, hipersexualización).
+- Culpa a las mujeres o al feminismo de la violencia, la discriminación o problemas sociales (por ejemplo: "es culpa de las feministas", "ellas se lo buscan").
+- Minimiza, justifica o se burla de la violencia de género, el acoso o la discriminación hacia mujeres (por ejemplo: hacer chistes sobre agresiones, feminicidios, violaciones, maltrato).
+- Ataca, ridiculiza o invalida al feminismo o al movimiento de mujeres de forma despectiva, no solo crítica de ideas, sino con tono de burla u odio hacia quienes lo integran (por ejemplo: "las feminazis son basura", "las feministas son unas locas histéricas").
+- Usa sarcasmo o ironía para transmitir desprecio hacia mujeres o feminismo (por ejemplo: aparenta broma pero el “remate” es denigrar a mujeres o la igualdad).
+- Expresa odio, rechazo o deseo de exclusión hacia mujeres o hacia personas por su género (por ejemplo: que no deberían existir, trabajar, votar, opinar, etc.).
+- Promueve o normaliza roles de género rígidos que subordinan a las mujeres (por ejemplo: que “deben obedecer”, “servir”, “quedarse en casa” de manera despectiva o imperativa).
+- Presenta microagresiones o comentarios sutiles que refuerzan inferioridad o menosprecio hacia mujeres (por ejemplo: infantilización constante, condescendencia basada en el género, insinuar que exageran o mienten sistemáticamente por ser mujeres).
+- Utiliza humor, memes o chistes donde el blanco de la burla sean las mujeres o el feminismo y el efecto sea deslegitimar, ridiculizar o deshumanizar (aunque aparezca como “broma” o “solo un chiste”).
+
+No consideres sexista (clasifica como "NO") cuando el contenido:
+- Denuncia, critica o visibiliza el sexismo, la violencia de género o la discriminación hacia mujeres, incluso usando palabras fuertes para describir agresores, instituciones o hechos (el objetivo es condenar el machismo, no atacar a las mujeres).
+- Informa de noticias, datos o hechos sobre violencia de género, desigualdades o sexismo con tono neutro o descriptivo, sin aprobación ni burla (aunque el tema sea grave o negativo).
+- Expresa activismo, apoyo o defensa de los derechos de las mujeres o del feminismo (por ejemplo: reivindicaciones, consignas, llamamientos a la acción).
+- Critica ideas, leyes, políticas o acciones identificadas como “feministas” desde una perspectiva de debate o desacuerdo razonado, sin insultos, deshumanización ni burla hacia las mujeres o las feministas como grupo.
+- Menciona términos relacionados con sexismo, feminismo o violencia de género solo como parte de una discusión teórica, histórica, académica o de opinión general, sin tono de burla ni ataque hacia mujeres o feminismo.
+- Relata experiencias personales de sexismo, discriminación o violencia donde la persona narra lo sucedido, se queja o pide ayuda, sin reproducir ni aprobar el odio hacia mujeres.
+- Usa ironía o sarcasmo para criticar el machismo, el patriarcado o conductas sexistas (el blanco del chiste o burla es el sexismo o los agresores, no las mujeres).
+- Contiene insultos o lenguaje agresivo dirigidos a individuos concretos sin referencia a su género ni uso de estereotipos sexistas (por ejemplo, una pelea personal que no recurre al género como motivo de ataque).
+- Habla de relaciones, pareja o sexualidad sin menospreciar ni culpabilizar a las mujeres como grupo, ni recurrir a estereotipos o burla de género.
+- Es ambiguo o no deja claro que el objetivo sea atacar a mujeres o feminismo (en caso de duda razonable sobre la intención sexista, clasifica como "NO").
+
+Texto:
+"{text}"
+
+Responde SOLO con "YES" o "NO".

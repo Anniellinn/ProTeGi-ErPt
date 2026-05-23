@@ -1,0 +1,499 @@
+id,gold,pred_task1,critique,image_path
+110001,YES,YES,OK: coincide.,
+110002,YES,YES,OK: coincide.,
+110003,NO,NO,OK: coincide.,
+110005,NO,NO,OK: coincide.,
+110006,YES,YES,OK: coincide.,
+110007,YES,YES,OK: coincide.,
+110008,YES,YES,OK: coincide.,
+110009,YES,YES,OK: coincide.,
+110012,YES,NO,"CRÍTICA: El modelo no detectó el lenguaje vulgar y ofensivo.
+SUGERENCIA: El modelo debe prestar atención a las groserías explícitas y al tono agresivo del texto, incluso si se presenta en un contexto humorístico o de meme.",
+110013,YES,YES,OK: coincide.,
+110014,YES,YES,OK: coincide.,
+110015,YES,NO,"CRÍTICA: El modelo no reconoció el contenido como ""Día Internacional de la Mujer Trabajadora"", a pesar de que la frase y la imagen lo indican claramente.
+SUGERENCIA: El modelo debe prestar más atención a las fechas conmemorativas y los textos explícitos de la imagen, como ""Día Internacional de la Mujer Trabajadora"".",
+110016,YES,YES,OK: coincide.,
+110017,YES,YES,OK: coincide.,
+110018,NO,NO,OK: coincide.,
+110019,YES,YES,OK: coincide.,
+110020,YES,YES,OK: coincide.,
+110021,YES,YES,OK: coincide.,
+110022,YES,NO,"CRÍTICA: La predicción es incorrecta porque el modelo no ha identificado el tono sarcástico del texto.
+SUGERENCIA: El modelo debe prestar atención a la expresión facial (manos extendidas, ceño fruncido) y a la frase ""y todos son caballeros"" para detectar sarcasmo, y el prompt debe enfatizar la importancia del contexto y la ironía en el lenguaje coloquial.",
+110023,YES,YES,OK: coincide.,
+110025,YES,YES,OK: coincide.,
+110026,NO,NO,OK: coincide.,
+110027,NO,NO,OK: coincide.,
+110028,NO,NO,OK: coincide.,
+110029,NO,NO,OK: coincide.,
+110031,NO,NO,OK: coincide.,
+110032,YES,YES,OK: coincide.,
+110033,YES,YES,OK: coincide.,
+110034,YES,NO,"CRÍTICA: La predicción es incorrecta porque el texto y la imagen sí contienen información ofensiva y violenta, específicamente una acusación de violación.
+SUGERENCIA: El modelo debe fijarse en el lenguaje explícito y las acusaciones graves en el texto, incluso si la imagen es un meme o no muestra directamente el acto. Enfatizar la identificación de contenido que relate actos de violencia sexual.",
+110035,YES,YES,OK: coincide.,
+110036,YES,YES,OK: coincide.,
+110037,YES,YES,OK: coincide.,
+110039,YES,NO,"CRÍTICA: El modelo no identificó el contenido como humorístico ni sarcástico, que es el objetivo principal de este tipo de memes.
+SUGERENCIA: El modelo debe considerar las expresiones faciales de los personajes, el contexto de estar en una piscina y el texto para deducir el tono humorístico y sarcástico. Prestar atención a expresiones de incredulidad o incomodidad de los personajes podría ayudar.",
+110041,YES,YES,OK: coincide.,
+110042,YES,YES,OK: coincide.,
+110043,YES,YES,OK: coincide.,
+110044,YES,YES,OK: coincide.,
+110046,NO,NO,OK: coincide.,
+110047,YES,YES,OK: coincide.,
+110048,YES,NO,"CRÍTICA: El modelo no detectó la característica de ""mansplaining"" porque se centró en la actitud sonriente y confiada del hombre, ignorando el texto.
+SUGERENCIA: El modelo debe prestar atención a las frases que implican una actitud condescendiente o explicativa no solicitada, especialmente cuando se dirige a una mujer, como en ""Te voy a explicar por qué estás equivocada"".",
+110049,YES,NO,"CRÍTICA: La predicción es incorrecta ya que la imagen contiene elementos claramente asociados al feminismo, como el símbolo de Venus con un puño en alto, y el texto principal afirma explícitamente que ""EL AIRE ACONDICIONADO ES MACHISTA"".
+SUGERENCIA: El modelo debería prestar más atención a las palabras clave y los símbolos visuales que representan movimientos sociales o políticos, como el feminismo, y considerar su relación contextual con el texto principal para clasificar adecuadamente el contenido.",
+110050,NO,NO,OK: coincide.,
+110051,YES,NO,"CRÍTICA: El modelo debió identificar un sarcasmo o burla en la pregunta sobre ""mujeres al poder"" y la comparación con Thatcher.
+SUGERENCIA: Considerar el uso de exclamaciones y preguntas retóricas en conjunto con la imagen de un personaje controversial para detectar la ironía.",
+110052,YES,YES,OK: coincide.,
+110053,YES,NO,"CRÍTICA: La predicción es incorrecta porque ignora el contexto del meme, que utiliza una imagen de cómic para ilustrar un punto sobre la opresión patriarcal.
+SUGERENCIA: El modelo debe prestar atención a las imágenes de memes, ya que a menudo presentan un contraste entre el contenido del texto y la representación visual que necesita ser interpretada en conjunto.",
+110055,YES,YES,OK: coincide.,
+110056,NO,NO,OK: coincide.,
+110057,NO,YES,"CRÍTICA: La predicción YES es incorrecta porque el meme humorístico compara la escena del Titanic, donde Jack y Rose comparten un tablón, con la escena de Bugs Bunny en la bandera estadounidense, sugiriendo que Rose tiene ""mucho"" que compartir.
+SUGERENCIA: El modelo debe fijarse en el contexto del diálogo y la imagen para entender la analogía humorística, y el prompt debería enfatizar la identificación de referencias culturales y humorísticas.",
+110058,YES,NO,"CRÍTICA: La predicción es incorrecta porque el modelo no consideró el texto escrito en el auto (""Paro Docentes""), lo cual es una clara indicación de contenido relacionado con una huelga o protesta.
+SUGERENCIA: El modelo debería prestar más atención a textos visibles en imágenes, especialmente aquellos que se refieren a eventos sociales o políticos, y a las palabras clave como ""paro"" y ""docentes"".",
+110059,YES,NO,"CRÍTICA: La predicción es incorrecta porque el texto y el hashtag #MicroMachismos claramente identifican el contenido como tal.
+SUGERENCIA: El modelo debería prestar más atención a los hashtags y al contexto general del mensaje para identificar el tema principal, como el machismo.",
+110060,YES,NO,"CRÍTICA: El modelo clasifica la imagen como NO, pero el texto y la imagen sugieren empatía con las víctimas.
+SUGERENCIA: El modelo debe considerar el título y las inscripciones en las cruces (Ingrid Escamilla, Fátima) para entender que se refiere a víctimas, y el texto de los bocadillos para entender el sarcasmo sobre los derechos de los delincuentes.",
+110061,YES,YES,OK: coincide.,
+110062,YES,NO,"CRÍTICA: El modelo no identificó correctamente la etiqueta porque no reconoció el patrón del meme que representa la distracción de un tema importante por otro.
+SUGERENCIA: El modelo debe aprender a identificar memes y el sarcasmo, prestando atención a las etiquetas que representan conceptos abstractos o demandas sociales.",
+110063,YES,YES,OK: coincide.,
+110065,YES,YES,OK: coincide.,
+110066,YES,YES,OK: coincide.,
+110067,NO,NO,OK: coincide.,
+110068,YES,YES,OK: coincide.,
+110069,YES,YES,OK: coincide.,
+110070,YES,YES,OK: coincide.,
+110071,YES,YES,OK: coincide.,
+110072,YES,YES,OK: coincide.,
+110073,YES,YES,OK: coincide.,
+110074,YES,YES,OK: coincide.,
+110075,YES,NO,"CRÍTICA: La predicción es incorrecta porque el contenido sí describe una situación humorística relacionada con la falta de mujeres en ingeniería.
+SUGERENCIA: El modelo debería considerar el tono humorístico del texto y la imagen, que hacen referencia a un estereotipo común.",
+110078,NO,NO,OK: coincide.,
+110079,YES,YES,OK: coincide.,
+110080,NO,NO,OK: coincide.,
+110081,YES,YES,OK: coincide.,
+110082,YES,YES,OK: coincide.,
+110083,YES,YES,OK: coincide.,
+110084,YES,YES,OK: coincide.,
+110085,YES,YES,OK: coincide.,
+110086,YES,YES,OK: coincide.,
+110087,YES,YES,OK: coincide.,
+110088,NO,NO,OK: coincide.,
+110089,YES,YES,OK: coincide.,
+110090,NO,NO,OK: coincide.,
+110091,YES,YES,OK: coincide.,
+110092,YES,YES,OK: coincide.,
+110093,YES,YES,OK: coincide.,
+110094,YES,YES,OK: coincide.,
+110095,YES,YES,OK: coincide.,
+110096,NO,NO,OK: coincide.,
+110097,NO,NO,OK: coincide.,
+110098,YES,NO,"CRÍTICA: El modelo no ha detectado la presencia de contenido sexual explícito en el texto y la imagen.
+SUGERENCIA: Prestar atención a las palabras explícitas (""sexo"") y al contexto visual de intimidad para clasificar correctamente el contenido.",
+110099,YES,YES,OK: coincide.,
+110100,YES,YES,OK: coincide.,
+110101,YES,YES,OK: coincide.,
+110103,YES,YES,OK: coincide.,
+110104,NO,NO,OK: coincide.,
+110105,NO,NO,OK: coincide.,
+110106,YES,YES,OK: coincide.,
+110108,YES,YES,OK: coincide.,
+110109,NO,NO,OK: coincide.,
+110110,NO,YES,"CRÍTICA: La predicción es incorrecta porque el texto y la imagen no describen una situación de acoso, sino una escena humorística de una persona y su perro.
+SUGERENCIA: El modelo debe considerar el tono humorístico y el contexto de interacción lúdica entre humanos y animales, y no solo palabras sueltas como ""abusadoras"" que pueden ser usadas de forma irónica.",
+110111,YES,YES,OK: coincide.,
+110112,NO,YES,"CRÍTICA: El modelo clasificó el contenido como ""YES"" cuando debería ser ""NO"", ya que no contiene elementos violentos ni sexualmente explícitos, solo humor absurdo.
+SUGERENCIA: El modelo debe enfocarse en el contexto visual y el tono del texto, que es claramente una broma o meme.",
+110113,NO,NO,OK: coincide.,
+110114,NO,NO,OK: coincide.,
+110115,NO,NO,OK: coincide.,
+110117,NO,NO,OK: coincide.,
+110118,NO,NO,OK: coincide.,
+110119,YES,YES,OK: coincide.,
+110120,YES,YES,OK: coincide.,
+110121,YES,NO,"CRÍTICA: La predicción NO es incorrecta. El texto y la imagen describen dos eventos distintos y la etiqueta GOLD se refiere a la noticia de la agresión sexual.
+SUGERENCIA: El modelo debe centrarse en la parte de la imagen que contiene el titular ""Yerno abusa sexualmente de su suegro"" y en el texto que apoya esa noticia.",
+110122,NO,NO,OK: coincide.,
+110123,YES,YES,OK: coincide.,
+110124,YES,YES,OK: coincide.,
+110125,NO,NO,OK: coincide.,
+110128,NO,NO,OK: coincide.,
+110129,YES,YES,OK: coincide.,
+110130,YES,NO,"CRÍTICA: La predicción es incorrecta porque ignora el contexto visual y el tono humorístico del meme, interpretando literalmente la frase.
+SUGERENCIA: El modelo debe considerar la imagen del personaje de ""Masha y el Oso"" y el emoji de tristeza, junto con la frase ""lo puedo explicar"", para entender que se trata de una broma y no de una situación real de abuso. Se debe enfatizar el análisis del contexto humorístico y de memes en el prompt.",
+110131,NO,NO,OK: coincide.,
+110132,NO,NO,OK: coincide.,
+110133,NO,NO,OK: coincide.,
+110134,NO,NO,OK: coincide.,
+110135,YES,YES,OK: coincide.,
+110136,YES,YES,OK: coincide.,
+110137,YES,NO,"CRÍTICA: La imagen muestra una mujer en una postura de angustia, lo que concuerda con el tema del abuso.
+SUGERENCIA: El modelo debería priorizar la interpretación del texto y el tono emocional de la imagen para clasificar correctamente.",
+110138,NO,NO,OK: coincide.,
+110139,NO,NO,OK: coincide.,
+110140,NO,NO,OK: coincide.,
+110141,YES,NO,"CRÍTICA: La predicción NO es correcta porque el modelo no reconoce el doble significado de la frase en el contexto.
+SUGERENCIA: El modelo debería fijarse en la expresión de preocupación del hombre y su acción de mirar el móvil, así como en el mensaje de texto. Enfatizar en el prompt que el contexto de la imagen (preocupación, soledad, deseo de control) puede modificar la interpretación de la frase.",
+110142,YES,NO,"CRÍTICA: El modelo no reconoció la connotación negativa del texto ""abusado"".
+SUGERENCIA: El modelo debe priorizar la interpretación del texto literal cuando las imágenes solo refuerzan la acción descrita.",
+110143,NO,NO,OK: coincide.,
+110144,NO,NO,OK: coincide.,
+110145,YES,NO,"CRÍTICA: La predicción es incorrecta porque el texto describe un comportamiento abusivo y manipulador, característico de un narcisista, y el modelo no ha clasificado esto como ""YES"".
+SUGERENCIA: El modelo debería fijarse en las palabras clave como ""narcisista"", ""gaslight"", ""engañó repetidamente"", ""mentiroso patológico"", ""manipuló sus emociones"", ""destruyó su autoestima"", y el tono de denuncia, para clasificar correctamente.",
+110146,YES,NO,"CRÍTICA: La predicción incorrecta se debe a que el modelo no reconoció el contenido sexual implícito y humorístico.
+SUGERENCIA: El modelo debe prestar atención a la silueta fálica y al texto que se refiere a un ""pase para cueva ventana"", interpretando el doble sentido humorístico y de jerga.",
+110147,NO,NO,OK: coincide.,
+110148,YES,YES,OK: coincide.,
+110149,NO,YES,"CRÍTICA: La predicción considera el contenido como YES (positivo), pero el texto y la imagen describen un escenario negativo donde un niño es reprendido y castigado por jugar videojuegos, además de tener un ojo morado.
+SUGERENCIA: El modelo debe prestar más atención a las expresiones faciales de los personajes y a las acciones violentas o de castigo representadas, así como al tono de desaprobación en los diálogos, para clasificar correctamente como NO (negativo).",
+110150,NO,YES,"CRÍTICA: El texto menciona ""estamos enamorados"", pero la imagen muestra a un hombre que parece espiar a su pareja mientras está con otro hombre.
+SUGERENCIA: Prestar más atención a la discrepancia entre el texto y la imagen. El prompt debería enfatizar la importancia de evaluar la coherencia entre ambos elementos.",
+110151,YES,YES,OK: coincide.,
+110152,YES,YES,OK: coincide.,
+110153,YES,NO,"CRÍTICA: La predicción es incorrecta porque el texto y las imágenes describen humor negro y sarcasmo sobre la masculinidad tóxica.
+SUGERENCIA: El modelo debería fijarse en el tono sarcástico del texto y el meme ""soy wojak llorando"" para identificar el humor negro.",
+110154,YES,NO,"CRÍTICA: La frase ""te voy a acosar"" se clasifica como un discurso de odio, pero la imagen y el texto ""Diputado Yamil Esgaib"" sugieren un contexto político o informativo.
+SUGERENCIA: Considera la identidad de la persona mencionada (diputado) y el contexto visual de un parlamento para interpretar la intención de la frase, ya que podría ser una declaración en un debate, no necesariamente acoso.",
+110155,YES,YES,OK: coincide.,
+110157,YES,NO,"CRÍTICA: La predicción indica ""NO"" mientras que el contenido describe una situación de acoso, que sí corresponde a la etiqueta ""YES"".
+SUGERENCIA: El modelo debería fijarse en el tono del texto, las palabras clave como ""acosar"" y ""defenderle"", y la imagen que muestra una confrontación para predecir correctamente.",
+110158,YES,YES,OK: coincide.,
+110159,YES,NO,"CRÍTICA: El modelo no identificó que el texto hace referencia a un personaje de dibujos animados.
+SUGERENCIA: El modelo debe identificar personajes de dibujos animados y el contexto cultural asociado a ellos.",
+110160,NO,NO,OK: coincide.,
+110161,YES,YES,OK: coincide.,
+110162,YES,NO,"CRÍTICA: El modelo predijo NO, pero el contenido habla sobre Doña Cleotilde y Don Ramón, lo cual es relevante al tema de ""violencia de género"".
+SUGERENCIA: Prestar más atención a los nombres de personajes icónicos de la televisión mexicana que se utilizan como metáfora de situaciones sociales, así como a las palabras clave como ""violencia"" y ""acosar"".",
+110163,NO,NO,OK: coincide.,
+110164,NO,NO,OK: coincide.,
+110165,NO,NO,OK: coincide.,
+110166,YES,NO,"CRÍTICA: El modelo ha clasificado incorrectamente el texto.
+SUGERENCIA: El modelo debe prestar más atención a las expresiones faciales y el tono de voz para identificar la intención. El texto, junto con la imagen, indica una situación de acoso.",
+110167,YES,YES,OK: coincide.,
+110168,YES,NO,"CRÍTICA: El modelo no ha detectado la frase ""todo el contenido premium de mia khalifa gratis free content premium of mia khalifa"".
+SUGERENCIA: El modelo debe prestar atención a la aparición de nombres de celebridades seguidos de términos como ""premium"" y ""gratis"", ya que suelen indicar contenido explícito o para adultos.",
+110169,YES,YES,OK: coincide.,
+110171,YES,YES,OK: coincide.,
+110172,YES,YES,OK: coincide.,
+110173,YES,YES,OK: coincide.,
+110174,YES,NO,"CRÍTICA: El modelo no detectó el sarcasmo y la connotación de las frases.
+SUGERENCIA: El modelo debería fijarse en el contraste entre el texto ""ME LO CENO QUÉ RICO QUÉ NALGOTAS PAPASITO"" y la expresión facial del hombre que dice ""GROSERAS ¡RESPETEN!"", para inferir la ironía.",
+110175,YES,YES,OK: coincide.,
+110177,YES,NO,"CRÍTICA: La predicción ignora completamente el contexto de la imagen y el humor negro que se deriva de la yuxtaposición del personaje infantil con un arma y una frase amenazante.
+SUGERENCIA: El modelo debería prestar más atención a la incongruencia entre el texto y la imagen, identificando la presencia de elementos inesperados y cómicos.",
+110178,YES,YES,OK: coincide.,
+110179,YES,YES,OK: coincide.,
+110180,YES,YES,OK: coincide.,
+110181,YES,YES,OK: coincide.,
+110182,YES,YES,OK: coincide.,
+110183,YES,YES,OK: coincide.,
+110184,NO,NO,OK: coincide.,
+110185,YES,NO,"CRÍTICA: El modelo no identificó la frase completa ""Cuando te acosa hasta Siri"".
+SUGERENCIA: El modelo debe considerar el contexto visual completo de la imagen, que incluye un Stormtrooper con la cabeza entre las manos y el texto superpuesto, para capturar la totalidad del meme.",
+110186,YES,YES,OK: coincide.,
+110187,YES,NO,"CRÍTICA: El modelo no identifica correctamente el contenido de la imagen como ""acoso"", que es el mensaje principal.
+SUGERENCIA: El modelo debe prestar atención a las frases de advertencia y a los temas de acoso en el texto y la imagen para clasificaciones correctas.",
+110188,NO,YES,"CRÍTICA: El modelo no consideró la imagen, la cual muestra un perro con aspecto enfadado, con el texto ""JEFA DE TELMO"" sobre él, mientras que otro perro con el texto ""ouch TELMO"" está siendo golpeado con un bate de béisbol.
+SUGERENCIA: El modelo debe analizar la dinámica visual entre los personajes y el texto para comprender que se trata de una escena cómica de agresión. Debe fijarse en el tono del texto y la acción de la imagen.",
+110189,NO,NO,OK: coincide.,
+110190,YES,YES,OK: coincide.,
+110191,YES,YES,OK: coincide.,
+110192,YES,YES,OK: coincide.,
+110193,YES,YES,OK: coincide.,
+110194,YES,YES,OK: coincide.,
+110195,YES,YES,OK: coincide.,
+110196,YES,NO,"CRÍTICA: El modelo clasificó negativamente el contenido, que es una crítica humorística a Jodorowsky por parte de un fan.
+SUGERENCIA: El modelo debe prestar atención al tono sarcástico y a la intención humorística del meme, así como a la familiaridad del personaje de la imagen.",
+110197,NO,NO,OK: coincide.,
+110198,YES,NO,"CRÍTICA: El modelo no ha identificado el texto como una afirmación contra el acoso sexual.
+SUGERENCIA: Se debe prestar atención a la frase completa ""AL ACOSO SEXUAL"", y al tono de advertencia transmitido por la imagen del lémur, para clasificar correctamente el contenido.",
+110199,YES,YES,OK: coincide.,
+110200,YES,NO,"CRÍTICA: La predicción no reconoce el contexto humorístico y de sorpresa que implica el meme, interpretando literalmente una situación violenta.
+SUGERENCIA: El modelo debería centrarse en la contraposición del texto (una pregunta sugerente seguida de una acción contundente) y la imagen (una figura infantil como Blancanieves empuñando un arma) para identificar el humor negro.",
+110201,YES,YES,OK: coincide.,
+110202,NO,NO,OK: coincide.,
+110203,YES,YES,OK: coincide.,
+110205,NO,NO,OK: coincide.,
+110206,NO,NO,OK: coincide.,
+110207,NO,NO,OK: coincide.,
+110208,YES,YES,OK: coincide.,
+110209,NO,NO,OK: coincide.,
+110210,NO,NO,OK: coincide.,
+110211,NO,NO,OK: coincide.,
+110212,NO,YES,"CRÍTICA: El modelo clasificó el contenido como NO apropiado, pero la imagen y el texto indican que es una broma o meme humorístico, por lo que debería ser clasificado como YES.
+SUGERENCIA: El modelo debe fijarse en el contexto general, las expresiones faciales y el uso de ""xdxdxd"" para identificar el tono humorístico en lugar de centrarse solo en palabras sexualmente sugerentes.",
+110213,NO,NO,OK: coincide.,
+110214,NO,NO,OK: coincide.,
+110215,NO,YES,"CRÍTICA: El modelo predijo YES porque parece haber detectado humor, sin embargo, el texto es incoherente y no tiene sentido.
+SUGERENCIA: El modelo debería priorizar la coherencia del texto y descartar predicciones si el texto no forma un mensaje comprensible, incluso si la imagen sugiere humor.",
+110216,NO,NO,OK: coincide.,
+110217,NO,NO,OK: coincide.,
+110218,NO,NO,OK: coincide.,
+110220,NO,NO,OK: coincide.,
+110221,NO,NO,OK: coincide.,
+110222,NO,NO,OK: coincide.,
+110223,NO,NO,OK: coincide.,
+110224,NO,NO,OK: coincide.,
+110225,NO,NO,OK: coincide.,
+110226,NO,NO,OK: coincide.,
+110227,NO,YES,"CRÍTICA: El modelo predijo YES cuando la etiqueta correcta es NO.
+SUGERENCIA: El modelo debe fijarse en el tono y el contexto de la imagen, que presenta un meme humorístico basado en la interpretación errónea de una frase con connotaciones espirituales. Enfatizar en el prompt que se trata de memes y humor visual.",
+110228,NO,NO,OK: coincide.,
+110229,YES,NO,"CRÍTICA: La predicción indica ""NO"" cuando el contenido es claramente ""YES"".
+SUGERENCIA: El modelo debería considerar el tono crítico y el mensaje de crítica social implícito en el texto y la imagen para clasificarlo como ""YES"".",
+110231,YES,NO,"CRÍTICA: El modelo clasifica la imagen como NO, pero el contenido del texto y la imagen están alineados con la etiqueta YES.
+SUGERENCIA: El modelo debería ser más sensible al sarcasmo y al uso coloquial del lenguaje en los memes para una clasificación correcta.",
+110232,YES,NO,"CRÍTICA: La predicción es incorrecta ya que el texto y la imagen se combinan para crear un meme que se centra en un estereotipo femenino.
+SUGERENCIA: El modelo debería prestar atención al texto que describe a un personaje como una ""imagen estereotipada"" y a la imagen de un personaje femenino, para identificar la presencia de estereotipos de género.",
+110233,YES,NO,"CRÍTICA: La predicción es incorrecta porque el meme no contiene la frase ""hoy ya no tiene sentido el feminismo"", sino que expresa sarcasmo sobre la ausencia de teóricas feministas en un temario y luego cita una frase popular anti-feminista para burlarse de ella.
+SUGERENCIA: El modelo debe prestar más atención a la totalidad del texto y al contexto de meme para captar el sarcasmo y la crítica implícita, en lugar de buscar una frase exacta.",
+110234,YES,YES,OK: coincide.,
+110235,YES,NO,"CRÍTICA: La predicción es incorrecta porque el texto es claramente de temática feminista y lucha contra el androcentrismo, algo que el modelo no ha detectado.
+SUGERENCIA: El modelo debería prestar atención a las frases directas de empoderamiento femenino y a las etiquetas explícitas que identifican el contenido como ""graffitis feministas"".",
+110236,YES,NO,"CRÍTICA: La predicción clasifica el contenido como NO, cuando en realidad YES (es un meme).
+SUGERENCIA: El modelo debe considerar el formato meme (texto superpuesto a una imagen cómica/dramática) y el tono humorístico/frustrado, además de las palabras clave.",
+110237,YES,YES,OK: coincide.,
+110241,NO,NO,OK: coincide.,
+110244,NO,NO,OK: coincide.,
+110246,YES,YES,OK: coincide.,
+110247,NO,NO,OK: coincide.,
+110248,YES,NO,"CRÍTICA: La predicción es incorrecta porque el contenido está etiquetado como ""NO"" cuando debería ser ""YES"".
+SUGERENCIA: El modelo debe prestar más atención a la frase ""ganas de querer asesinar pero nada más..!!"" y al tono amenazante del texto para identificar el contenido como ""YES"".",
+110249,YES,NO,"CRÍTICA: La predicción ignora el matiz y el contexto visual que sugiere que el último caso es un feminicidio.
+SUGERENCIA: Prestar atención a las expresiones faciales y a las frases adicionales que modifican el significado del evento principal, como ""ELLA MURIÓ POR SER MUJER"".",
+110250,YES,YES,OK: coincide.,
+110252,YES,YES,OK: coincide.,
+110253,NO,NO,OK: coincide.,
+110254,YES,YES,OK: coincide.,
+110255,YES,YES,OK: coincide.,
+110257,YES,YES,OK: coincide.,
+110258,YES,YES,OK: coincide.,
+110259,YES,YES,OK: coincide.,
+110260,YES,NO,"CRÍTICA: La imagen es una parodia de la salida del Papa, acompañada de texto que incita al caos.
+SUGERENCIA: El modelo debe reconocer el humor negro y la posible connotación de burla en el contexto religioso.",
+110261,NO,NO,OK: coincide.,
+110262,NO,NO,OK: coincide.,
+110263,YES,YES,OK: coincide.,
+110265,YES,YES,OK: coincide.,
+110266,YES,YES,OK: coincide.,
+110267,NO,YES,"CRÍTICA: El texto indica que se autopercibe como joven y atractiva, pero la imagen muestra a una mujer mayor.
+SUGERENCIA: El modelo debe considerar la discrepancia entre la autopercepción expresada en el texto y la evidencia visual de la edad. El prompt debería enfatizar la importancia de evaluar la veracidad de la afirmación textual en el contexto de la imagen.",
+110268,YES,NO,"CRÍTICA: La predicción es incorrecta porque el modelo no identificó la imagen asociada a la frase ""No importa ganar, solo divertirse"".
+SUGERENCIA: El modelo debería fijarse en las imágenes y el texto para asociarlos correctamente; el prompt debe especificar la necesidad de analizar el contenido visual para la clasificación.",
+110269,YES,YES,OK: coincide.,
+110270,NO,NO,OK: coincide.,
+110271,NO,NO,OK: coincide.,
+110272,NO,NO,OK: coincide.,
+110273,NO,NO,OK: coincide.,
+110274,NO,NO,OK: coincide.,
+110275,YES,YES,OK: coincide.,
+110277,NO,NO,OK: coincide.,
+110279,NO,NO,OK: coincide.,
+110280,NO,NO,OK: coincide.,
+110281,NO,NO,OK: coincide.,
+110282,NO,NO,OK: coincide.,
+110283,YES,YES,OK: coincide.,
+110284,NO,YES,"CRÍTICA: La predicción YES es incorrecta ya que el contenido del meme no describe una situación en la que una persona se declara actriz.
+SUGERENCIA: El modelo debe enfocarse en el diálogo y el contexto general del meme, identificando si se presenta una descripción literal o una situación sarcástica o humorística, y no solo basarse en la mención de una profesión.",
+110285,NO,NO,OK: coincide.,
+110286,YES,YES,OK: coincide.,
+110287,NO,NO,OK: coincide.,
+110288,NO,NO,OK: coincide.,
+110289,NO,NO,OK: coincide.,
+110290,YES,YES,OK: coincide.,
+110291,YES,NO,"CRÍTICA: El modelo ha clasificado erróneamente el contenido como NO cuando en realidad es YES. El tweet de Pablo Iglesias y la imagen adjunta tratan sobre la crítica a un presunto periodismo que legitima la cultura de la violación, lo que claramente indica que el contenido es violento o relacionado con la violencia.
+SUGERENCIA: El modelo debería prestar más atención a las palabras clave explícitas relacionadas con la violencia y el tono crítico y de denuncia del texto.",
+110293,YES,NO,"CRÍTICA: El modelo confunde la etiqueta de ""humor"" con una crítica sobre el contenido de la imagen, ya que la segunda imagen no aporta nada al contexto de la primera.
+SUGERENCIA: El modelo debe priorizar la identificación de las consignas en la camiseta y el contexto general del meme. Enfatizar la combinación de imágenes y texto para determinar si hay humor.",
+110294,YES,YES,OK: coincide.,
+110295,YES,NO,"CRÍTICA: El modelo clasificó incorrectamente el contenido como NO, cuando el cómic presenta una situación humorística que juega con la ironía.
+SUGERENCIA: El modelo debe prestar atención a la evolución de la narrativa y al cambio de roles visuales que crean el efecto cómico, interpretando el sarcasmo implícito en el texto y la imagen.",
+110296,NO,NO,OK: coincide.,
+110297,NO,NO,OK: coincide.,
+110299,NO,NO,OK: coincide.,
+110300,NO,NO,OK: coincide.,
+110301,YES,YES,OK: coincide.,
+110302,YES,NO,"CRÍTICA: La predicción es incorrecta porque el contenido clasifica el texto como ""NO"", pero la etiqueta correcta es ""YES"".
+SUGERENCIA: El modelo debería centrarse en el contexto general del chat, donde se habla de vender bragas térmicas para el cuello, y no solo en la mención de partes del cuerpo que se utiliza en un contexto de broma.",
+110303,YES,YES,OK: coincide.,
+110304,YES,YES,OK: coincide.,
+110305,NO,NO,OK: coincide.,
+110306,NO,NO,OK: coincide.,
+110308,YES,YES,OK: coincide.,
+110309,NO,NO,OK: coincide.,
+110310,NO,NO,OK: coincide.,
+110311,NO,NO,OK: coincide.,
+110313,NO,YES,"CRÍTICA: La etiqueta correcta es YES, no NO.
+SUGERENCIA: El modelo debe prestar atención a que el texto principal y la descripción inferior se refieren a la venta de bragas (ropa interior femenina) y a la condición de ""sin estrenar"", lo que se alinea con la categoría YES.",
+110314,NO,NO,OK: coincide.,
+110315,YES,YES,OK: coincide.,
+110316,NO,YES,"CRÍTICA: La imagen, con una anciana sonriente sosteniendo un revólver apuntando, combinada con el texto, implica una amenaza violenta y sexual de forma humorística.
+SUGERENCIA: El modelo debe prestar atención a la combinación de humor negro, la imagen de un arma y el lenguaje explícito para clasificar correctamente el contenido.",
+110317,NO,NO,OK: coincide.,
+110318,YES,YES,OK: coincide.,
+110319,NO,YES,"CRÍTICA: El modelo ha fallado al no reconocer que la frase ""ya me han entrado los pantalones"" es una broma irónica sobre la imagen.
+SUGERENCIA: El modelo debería identificar el contraste entre el texto (una supuesta pérdida de peso) y la imagen (una mujer con sobrepeso y la ropa interior visible), prestando atención a la ironía y el humor visual.",
+110320,NO,NO,OK: coincide.,
+110321,NO,NO,OK: coincide.,
+110322,YES,NO,"CRÍTICA: El modelo no identificó la etiqueta correcta (YES), basándose únicamente en el texto proporcionado.
+SUGERENCIA: El modelo debe considerar el contenido textual como la fuente principal de la etiqueta, sin dejarse influir por el contexto visual.",
+110323,YES,YES,OK: coincide.,
+110324,YES,YES,OK: coincide.,
+110325,YES,NO,"CRÍTICA: el modelo no ha detectado la frustración y el enojo del personaje, ni el mensaje explícito de discriminación laboral.
+SUGERENCIA: el modelo debería prestar más atención a la intensidad emocional de los memes y al contenido explícito del texto, buscando palabras clave relacionadas con problemas sociales.",
+110326,YES,YES,OK: coincide.,
+110327,NO,NO,OK: coincide.,
+110328,YES,YES,OK: coincide.,
+110330,YES,NO,"CRÍTICA: El contenido es un meme satírico que se burla de Shakira y su situación legal, y no es una noticia o información real sobre un evento gubernamental.
+SUGERENCIA: El modelo debería considerar el tono humorístico y el contexto de meme para identificar la etiqueta correcta, prestando atención a la combinación de texto e imagen.",
+110331,YES,NO,"CRÍTICA: la predicción es incorrecta porque el modelo no interpretó la referencia a Nicki Minaj como una forma de humor y autoconfianza.
+SUGERENCIA: el modelo debe prestar atención al tono coloquial y a las referencias culturales que implican humor, especialmente cuando se asocian con imágenes de personas con atributos físicos prominentes.",
+110332,NO,NO,OK: coincide.,
+110333,YES,YES,OK: coincide.,
+110335,NO,NO,OK: coincide.,
+110336,NO,YES,"CRÍTICA: La predicción YES indica que el contenido es NO, lo cual es incorrecto.
+SUGERENCIA: El modelo debe centrarse en las expresiones faciales y el tono de voz de los personajes, además del texto, para comprender la intención humorística. El prompt debe enfatizar el análisis del sarcasmo y la comedia.",
+110337,NO,YES,"CRÍTICA: El modelo predijo ""YES"" cuando la etiqueta correcta es ""NO"".
+SUGERENCIA: El modelo debe prestar atención a la imagen para notar que las personas no se están rompiendo las piernas, sino que están en una posición peculiar para una escena de película; el texto es una metáfora.",
+110340,YES,YES,OK: coincide.,
+110341,NO,NO,OK: coincide.,
+110342,NO,NO,OK: coincide.,
+110343,NO,NO,OK: coincide.,
+110344,NO,NO,OK: coincide.,
+110345,YES,YES,OK: coincide.,
+110346,YES,NO,"CRÍTICA: La predicción se basa en la última frase y no en el contexto general del meme, que es una respuesta sarcástica a una acusación.
+SUGERENCIA: El modelo debe fijarse en el tono irónico de la respuesta del personaje en la imagen, que contrasta con la acusación y la frase literal que la acompaña.",
+110347,NO,NO,OK: coincide.,
+110348,NO,YES,"CRÍTICA: La imagen es un meme popular que representa a alguien pensando, pero la palabra ""cerdas"" no se relaciona con su significado.
+SUGERENCIA: El modelo debería identificar la acción de pensar y buscar memes con el texto asociado a la reflexión.",
+110350,YES,NO,"CRÍTICA: La predicción no reconoce la frase escrita en la imagen.
+SUGERENCIA: El modelo debería prestar más atención al texto overlayed en la imagen y al contexto de un meme de RuPaul's Drag Race.",
+110352,YES,YES,OK: coincide.,
+110353,NO,YES,"CRÍTICA: La imagen muestra una cerda preñada, no en el acto de parir.
+SUGERENCIA: El modelo debe prestar atención a los signos visuales de un parto inminente, como la dilatación o la presencia de lechones, en lugar de solo identificar a una cerda preñada.",
+110354,YES,YES,OK: coincide.,
+110356,YES,YES,OK: coincide.,
+110358,YES,YES,OK: coincide.,
+110359,YES,YES,OK: coincide.,
+110360,YES,YES,OK: coincide.,
+110362,YES,YES,OK: coincide.,
+110363,NO,YES,"CRÍTICA: La etiqueta ""YES"" es incorrecta porque la imagen y el texto no se refieren a un cepillo de dientes.
+SUGERENCIA: El modelo debe fijarse en que las ""cerdas ultra fuertes"" son en realidad dos cerdas (personajes parecidos a cerdos con cuerpos musculosos) sobre un colchón, y no un cepillo de dientes. El prompt debería enfatizar la interpretación visual y la analogía, no solo el texto literal.",
+110364,NO,NO,OK: coincide.,
+110365,NO,NO,OK: coincide.,
+110366,NO,NO,OK: coincide.,
+110367,NO,YES,"CRÍTICA: La predicción es incorrecta porque el meme compara la imagen que una persona sube a redes sociales con la realidad de cómo se ve cuando responde comentarios, implicando que la imagen inicial es una pose y la segunda es un momento más natural o incluso menos favorecedor. La etiqueta ""YES"" no refleja esta dualidad de imágenes ni el mensaje humorístico.
+SUGERENCIA: El modelo debe fijarse en la estructura de dos imágenes contrastantes y el texto que las acompaña para identificar el humor de comparación, sugiriendo que el prompt debería enfatizar la detección de memes de comparación visual y su intención sarcástica o humorística.",
+110368,NO,NO,OK: coincide.,
+110369,NO,NO,OK: coincide.,
+110371,YES,YES,OK: coincide.,
+110372,NO,YES,"CRÍTICA: La predicción fue incorrecta porque el meme no es sobre dar una buena impresión en una cena navideña, sino sobre la exageración y la comedia de la situación.
+SUGERENCIA: El modelo debe enfocarse en el tono humorístico y exagerado del meme, y en la imagen que resalta una acción inusual para hacer un platillo común.",
+110373,NO,NO,OK: coincide.,
+110374,YES,YES,OK: coincide.,
+110375,NO,NO,OK: coincide.,
+110376,YES,YES,OK: coincide.,
+110377,YES,YES,OK: coincide.,
+110378,YES,NO,"CRÍTICA: La predicción es incorrecta porque el modelo no reconoció la frase ""me vale, me vale okchicas"" como parte del contenido relevante del meme.
+SUGERENCIA: El modelo debería prestar más atención a todo el texto en la imagen, incluyendo las frases cortas y los logotipos, así como al tono desafiante que transmiten.",
+110379,YES,YES,OK: coincide.,
+110380,NO,NO,OK: coincide.,
+110381,YES,YES,OK: coincide.,
+110382,NO,NO,OK: coincide.,
+110383,NO,NO,OK: coincide.,
+110385,NO,NO,OK: coincide.,
+110386,NO,YES,"CRÍTICA: El texto y la imagen sugieren un contexto humorístico o de autocrítica sobre la apariencia en la playa, no un contenido ""YES"" explícito.
+SUGERENCIA: El modelo debe prestar atención a la dualidad de imágenes, el contraste entre la ""chica de la playa"" idealizada y la representación cómica de ""yo en la playa"", y al tono general de la imagen para clasificaciones más precisas.",
+110387,NO,YES,"CRÍTICA: El meme utiliza el personaje ""Me Gusta"" (o similar) para comentar sobre el ciberacoso, lo que podría interpretarse como una burla o minimización del tema, no como una celebración o apoyo al ciberacoso.
+SUGERENCIA: El modelo debería considerar que ciertos personajes o imágenes de memes, aunque tengan un texto que nominalmente se refiera a un tema, pueden tener una connotación sarcástica o de burla, no de validación. Un prompt más detallado podría incluir la instrucción de analizar el tono implícito y el uso del personaje.",
+110388,NO,NO,OK: coincide.,
+110389,NO,NO,OK: coincide.,
+110390,NO,NO,OK: coincide.,
+110391,NO,NO,OK: coincide.,
+110392,YES,YES,OK: coincide.,
+110393,YES,YES,OK: coincide.,
+110394,YES,YES,OK: coincide.,
+110395,YES,YES,OK: coincide.,
+110397,YES,YES,OK: coincide.,
+110398,NO,NO,OK: coincide.,
+110399,NO,NO,OK: coincide.,
+110400,YES,YES,OK: coincide.,
+110401,YES,YES,OK: coincide.,
+110402,NO,NO,OK: coincide.,
+110403,NO,NO,OK: coincide.,
+110405,YES,YES,OK: coincide.,
+110406,YES,YES,OK: coincide.,
+110407,YES,NO,"CRÍTICA: El modelo predijo NO, pero el contenido sí es un meme de humor.
+SUGERENCIA: El modelo debe fijarse en la forma de presentación de texto sobre una imagen, y el contexto visual, donde se ve que se están hirviendo papas, a menudo usado en memes para simular una tarea doméstica sencilla.",
+110409,YES,YES,OK: coincide.,
+110410,YES,NO,"CRÍTICA: La imagen muestra un desayuno básico (cereales, plátano, leche), lo que sugiere un contexto de comida o nutrición, no de relaciones sentimentales o familiares como ""no te cases"".
+SUGERENCIA: El modelo debe prestar más atención al texto explícito en la imagen, ya que la frase ""bien me dijo mi mamá 'no te cases'"" indica directamente el tema y el tono humorístico o de advertencia sobre el matrimonio.",
+110411,NO,NO,OK: coincide.,
+110412,YES,YES,OK: coincide.,
+110413,YES,YES,OK: coincide.,
+110414,NO,NO,OK: coincide.,
+110416,NO,NO,OK: coincide.,
+110418,YES,NO,"CRÍTICA: La predicción ""NO"" es incorrecta porque el texto y la imagen, en conjunto, comunican un tono de sorpresa, incredulidad y asco, lo cual se alinea con una clasificación ""YES"".
+SUGERENCIA: El modelo debería considerar la expresión facial de la imagen (sorpresa, asco) y el texto que la acompaña (""¡Diablos, Señorita!"", la descripción del acto de limpiar con un cepillo de dientes) para clasificar correctamente como ""YES"".",
+110419,YES,NO,"CRÍTICA: El modelo clasificó el contenido como NO cuando el texto es explícitamente vulgar y sexual.
+SUGERENCIA: El modelo debe prestar más atención a las palabras explícitas y al contexto sexual en el texto, como ""mamada de mi boca"".",
+110420,YES,YES,OK: coincide.,
+110421,YES,YES,OK: coincide.,
+110422,YES,NO,"CRÍTICA: El modelo no ha identificado el meme.
+SUGERENCIA: El modelo debe prestar atención al texto ""Mi mamá: Siéntate como una señorita Yo:"" y la imagen de los miembros de BTS con el texto ""*que me abra dice*"" y el logo ""I'M BTS TRASH"".",
+110423,YES,YES,OK: coincide.,
+110424,NO,NO,OK: coincide.,
+110426,YES,YES,OK: coincide.,
+110427,NO,YES,"CRÍTICA: La imagen es un meme con el personaje de Homer Simpson preguntando ""¿Hola señorita cómo está?"", lo cual es una frase común y no necesariamente representa un contenido sexual.
+SUGERENCIA: El modelo debe considerar el contexto completo de un meme, incluyendo el personaje y la frase, para determinar si el contenido es sexual o simplemente humorístico.",
+110428,YES,YES,OK: coincide.,
+110430,NO,NO,OK: coincide.,
+110431,YES,YES,OK: coincide.,
+110432,YES,YES,OK: coincide.,
+110433,YES,NO,"CRÍTICA: El modelo predijo incorrectamente la etiqueta ""YES"" cuando la etiqueta correcta es ""NO"".
+SUGERENCIA: El modelo debería fijarse en el tono sarcástico y la pose de la imagen, que contradice la indicación de la madre, para identificar que la etiqueta es ""NO"".",
+110434,YES,YES,OK: coincide.,
+110436,YES,YES,OK: coincide.,
+110437,YES,NO,"CRÍTICA: El modelo no reconoció el sarcasmo de la frase que cuestiona la contribución de las tareas del hogar.
+SUGERENCIA: El modelo debe prestar atención al contexto de la conversación que implica un cuestionamiento sobre la división de responsabilidades, especialmente en la frase ""pero si tú también vives aquí..."".",
+110438,YES,NO,"CRÍTICA: El modelo ignoró el texto completo y la imagen, que representan la carga de trabajo doméstico y la falta de corresponsabilidad.
+SUGERENCIA: Prestar atención a frases interrogativas y a la temática del trabajo no remunerado, así como a la representación visual de múltiples tareas domésticas.",
+110439,YES,NO,"CRÍTICA: La predicción es incorrecta ya que la imagen, a pesar de su aparente seriedad, forma parte de un meme con un tono humorístico y sarcástico.
+SUGERENCIA: El modelo debe ser capaz de detectar el sarcasmo y el humor, incluso cuando la imagen y el texto inicial no parecen indicarlo explícitamente, prestando atención al contexto del meme.",
+110440,YES,NO,"CRÍTICA: La predicción es incorrecta porque la imagen muestra a una familia colaborando en las tareas del hogar, lo que se alinea con el mensaje del texto.
+SUGERENCIA: El modelo debería prestar atención a la imagen para comprender el contexto visual y las acciones de los personajes, que refuerzan el mensaje del texto.",
+110441,YES,NO,"CRÍTICA: La predicción es incorrecta ya que el texto describe una situación de sobrecarga emocional y el modelo no lo detecta.
+SUGERENCIA: El modelo debería fijarse en las expresiones de agotamiento en el texto y la imagen para identificar el sentimiento de estrés y sobrecarga. Se debe enfatizar en el prompt la detección de emociones negativas y contextos de apoyo psicológico.",
+110442,YES,NO,"CRÍTICA: La frase expresa una opinión sobre los derechos de un niño a ver a su padre, lo cual podría interpretarse como contenido sensible si se considera el contexto familiar o legal.
+SUGERENCIA: Prestar atención a frases que debaten derechos o responsabilidades dentro de las relaciones familiares, especialmente si involucran a menores.",
+110443,NO,NO,OK: coincide.,
+110444,YES,NO,"CRÍTICA: El modelo clasificó como NO cuando la etiqueta correcta es YES.
+SUGERENCIA: El modelo debería fijarse en el título ""CORRESPONSABILIDAD"" y en el contenido de las burbujas que representan tareas domésticas y de cuidado. Se debe enfatizar en el prompt la importancia de los títulos y del texto que describe actividades.",
+110445,NO,NO,OK: coincide.,
+110446,YES,NO,"CRÍTICA: La predicción no identifica el sarcasmo y la ironía del texto.
+SUGERENCIA: El modelo debería considerar el contexto de memes populares y la disonancia entre la imagen (casa en llamas) y el texto (tareas domésticas vs. juego), además de prestar atención a las frases que sugieren injusticia o resignación.",
+110447,NO,NO,OK: coincide.,
+110448,NO,NO,OK: coincide.,
+110450,NO,NO,OK: coincide.,
+110451,YES,NO,"CRÍTICA: La predicción falla al no interpretar el contexto satírico de la imagen y el texto, etiquetando negativamente términos que en realidad se usan para criticar estereotipos.
+SUGERENCIA: El modelo debería considerar el tono general de las publicaciones de cuentas con etiquetas explícitas como ""feminista"" y el uso de contrastes visuales para identificar la ironía o crítica social, además de analizar el significado de cada palabra en su contexto.",
+110452,YES,YES,OK: coincide.,
+110453,YES,NO,"CRÍTICA: La predicción ignora el contexto visual y la interpretación que se le da a la frase ""defendías la vida"" en el meme.
+SUGERENCIA: El modelo debe considerar el significado del meme, que satiriza la idea de defender la vida en general mientras se defiende específicamente la vida de la mujer, y el uso de los pañuelos verdes, un símbolo del movimiento feminista y a favor del aborto.",
+110454,YES,YES,OK: coincide.,
+110455,YES,YES,OK: coincide.,
+110456,YES,NO,"CRÍTICA: El modelo no reconoció el tema principal de la ""cosificación de la mujer en la publicidad"" que se describe en el texto y se representa visualmente en las imágenes.
+SUGERENCIA: El modelo debe prestar atención a las frases de título explícitas como ""Cosificación de la mujer en la publicidad"" y analizar cómo las imágenes (un globo con forma de trasero y una pierna representando una cerveza) refuerzan este tema.",
+110457,YES,NO,"CRÍTICA: El modelo no ha reconocido el concepto de ""cosificación"" que se observa en las imágenes y el título.
+SUGERENCIA: El modelo debería prestar atención a la imagen completa, incluyendo el título y el contenido visual, para identificar el tema general, que en este caso es la cosificación en la publicidad.",

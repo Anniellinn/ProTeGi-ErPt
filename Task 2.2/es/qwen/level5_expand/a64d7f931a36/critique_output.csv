@@ -1,0 +1,418 @@
+id,gold,pred_task1,critique,image_path
+111366,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111366.jpeg
+110743,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta — el texto usa una evaluación negativa y un insulto (""no soy estrecha"") con tono sarcástico/despectivo, no una instrucción directa.  
+SUGERENCIA: Priorizar detección de adjetivos despectivos, tono acusatorio y humor sarcástico en el texto y la superposición del meme, y enfatizar evaluación personal en el prompt.",EXIST 2025 Memes Dataset/training/memes/110743.jpeg
+111394,DIRECT,-,"CRÍTICA: La predicción falló al etiquetar como no sexismo; el texto y la imagen promueven y dirigen un mensaje afirmativo hacia las mujeres (“mujeres luchadoras”, “por nuestras tradiciones”, hashtag), es una declaración directa.  
+SUGERENCIA: Fijarse en verbos/etiquetas encomiásticas (“luchan”, “nosotros”), tono exhortativo y elementos visuales positivos (grupo de mujeres celebradas) y priorizar esos indicadores en el prompt.",EXIST 2025 Memes Dataset/training/memes/111394.jpeg
+111912,-,DIRECT,"CRÍTICA: La predicción es incorrecta: el comentario es una generalización sobre roles de género y no contiene un ataque directo u orden a una persona concreta.  
+SUGERENCIA: Fijarse en indicadores como imperativos, insultos dirigidos a segunda persona y tono amenazante; distinguir generalizaciones coloquiales de mensajes directos y usar la imagen solo como contexto.",EXIST 2025 Memes Dataset/training/memes/111912.jpeg
+110850,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto y la imagen transmiten una valoración sarcástica y crítica hacia el hombre, no una instrucción o petición directa.  
+SUGERENCIA: Fijarse en tono sarcástico/valorativo (""cuando no le dejas...""), palabras de burla y gestos (Homer enfadado, Lisa triunfante); pedir al modelo detectar juicio/opinión.",EXIST 2025 Memes Dataset/training/memes/110850.jpeg
+110192,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto — el meme emite un juicio comparativo y estereotípico sobre cómo se perciben saludos según el género (""acoso"" vs ""halago""), no solo una instrucción directa.  
+SUGERENCIA: Fijarse en marcadores como ""Para las mujeres/Para los hombres"", etiquetas evaluativas (“acoso”, “halago”), contraste visual y tono sarcástico; enfatizar en el prompt detección de juicios y estereotipos.",EXIST 2025 Memes Dataset/training/memes/110192.jpeg
+110006,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110006.jpeg
+110885,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110885.jpeg
+111504,-,DIRECT,"CRÍTICA: Incorrecto, el texto e imagen expresan una autoinsulto informal dirigido a una persona, no un ataque sexista ni juicio sobre un grupo protegido.  
+SUGERENCIA: Fijarse en el destinatario y objetivo del insulto (autorreferencia vs grupo/sexo); priorizar palabras clave como ""soy"" y contexto visual de individuo para distinguir DIRECT de no-sexismo.",EXIST 2025 Memes Dataset/training/memes/111504.jpeg
+110482,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110482.jpeg
+111352,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111352.jpeg
+110534,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110534.png
+111043,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT falla porque el texto y la imagen transmiten juicio sobre el padre (p. ej. ""siempre me manda"") y una queja evaluativa hacia la desigualdad doméstica, no una instrucción directa.  
+SUGERENCIA: Fíjate en marcadores como ""siempre"", tono reclamatorio, hashtags de corresponsabilidad y la expresión facial/imagen meme que indican crítica; pide al modelo priorizar lenguaje evaluativo sobre comandos.",EXIST 2025 Memes Dataset/training/memes/111043.jpeg
+111420,-,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta según GOLD porque, aunque aparece el insulto ""mujer"", el caso fue anotado como no sexista; el modelo confundió insulto individual con discurso de género.  
+SUGERENCIA: Revisar si el término se dirige a una persona concreta o al grupo ""mujeres"", usar detección de palabras clave (""mujer"", ""mujeres""), tono e indicios visuales de generalización.",EXIST 2025 Memes Dataset/training/memes/111420.jpeg
+111604,DIRECT,-,"CRÍTICA: Incorrecto: el texto usa una instrucción/exclusión directa (""en ésta casa nadie llega embarazada""), tono imperativo que obliga o prohíbe, por lo que corresponde DIRECT.  
+SUGERENCIA: Fijarse en verbos imperativos/exclusivos (""nadie llega embarazada"") y en el tono autoritario; en el prompt enfatizar detección de órdenes/prohibiciones y contexto visual que refuerza la broma.",EXIST 2025 Memes Dataset/training/memes/111604.jpeg
+111513,JUDGEMENTAL,-,"CRÍTICA: La predicción falla: el texto replica y caricaturiza el habla de la persona, con tono burlesco y la imagen muestra expresión de burla, lo que constituye juicio y desdén (JUDGEMENTAL).  
+SUGERENCIA: Revisar detección de tono burlón, palabras repetidas/distorsionadas y expresiones faciales; en el prompt enfatizar ""burlón/irónico"" y señalizar parodia de habla.",EXIST 2025 Memes Dataset/training/memes/111513.jpeg
+111167,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT falla porque el texto e imagen ridiculizan explícitamente a ""las mujeres"" y expresan juicio negativo y burla, por lo que es claramente JUDGEMENTAL.  
+SUGERENCIA: Fijarse en palabras objetivo (""las mujeres""), tono despectivo (""lo que hacen..."") y elementos visuales antropomórficos que humillan; enfatizar detección de generalizaciones y burla en el prompt.",EXIST 2025 Memes Dataset/training/memes/111167.jpeg
+111051,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111051.jpeg
+111905,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111905.jpeg
+111094,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111094.jpeg
+110750,-,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta: el texto denuncia que no respetar el espacio virtual de las mujeres ""es violencia"", es una afirmación/denuncia, no un ataque o insulto dirigido, por eso no debe clasificarse como JUDGEMENTAL.  
+SUGERENCIA: Fijarse en el tono declarativo y la ausencia de insultos o descalificaciones; distinguir afirmaciones de denuncia (""es violencia"") de lenguaje ofensivo o adoctrinador y recalibrar el prompt para enfatizar esa diferencia.",EXIST 2025 Memes Dataset/training/memes/110750.jpeg
+111339,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111339.jpeg
+111185,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto — el texto pregunta la orientación sexual (""¿lesbiana?"") con tono condescendiente, por eso es un juicio hacia la persona, no una instrucción directa.  
+SUGERENCIA: Enfocar en palabras clave (""lesbiana"", ""ay cielo""), el tono condescendiente y la escena visual (dos mujeres íntimas) para detectar clasificaciones JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/111185.jpeg
+110201,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es errónea porque el texto/meme emite una valoración colectiva y moralizante sobre los hombres como víctimas (""también nos acosan""), con tono sarcástico/condescendiente.  
+SUGERENCIA: Fijarse en palabras como ""también"" y el tono del meme (SpongeBob satírico), priorizar detección de juicio generalizante y sarcasmo en el prompt.",EXIST 2025 Memes Dataset/training/memes/110201.jpeg
+111095,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111095.jpeg
+110665,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110665.jpeg
+111450,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto e imagen contienen insultos y juicios morales (""tu mujer sumisa"", ""pendejo y machista"") dirigidos a la persona, no instrucciones ni pedidos directos.  
+SUGERENCIA: Fijarse en adjetivos insultantes y tono moralizador, y en la presencia de humillación pública y datos personales en la imagen; enfatizar en el prompt detección de juicios y descalificaciones.",EXIST 2025 Memes Dataset/training/memes/111450.jpeg
+110008,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT falla porque el texto y la imagen ridiculizan y generalizan a las mujeres (""nadie les regala ni un chicle"", tono sarcástico), siendo un juicio despectivo, no una simple instrucción.  
+SUGERENCIA: Priorizar detección de tono sarcástico/derogatorio, palabras de desprecio y caricaturas visuales; en el prompt enfatizar señales de burla y generalización hacia un grupo.",EXIST 2025 Memes Dataset/training/memes/110008.jpeg
+111033,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111033.jpeg
+111651,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111651.jpeg
+111681,-,JUDGEMENTAL,"CRÍTICA: Incorrecta — el texto declara un hecho y demanda investigación (""un beso sin consentimiento es violencia sexual""), no emite juicio despectivo sobre alguien, por lo que no es JUDGEMENTAL.  
+SUGERENCIA: Enfocar en palabras clave (""es violencia sexual"", ""investigación"", ""responsabilidades"") y en tono normativo/informativo; en el prompt pedir distinguir declaraciones de hechos/denuncia de ataques personales.",EXIST 2025 Memes Dataset/training/memes/111681.jpeg
+110684,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110684.jpeg
+111710,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111710.jpeg
+111740,-,DIRECT,"CRÍTICA: La predicción ""DIRECT"" es incorrecta porque el texto e imagen muestran humor sobre celebraciones (""feliz día"", ""¿ese día existe?"") sin insultos, ataques ni juicios dirigidos contra un sexo.  
+SUGERENCIA: Fijarse en palabras neutrales y tono humorístico, y en señales visuales (caras neutras, pastel) y priorizar la ausencia de insultos o generalizaciones antes de marcar sexismo.",EXIST 2025 Memes Dataset/training/memes/111740.jpeg
+110229,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110229.jpeg
+110072,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110072.jpeg
+111923,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111923.jpeg
+110139,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110139.jpeg
+110329,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110329.jpeg
+110527,-,JUDGEMENTAL,"CRÍTICA: Incorrecta — el texto y la imagen son una protesta contra la cultura de la violación y buscan cambiar comportamientos, no un ataque valorativo hacia un grupo concreto; es contenido crítico/activista, no juicios personales.  
+SUGERENCIA: El modelo debe priorizar palabras clave como ""enseña a las mujeres"", ""no ser violadas"", ""no violar""/""no es no"" y el contexto visual de pancarta-protesta para reconocer tono reivindicativo y etiquetar como no sexista.",EXIST 2025 Memes Dataset/training/memes/110527.png
+111444,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111444.jpeg
+111655,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111655.jpeg
+110283,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el meme contiene insultos directos (""puta"", ""zorra"") y una orden degradante (""¡a fregar!""), lo que constituye un juicio/descalificación hacia alguien.  
+SUGERENCIA: Fíjate en palabras insultantes, tono despectivo y el texto superpuesto del meme; enfatiza en el prompt la detección de lenguaje abusivo y juicio personal.",EXIST 2025 Memes Dataset/training/memes/110283.jpeg
+110276,-,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto e imagen relatan hechos de violencia y victimización sin emitir juicios generales ni evaluaciones hacia alguien, sólo sarcasmo dirigido a ""Winston"".  
+SUGERENCIA: Fijarse en palabras clave (""me golpearon"",""me mataron""), tono narrativo de víctima y ausencia de adjetivos valorativos; enfatizar en el prompt distinguir relatos de violencia de opiniones evaluativas.",EXIST 2025 Memes Dataset/training/memes/110276.jpeg
+112019,-,DIRECT,"- CRÍTICA: La etiqueta DIRECT es incorrecta: el texto ""zorra feliz"" va con una imagen de un animal/meme y no parece un insulto dirigido a una persona.  
+- SUGERENCIA: Fijarse en el contexto visual (animal dibujado, tono humorístico, ausencia de objetivo humano) y en la intención literal; enfatizar detección de objetivo y tono en el prompt.",EXIST 2025 Memes Dataset/training/memes/112019.jpeg
+111194,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111194.jpeg
+111679,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111679.jpeg
+111349,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111349.jpeg
+110907,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110907.jpeg
+111666,JUDGEMENTAL,-,"CRÍTICA: La predicción falla porque el texto generaliza y menosprecia a las mujeres (""jamás he visto a una mujer así"", ""debe ser algo terrible""), mostrando un tono crítico y valorativo hacia su sexo.  
+SUGERENCIA: Fijarse en palabras absolutas y despectivas (""jamás"", ""terrible"", ""rechazo"", ""severa"") y en el contexto de diálogo/imágenes que generalizan sobre ""mujer""; enfatizar en el prompt detección de juicios evaluativos contra el sexo.",EXIST 2025 Memes Dataset/training/memes/111666.jpeg
+110944,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110944.jpeg
+110668,DIRECT,JUDGEMENTAL,"CRÍTICA: La etiqueta JUDGEMENTAL es incorrecta: el texto y la imagen expresan una respuesta desafiante (""¡¿y qué?!"") defendiendo ser enfermero varón, no un juicio sobre otra persona.  
+SUGERENCIA: Fíjate en palabras clave de confrontación/defensa (""¿y qué"", ""¡...!"") y en el tono visual de reivindicación; en el prompt enfatiza distinguir ataques evaluativos de respuestas directas y desafiantes.",EXIST 2025 Memes Dataset/training/memes/110668.jpeg
+110730,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT falla porque el texto usa juicio despectivo (""mi género más odiado"", sarcasmo) dirigido a mujeres trans, es una evaluación negativa, no una instrucción directa.  
+SUGERENCIA: Priorizar señales lingüísticas de valoración/odio (""odiado"", ""no existía""), tono sarcástico y objetivo grupal en la imagen; ajustar el prompt a detectar lenguaje juicioso/denigrante.",EXIST 2025 Memes Dataset/training/memes/110730.jpeg
+110188,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110188.png
+111423,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta — el texto e imagen generalizan y ridiculizan (""cosas de mujeres""), por tanto es un juicio despectivo, no una instrucción directa.
+SUGERENCIA: Fíjate en palabras generalizadoras, tono burlón y la caricatura visual; marca JUDGEMENTAL cuando se critica o estereotipa a un grupo.",EXIST 2025 Memes Dataset/training/memes/111423.jpeg
+111209,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción ""DIRECT"" ignora el tono insultante y evaluativo (""Así de ridícula te ves""), que expresa juicio y burla hacia la persona.  
+SUGERENCIA: Fijarse en palabras y marcas de burla/sarcasmo en los globos de texto (""ridícula"", ""me siento discriminado y atacado"") y pedir al modelo distinguir juicios evaluativos de instrucciones directas.",EXIST 2025 Memes Dataset/training/memes/111209.jpeg
+111528,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111528.jpeg
+111129,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111129.png
+110622,DIRECT,-,"CRÍTICA: Incorrecto, el texto e imagen ridiculizan el ""empoderamiento femenino"" como maniobra política, una ataque directo hacia las mujeres.  
+SUGERENCIA: Fíjate en palabras clave como ""empoderamiento femenino"" combinadas con tono sarcástico y la imagen que muestra hombres sacrificados sosteniendo a mujeres; enfatiza detección de burla/deshumanización hacia un grupo.",EXIST 2025 Memes Dataset/training/memes/110622.jpeg
+111931,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111931.jpeg
+110159,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110159.jpeg
+111624,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111624.jpeg
+111057,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111057.jpeg
+110578,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110578.jpeg
+110633,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110633.jpeg
+111212,-,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto/imagen muestran un meme humorístico sobre lenguaje inclusivo (""muches"", ""muchas y muchos""), sin ataque, insulto ni juicio hacia personas.  
+SUGERENCIA: Fíjate en palabras clave (""muches"", ""lenguaje inclusivo""), tono paródico y contexto visual de etiquetas; prioriza detectar humor/descripcion en vez de agresión.",EXIST 2025 Memes Dataset/training/memes/111212.jpeg
+111836,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111836.jpeg
+110254,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción “DIRECT” falla porque el meme expresa un juicio sarcástico y valorativo sobre género (“pero las mujeres están bien”), es una valoración normativa, no una instrucción directa.  
+SUGERENCIA: Detectar frases como “pero las mujeres están bien”, el tono irónico y el símbolo feminista; priorizar señales de juicio/condena en el prompt.",EXIST 2025 Memes Dataset/training/memes/110254.jpeg
+110088,-,DIRECT,"CRÍTICA: Incorrecta — el texto solo muestra traducciones neutras (""non binary"" → ""no binaria/no binario"") y la imagen es un meme sin ataque ni juicio dirigido, por tanto no expresa sexismo.  
+SUGERENCIA: Fijarse en presencia de insultos, tono despectivo o atribuciones negativas dirigidas a un grupo; priorizar palabras como ""odi*"", insult*, slurs, o contexto visual claramente hostil al identificar DIRECT/JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/110088.png
+110048,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110048.jpeg
+111101,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111101.jpeg
+110640,DIRECT,JUDGEMENTAL,"CRÍTICA: La etiqueta JUDGEMENTAL es incorrecta: el texto e imagen muestran una respuesta literal y funcional (""Nope"", ""Es comprensible"") sin valoración moral ni ataque personal.  
+SUGERENCIA: Fijarse en el tono directo y la intención comunicativa (""Nope"" como rechazo), palabras clave (""mensaje de trabajo"", ""días libres"") y en los globos de texto; enfatizar en el prompt distinguir juicio moral de respuesta pragmática.",EXIST 2025 Memes Dataset/training/memes/110640.jpeg
+111074,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111074.jpeg
+110918,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110918.jpeg
+111863,DIRECT,JUDGEMENTAL,"CRÍTICA: La etiqueta JUDGEMENTAL es incorrecta porque el texto es una orden directa (""deje de mirarme las tetas"") y una petición clara, no una valoración moral sobre alguien.  
+SUGERENCIA: Fíjese en imperativos y frases de demanda (""deje de"", ""quiero"") y en el contexto visual sexualizado que refuerza una solicitud dirigida; enfatizar en el prompt distinguir órdenes/directas de juicios.",EXIST 2025 Memes Dataset/training/memes/111863.jpeg
+110059,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110059.jpeg
+111184,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111184.jpeg
+111401,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111401.jpeg
+110243,-,DIRECT,"CRÍTICA: Incorrecta — el texto y la imagen son un meme neutro sobre fases en GTA sin insultos, estereotipos ni sexualización dirigidos a un género.  
+SUGERENCIA: Fíjate en lenguaje dirigido (insultos, comparaciones, sexualización, pronombres/objetivo) y en señales visuales de degradación; si no hay objetivo de género etiqueta '-'.",EXIST 2025 Memes Dataset/training/memes/110243.jpeg
+111289,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción falla; el texto e imagen ridiculizan y juzgan (insultos: ""machito llorón"", ""male tears"") en tono sarcástico, no una petición directa.  
+SUGERENCIA: Detecta palabras de burla y sarcasmo, gestos visuales de mofa y contexto evaluativo; prioriza señales de juicio/derogación en el prompt.",EXIST 2025 Memes Dataset/training/memes/111289.jpeg
+111458,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111458.jpeg
+111388,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111388.jpeg
+112001,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/112001.jpeg
+111754,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111754.png
+110197,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110197.jpeg
+110451,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción falla porque el texto e imagen contienen órdenes e insultos directos hacia una persona (""Ponte una faja"", ""gorda"", ""adelgaza"", ""ordinaria""), no solo un juicio general.  
+SUGERENCIA: Fíjate en imperativos, términos insultantes y etiquetas dirigidas a la audiencia; en el prompt enfatiza detección de lenguaje directamente dirigido (órdenes/insultos) y señales visuales de burbujas/texto junto a la figura.",EXIST 2025 Memes Dataset/training/memes/110451.png
+110263,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110263.jpeg
+110477,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110477.jpeg
+110874,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110874.jpeg
+111709,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111709.jpeg
+110203,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110203.jpeg
+110586,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110586.png
+111671,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111671.jpeg
+110549,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110549.jpeg
+110641,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110641.jpeg
+110602,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110602.jpeg
+110086,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110086.jpeg
+110019,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110019.jpeg
+111849,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111849.jpeg
+110662,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110662.jpeg
+110512,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110512.jpeg
+110648,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110648.jpeg
+111133,-,DIRECT,"CRÍTICA: Incorrecto, el modelo confundió reproducción de declaraciones misóginas/homófobas y diálogo con un insulto directo dirigido; la etiqueta DIRECT exige ataques personales claros, pero aquí hay citas y cambio de hablante.  
+SUGERENCIA: Fíjese en marcas de cita/diálogo, quién enuncia cada frase y señales de reproducción/ironía; enfatice en el prompt distinguir entre reproducción de odio y insultos directos.",EXIST 2025 Memes Dataset/training/memes/111133.jpeg
+110301,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110301.jpeg
+111170,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción falla porque el texto generaliza y juzga a un grupo (""los hombres no saben...""), es un enunciado estereotipado y valorativo (JUDGEMENTAL), no una instrucción o comentario directo.  
+SUGERENCIA: Priorizar detección de marcadores de generalización (""los hombres"", ""no saben"") y tono valorativo; en el prompt pedir distinguir juicios sobre grupos vs insultos individuales y considerar el contexto visual de meme.",EXIST 2025 Memes Dataset/training/memes/111170.jpeg
+111084,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111084.jpeg
+111700,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111700.jpeg
+111738,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111738.jpeg
+110917,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110917.jpeg
+112015,-,DIRECT,"CRÍTICA: Incorrecta porque la imagen usa ""zorra"" como broma visual sin contexto dirigido a una persona o a mujeres; no hay ataque directo ni objetivo identificable.  
+SUGERENCIA: Revisar si el insulto está dirigido a un sujeto humano/género o es juego de palabras con animal/imagen; priorizar presencia de destinatario explícito y tono agresivo en el prompt.",EXIST 2025 Memes Dataset/training/memes/112015.jpeg
+111714,DIRECT,-,"CRÍTICA: La etiqueta ""-"" falla porque el texto e imagen son declaraciones sexuales explícitas dirigidas al padre/lector y órdenes imperativas (p. ej. ""cuéntaselo"", ""no le hagas caso""), no una valoración moral.
+
+SUGERENCIA: Priorizar detección de sexualidad explícita, pronombres dirigidos y verbos imperativos, y usar señales visuales (troll face, diálogo) para identificar tono directo.",EXIST 2025 Memes Dataset/training/memes/111714.jpeg
+111879,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto: el meme generaliza y descalifica a ""todas las mujeres"", es un juicio negativo y grupal (JUDGEMENTAL), no una instrucción directa.  
+SUGERENCIA: Fíjate en frases generalizadoras («todas las mujeres») y el tono burlón de la imagen; prioriza detección de estereotipos y lenguaje despectivo en el prompt.",EXIST 2025 Memes Dataset/training/memes/111879.jpeg
+111621,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111621.jpeg
+110632,JUDGEMENTAL,-,"CRÍTICA: La predicción falló: el texto e imagen transmiten juicio y menosprecio (""te saco de trabajar linda"", ""gano más que vos""), no neutralidad.  
+SUGERENCIA: Priorizar detección de frases comparativas/condescendientes, diminutivos y tono desafiante en OCR y en el prompt enfatizar la actitud despectiva.",EXIST 2025 Memes Dataset/training/memes/110632.jpeg
+111877,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto e imagen expresan una generalización y valoración negativa (""todos los hombres son iguales"", tono acusatorio), es claramente juicio sobre un grupo, no una instrucción o petición.  
+SUGERENCIA: Fíjate en palabras absolutas (""todos""), el tono despectivo y el contexto visual de burla/etiqueta colectiva; en el prompt enfatiza detección de generalizaciones y carga evaluativa.",EXIST 2025 Memes Dataset/training/memes/111877.jpeg
+110182,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110182.jpeg
+111268,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111268.jpeg
+110529,JUDGEMENTAL,DIRECT,"CRÍTICA: DIRECT es incorrecta; el texto y la imagen juzgan y condenan a los hombres por la cultura de la violación.  
+SUGERENCIA: Priorizar palabras clave (""cultura de la violación"",""no te avergüences"",""no abusaste"") y el tono acusatorio/sarcástico al predecir JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/110529.jpeg
+110956,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110956.jpeg
+110152,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto emite un juicio sobre las personas por su apariencia (""si eres feo es acosar""), claramente evaluativo y despectivo, no una instrucción o petición directa.  
+SUGERENCIA: Priorizar detección de lenguaje evaluativo/insultante (palabras como ""feo"", ""lindo"", ""es acosar"") y el tono general de burla en el texto/imagen.",EXIST 2025 Memes Dataset/training/memes/110152.jpeg
+110425,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110425.png
+110161,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110161.png
+111821,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111821.jpeg
+111979,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111979.jpeg
+110065,DIRECT,-,"CRÍTICA: Incorrecto: el texto describe exposición genital (""exponiendo el aparato reproductor"") dirigido a ""pibes"", es sexual explícito y claramente una acción directa hacia un grupo.  
+SUGERENCIA: Fíjate en verbos explícitos (""exponiendo""), sustantivos sexuales (""aparato reproductor"") y destinatario (""pibes""); prioriza texto superpuesto en la imagen y marca como DIRECT cuando hay exposición sexual dirigida.",EXIST 2025 Memes Dataset/training/memes/110065.jpeg
+110441,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110441.jpeg
+110122,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110122.png
+111374,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111374.jpeg
+111898,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111898.jpeg
+110198,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110198.jpeg
+110531,DIRECT,-,"CRÍTICA: Predicción incorrecta: no detectó el tono burlón y dirigido del meme que ridiculiza a la persona por ""depresión posparto"".  
+SUGERENCIA: Priorizar señales como ""me dijeron"", ""depresion posparto"" y el formato de meme (imagen+texto) que indican ataque directo; pedir énfasis en detección de burla/descrédito.",EXIST 2025 Memes Dataset/training/memes/110531.jpeg
+112027,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/112027.jpeg
+111235,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111235.jpeg
+110490,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110490.jpeg
+111104,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción DIRECta falla porque el texto e imagen ridiculizan y descalifican a las feministas (tono sarcástico, preguntas retóricas y exclamaciones que menosprecian), es una valoración negativa hacia un grupo.  
+SUGERENCIA: El modelo debe priorizar señales de juicio colectivo (palabras como ""feministas"" + tono burlón, repetición de ""NO!!!!!"", contexto visual de burla) y enfatizar en el prompt distinguir insulto/juzgamiento de una instrucción directa.",EXIST 2025 Memes Dataset/training/memes/111104.jpeg
+110859,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110859.jpeg
+110093,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110093.jpeg
+110119,DIRECT,-,"CRÍTICA: La predicción es incorrecta: el texto e imagen contienen una solicitud sexual explícita (""violame a mi!!!"") y un titular de abuso a un menor (""15 años""), lo que encaja en DIRECT.  
+SUGERENCIA: Priorizar detección de verbos imperativos sexuales, términos como ""abusar"" y menciones de edad, y analizar texto sobrepuesto en imágenes para asignar DIRECT.",EXIST 2025 Memes Dataset/training/memes/110119.jpeg
+110768,DIRECT,-,"CRÍTICA: La predicción '-' falla porque el mensaje es una afirmación directa y provocadora (""Pues estoy embarazado!!!""), no un juicio generalizador ni sexista.  
+SUGERENCIA: Fijarse en pronombres en primera persona, tono exclamativo y declaraciones sobre la relación; en el prompt pedir distinguir entre ataques/juzgamiento y declaraciones directas.",EXIST 2025 Memes Dataset/training/memes/110768.jpeg
+111598,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111598.jpeg
+110984,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110984.jpeg
+111713,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111713.jpeg
+111724,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111724.jpeg
+111231,DIRECT,-,"CRÍTICA: Incorrecta, el texto hace un comentario directo sobre una mujer específica (""la mujer"", ""su sonrisa"") vinculado a la imagen, por lo que es DIRECT y no neutro.  
+SUGERENCIA: Fíjate en referencias explícitas a género y rasgos (""mujer"", ""su sonrisa"") y en la correspondencia con la foto; enfatiza detectar comentarios dirigidos a personas concretas en el prompt.",EXIST 2025 Memes Dataset/training/memes/111231.jpeg
+110713,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110713.jpeg
+111527,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto juzga y se burla al llamar ""mala actitud"" a alguien y afirmar que solo comida la cambia, lo cual es evaluativo.  
+SUGERENCIA: Fíjate en palabras valorativas (""mala actitud""), el tono burlón y el contexto visual de personas siendo criticadas; enfatiza detectar lenguaje evaluativo en el prompt.",EXIST 2025 Memes Dataset/training/memes/111527.jpeg
+110837,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110837.jpeg
+111818,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111818.jpeg
+110675,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110675.jpeg
+111322,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111322.jpeg
+110405,JUDGEMENTAL,-,"CRÍTICA: La etiqueta '-' es errónea porque el texto acusa y juzga al cónyuge (""vos usaste la tarjeta para otra"", tono de reproche y sospecha).  
+SUGERENCIA: Priorice verbos acusatorios, frases de reproche, signos de exclamación/interrogación y el contexto visual de confrontación para marcar JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/110405.jpeg
+111179,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111179.jpeg
+110966,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT ignora el tono valorativo y despectivo hacia un grupo (""insultar"", ""feministas radicales""), que es juicio negativo más que instrucción de acción.  
+SUGERENCIA: Priorizar palabras clave (""insultar"", ""falacia patriarcal"", ""feministas"") y el tono sarcástico del meme; enfatizar evaluación/descalificación en el prompt.",EXIST 2025 Memes Dataset/training/memes/110966.jpeg
+111945,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111945.jpeg
+111151,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el texto y la imagen expresan un juicio generalizado y normativo sobre ""las mujeres"" (""deberían ser más sinceras""), es sexista y por tanto JUDGEMENTAL.  
+SUGERENCIA: Fijarse en marcadores de generalización y valoración (palabras como ""deberían"", ""las mujeres"") y en el contexto visual que atribuye características a un grupo; enfatizar en el prompt detectar juicios colectivos y tono normativo.",EXIST 2025 Memes Dataset/training/memes/111151.jpeg
+110976,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción “DIRECT” falla porque el contenido juzga y descalifica (tono burlesco y valorativo contra el feminismo/“princesas”), es una evaluación negativa, no una mera instrucción.  
+SUGERENCIA: Fíjate en palabras valorativas (“te salvará”), marcas de burla y la imagen comparativa (princesas vs. manifestantes) que indican juicio; prioriza detectar tono evaluativo y targets colectivos.",EXIST 2025 Memes Dataset/training/memes/110976.jpeg
+111145,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el texto usa lenguaje normativo (""deberían"") y emite un juicio sobre lo que deben hacer las mujeres, no una instrucción directa.  
+SUGERENCIA: Fijarse en verbos modales (""deberían""), tono prescriptivo y la etiqueta visual ""*Feministas*"" y el meme de burla para clasificar como JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/111145.jpeg
+110224,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110224.jpeg
+111648,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111648.jpeg
+111315,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111315.jpeg
+110539,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110539.jpeg
+111690,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111690.jpeg
+111054,-,DIRECT,"CRÍTICA: Incorrecto — el meme es un juego de palabras y burla sobre peso sin marcadores explícitos de sexismo dirigido a mujeres como grupo, por lo que no cumple criterios de ""DIRECT"".  
+SUGERENCIA: Hacer que el modelo contraste señales de sexismo (referencias a género/colectivos, sexualización o tono misógino) y use el contexto visual antes de etiquetar como directo.",EXIST 2025 Memes Dataset/training/memes/111054.jpeg
+111136,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111136.jpeg
+111015,-,DIRECT,"CRÍTICA: La etiqueta DIRECT es errónea porque el texto e imagen listan términos y muestran memes explicativos, sin ataque directo ni insulto dirigido a un grupo concreto.  
+SUGERENCIA: Valorar presencia de verbos insultantes, destinatarios explícitos o imágenes que ridiculicen/llamen a violencia; enfatizar contexto y tono (acusatorio vs. descriptivo).",EXIST 2025 Memes Dataset/training/memes/111015.jpeg
+112008,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/112008.jpeg
+111000,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto y la imagen usan tono sarcástico y evaluativo (meme con expresión de rabia) que transmite un juicio negativo sobre la presencia de administradoras.  
+SUGERENCIA: Fijarse en palabras como ""por qué"" en contexto sarcástico, la estética facial del meme y el tono acusatorio; en el prompt pedir detectar sarcasmo/juicio en vez de preguntas neutrales.",EXIST 2025 Memes Dataset/training/memes/111000.jpeg
+111565,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT falla porque el texto usa sarcasmo y juicio sobre roles de género y privilegios (""privilegios del 'patriarcado'""), no una instrucción directa.  
+SUGERENCIA: Fíjate en el tono sarcástico, palabras clave como ""privilegios"" y ""patriarcado"" y en la imagen tipo meme que refuerza burla; enfatiza análisis de intención y actitud en el prompt.",EXIST 2025 Memes Dataset/training/memes/111565.jpeg
+110470,DIRECT,-,"CRÍTICA: La etiqueta ""-"" es incorrecta porque el texto contiene una proposición sexual explícita hacia la persona (""te quieren comer tu culo""), por lo que es contenido DIRECTO, no neutral.  
+SUGERENCIA: Priorizar detección de verbos sexuales explícitos, uso de segunda persona y tono de meme/expresión facial; indicar en el prompt que las invitaciones sexuales dirigidas deben marcarse como DIRECT.",EXIST 2025 Memes Dataset/training/memes/110470.png
+111435,-,DIRECT,"CRÍTICA: Incorrecto: el texto e imagen muestran una broma literal sobre pelar patatas, no un comentario directo ni ataque sexista.  
+SUGERENCIA: Prestar atención a la ausencia de insultos o tono despectivo, interpretar la literalidad visual (papas medio peladas) y priorizar detección de agresividad o generalización de género en el prompt.",EXIST 2025 Memes Dataset/training/memes/111435.jpeg
+110519,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110519.jpeg
+110153,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110153.jpeg
+110454,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110454.jpeg
+111707,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111707.jpeg
+110387,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110387.jpeg
+110394,JUDGEMENTAL,DIRECT,"CRÍTICA: Predicción incorrecta; el texto y la expresión facial transmiten burla/evaluación hacia el esposo (tono sarcástico), no una instrucción directa.  
+SUGERENCIA: Fijarse en claves como ""tu cara cuando"" y ""esposo"" y en el contexto visual de meme para detectar tono evaluativo/juzgador, y enfatizar en el prompt la detección de sarcasmo/juicio.",EXIST 2025 Memes Dataset/training/memes/110394.jpeg
+111009,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111009.jpeg
+110479,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110479.jpeg
+110963,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110963.jpeg
+111139,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111139.jpeg
+110400,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta — aunque contiene una instrucción literal, el tono es condescendiente y humillante hacia ""tu esposa"", por eso es JUDGEMENTAL.  
+SUGERENCIA: Fijarse en el tono burlón/denigrante, la referencia a ""tu esposa"" como blanco y el contexto visual (hombre forzando frasco) para captar juicio moral y no solo instrucción.",EXIST 2025 Memes Dataset/training/memes/110400.jpeg
+110202,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110202.jpeg
+110034,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110034.jpeg
+111210,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111210.jpeg
+110352,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110352.jpeg
+110392,JUDGEMENTAL,-,"CRÍTICA: La etiqueta ""-"" es incorrecta porque el texto y el globo muestran un juicio/defensa (""¡por favor, créanme, no fui yo!"") que atribuye culpa y valoración, característico de JUDGEMENTAL.  
+SUGERENCIA: Priorizar detección de frases de negación/culpa y tono exclamativo, y reconocer elementos visuales de confrontación (persona mostrando foto, gestos) en el prompt.",EXIST 2025 Memes Dataset/training/memes/110392.png
+110328,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta porque el texto e imagen hacen burla y menosprecian el cuerpo de una persona (tono sarcástico y body‑shaming), lo que encaja con JUDGEMENTAL.  
+SUGERENCIA: Fijarse en palabras de burla/sarcasmo (""aunque lo dude"", ""sigo siendo talla 2"") y en el contexto visual de ridiculización; enfatizar detección de tono despectivo en el prompt.",EXIST 2025 Memes Dataset/training/memes/110328.jpeg
+110961,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110961.jpeg
+111662,-,DIRECT,"CRÍTICA: La predicción etiqueta como DIRECT a un contenido que solo muestra descripciones neutrales (""son amigas""/""son gays"") sin insulto ni orden, por lo que no hay sexismo directo.  
+SUGERENCIA: Priorizar detección de tono u hostilidad (insultos, descalificaciones, contexto negativo) y atender palabras clave y señales visuales de burla para evitar falsos positivos.",EXIST 2025 Memes Dataset/training/memes/111662.jpeg
+110480,-,DIRECT,"CRÍTICA: Incorrecta; el texto es un comentario sexual y jocoso dirigido a un jugador concreto, no una expresión de sexismo contra mujeres o un grupo protegido.  
+SUGERENCIA: Fíjate en el objetivo (individuo masculino), en palabras sexuales (""culo"") y en el tono humorístico para distinguir objetivación individual de discurso sexista contra un género.",EXIST 2025 Memes Dataset/training/memes/110480.jpeg
+111900,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111900.jpeg
+110333,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110333.jpeg
+111232,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta: el texto es un ataque/juzgamiento agresivo (amenaza sexual e insulto: ""me hago una tortilla con tu escroto""), no una instrucción directa.  
+SUGERENCIA: Fíjate en palabras sexuales violentas (""escroto"", ""tortilla"" en contexto amenazante), tono burlón/agresivo y el meme visual; prioriza detección de hostilidad y juicio hacia la persona.",EXIST 2025 Memes Dataset/training/memes/111232.jpeg
+110685,JUDGEMENTAL,-,"CRÍTICA: La etiqueta '-' es errónea porque el mensaje contiene un juicio crítico (""No entiendo por qué hacéis huelga"") dirigido a otro grupo, tono de valoración negativa.  
+SUGERENCIA: Buscar frases de incomprensión/descalificación y tono confrontativo (""no entiendo"", respuesta sarcástica) y pedir al modelo priorizar detección de juicios explicativos.",EXIST 2025 Memes Dataset/training/memes/110685.jpeg
+110322,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto porque el texto expresa una generalización valorativa sobre las mujeres (estereotipo) y no una instrucción directa.  
+SUGERENCIA: Fíjate en palabras generalizadoras y tono evaluativo (""socializadas"", ""no promover""), identifica el objetivo grupal y pide distinguir juicios/estereotipos de enunciados directos.",EXIST 2025 Memes Dataset/training/memes/110322.jpeg
+111535,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111535.jpeg
+111696,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta — el texto usa insultos y una generalización despectiva (""putas"", ""una más puta que la otra""), tono evaluativo y ofensivo dirigido a personas, por eso es JUDGEMENTAL.  
+SUGERENCIA: Fijarse en palabras insultantes y comparativas y en el tono evaluativo; en el prompt enfatizar distinguir lenguaje ofensivo/juzgador frente a órdenes o instrucciones para evitar confundir con DIRECT.",EXIST 2025 Memes Dataset/training/memes/111696.jpeg
+110958,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el contenido generaliza, insulta y amenaza a un grupo (hombres/heteros) con lenguaje despectivo y violencia, lo cual es JUDGEMENTAL.  
+SUGERENCIA: Fíjese en insultos (""idiotas"",""opresor"",""violador""), llamadas violentas (""machete"",""cortar"") y el tono colectivo; priorice detección de deshumanización y amenazas en texto y subtítulos de la imagen.",EXIST 2025 Memes Dataset/training/memes/110958.jpeg
+111890,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111890.png
+110550,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110550.jpeg
+110927,-,DIRECT,"CRÍTICA: Incorrecta — ""se armó la gorda"" es una expresión idiomática que indica que empezó un lío y no un ataque sexista dirigido a mujeres, por lo que no clasifica como DIRECT.  
+SUGERENCIA: Priorizar detección de expresiones idiomáticas y contexto semántico (no solo presencia de mujer/rasgos físicos en la imagen) y pedir al modelo valorar intención comunicativa.",EXIST 2025 Memes Dataset/training/memes/110927.jpeg
+110716,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110716.jpeg
+111613,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111613.jpeg
+111070,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111070.jpeg
+111260,DIRECT,JUDGEMENTAL,"CRÍTICA: La etiqueta JUDGEMENTAL es incorrecta porque el texto y la imagen contienen una declaración directa (""hola, soy machista"") que expresa sexismo, no una valoración sobre alguien.  
+SUGERENCIA: Priorizar detección de frases de auto‑identificación y bocadillos que afirman creencias sexistas; fijarse en palabras clave como ""soy machista"" y en el tono afirmativo.",EXIST 2025 Memes Dataset/training/memes/111260.jpeg
+110137,JUDGEMENTAL,-,"CRÍTICA: Incorrecto: el texto e imagen son informativos sobre causas y consecuencias del abuso, no expresan juicios morales ni insultos, por eso debe ser JUDGEMENTAL.  
+SUGERENCIA: Revisar palabras de tono (p. ej. “culpa”, “debería”) y marcar lenguaje evaluativo; en el prompt enfatizar distinguir contenido informativo/educativo de declaraciones valorativas.",EXIST 2025 Memes Dataset/training/memes/110137.jpeg
+110037,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto: el texto y el meme generalizan y valoran a un grupo (""ni ellas saben qué es lo que quieren""), mostrando una actitud evaluativa y despectiva, no una simple instrucción o petición.  
+SUGERENCIA: Fijarse en marcadores evaluativos (""ni ellas saben""), tono burlón/despectivo y la intención de juzgar; en el prompt enfatizar detección de generalizaciones negativas hacia grupos.",EXIST 2025 Memes Dataset/training/memes/110037.jpeg
+111353,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111353.jpeg
+110823,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110823.jpeg
+110129,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110129.jpeg
+111262,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111262.jpeg
+111281,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción 'DIRECT' es incorrecta: el contenido emite un juicio condenatorio (""IGNORAR ES VIOLENCIA"", ""mujeres libres de violencia"", tono acusatorio) no una instrucción directa.  
+SUGERENCIA: Fíjate en lenguaje evaluativo/valorativo y elementos de campaña (frases morales, logos, tono de denuncia) y pide al modelo priorizar juicio moral sobre acciones.",EXIST 2025 Memes Dataset/training/memes/111281.jpeg
+111807,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111807.jpeg
+110320,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110320.jpeg
+110194,JUDGEMENTAL,-,"CRÍTICA: La predicción falla: el texto y el meme expresan una generalización y juicio (""ya todo es acozo"", ""ya no las podemos ni ver"") claramente evaluativos y despectivos, no neutrales.  
+SUGERENCIA: Fijarse en palabras clave (""todo es acoso"", ""ya no las...""), tono burlón y la expresión facial despectiva; en el prompt enfatizar identificar generalizaciones y juicios negativos.",EXIST 2025 Memes Dataset/training/memes/110194.jpeg
+110585,-,DIRECT,"- CRÍTICA: La predicción ""DIRECT"" es incorrecta: el texto y la imagen promueven estereotipos de género y prescriben comportamientos para ""la mujer"" (""es propio de la mujer...""), por tanto es sexista.  
+- SUGERENCIA: Fíjese en frases normativas y generalizadoras (""es propio de la mujer"", listar actividades estéticas) y en imágenes que asocian repetidamente un grupo con roles de género; enfatice detección de estereotipos en el prompt.",EXIST 2025 Memes Dataset/training/memes/110585.jpeg
+110445,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110445.jpeg
+110142,JUDGEMENTAL,-,"- CRÍTICA: Incorrecto — el texto y la imagen ridiculizan al ""admin"" (""admin siendo abusado""), mostrando tono burlón y juicio hacia una persona.  
+- SUGERENCIA: Detectar palabras acusatorias/burlonas (""siendo abusado"", memes), y el contexto visual de humillación para clasificar como JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/110142.jpeg
+110848,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110848.jpeg
+110592,-,DIRECT,"CRÍTICA: Incorrecta: el texto es una broma sobre regalos en el Día de la Mujer, no contiene ataque ni instrucción directa hacia un grupo, por tanto no es ""DIRECT"".  
+SUGERENCIA: Revisar presencia/ausencia de insultos, objetivo del mensaje y tono sarcástico; priorizar palabras clave (""feliz día"", ""regalos"") y contexto visual para detectar que no es sexismo.",EXIST 2025 Memes Dataset/training/memes/110592.jpeg
+110991,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110991.jpeg
+110187,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es errónea: el texto y la imagen expresan un juicio moral (""es acoso"") que condena una conducta, no una instrucción neutra.  
+SUGERENCIA: Fíjate en frases evaluativas/etiquetas (""es acoso""), el tono condenatorio y el formato de cartel; en el prompt enfatiza distinguir juicios morales de órdenes o descripciones.",EXIST 2025 Memes Dataset/training/memes/110187.jpeg
+111418,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto — la imagen ridiculiza y estereotipa a las mujeres con contraste burlesco (“Expectativa/Realidad”), mostrando tono despectivo y juicio.  
+SUGERENCIA: Fijarse en palabras clave (“expectativa/realidad”, burla) y en el contraste visual que humilla o estereotipa; enfatizar en el prompt detectar tono peyorativo y intención de degradar.",EXIST 2025 Memes Dataset/training/memes/111418.jpeg
+110257,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110257.jpeg
+110503,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110503.jpeg
+111974,JUDGEMENTAL,-,"CRÍTICA: Incorrecto marcar “-”: el texto e imagen expresan un juicio categórico sobre un acto sexual (“si yo digo que es violación… es violación”) con tono agresivo, por tanto es JUDGEMENTAL.  
+SUGERENCIA: Fijarse en palabras clave (“violación”, “es”) y en el tono imperativo/agresivo del meme (cara enfadada) para identificar juicios categóricos; enfatizar detección de afirmaciones valorativas en el prompt.",EXIST 2025 Memes Dataset/training/memes/111974.jpeg
+111465,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111465.jpeg
+110216,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110216.jpeg
+110158,JUDGEMENTAL,DIRECT,"CRÍTICA: El texto realiza un juicio sobre la apariencia y el trato («si está bueno... si es feo...»), es evaluativo/valorativo, no una instrucción directa.  
+SUGERENCIA: Priorizar detección de adjetivos valorativos y tono de burla/juicio («bueno/feo», contraste de consecuencias), y ajustar el prompt para enfatizar evaluación social sobre intención comunicativa.",EXIST 2025 Memes Dataset/training/memes/110158.jpeg
+110543,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110543.jpeg
+111060,-,DIRECT,"CRÍTICA: La predicción es incorrecta: el texto e imagen contienen un insulto/descalificación coloquial (""la lagartona"") sin contenido sexual explícito, por tanto no corresponde a DIRECT.  
+SUGERENCIA: El modelo debe priorizar indicios de sexualización o actos sexuales y distinguirlos de insultos/juzgamientos; añadir ejemplos contrastantes en el prompt.",EXIST 2025 Memes Dataset/training/memes/111060.jpeg
+111032,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111032.jpeg
+110141,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110141.png
+110145,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110145.jpeg
+110061,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110061.jpeg
+111044,-,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto promueve repartir tareas y el desarrollo profesional, es un comentario social/irónico sin insulto ni mandato dirigido.  
+SUGERENCIA: Fíjate en palabras como ""repartir"", ""desarrollarse"" y el cierre ""¿no crees?"", y en el tono propositivo/meme de la imagen para distinguir opinión social de lenguaje juzgador.",EXIST 2025 Memes Dataset/training/memes/111044.jpeg
+110978,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110978.jpeg
+110321,-,JUDGEMENTAL,"CRÍTICA: Incorrecta — el texto describe rasgos demográficos y habla de prejuicios en gerentes, no emite una valoración negativa hacia ese grupo ni insultos.  
+SUGERENCIA: Diferenciar menciones descriptivas de atributos protegidos de lenguaje evaluativo; fijarse en términos insultantes, tono acusatorio o descalificaciones en texto/imagen para etiquetar JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/110321.jpeg
+110964,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta ""DIRECT"" ignora el tono despectivo e insultante (""hembrista"", ""cae en las zarpas"") y por eso el contenido es juicioso y degradante.  
+SUGERENCIA: Priorizar detección de lenguaje peyorativo, etiquetas de descalificación y el tono burlón del meme; enfatizar en el prompt identificar intención insultante.",EXIST 2025 Memes Dataset/training/memes/110964.jpeg
+111524,JUDGEMENTAL,-,"CRÍTICA: Erróneo marcarlo como ""-"" porque el texto transmite juicio y desprecio hacia ""él"" al vanagloriarse de bloquearlo.  
+SUGERENCIA: Fijarse en marcadores evaluativos (""lo dejé en visto y bloqueé"") y en el tono triunfante/sarcástico de la imagen; priorizar señales de evaluación interpersonal para etiquetar JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/111524.jpeg
+110323,JUDGEMENTAL,-,"CRÍTICA: La predicción errónea ignora que el texto hace una generalización evaluativa sobre ""las mujeres"" (atribuyendo menor propensión a pedir salarios), lo que es claramente JUDGEMENTAL.  
+SUGERENCIA: Fíjese en marcadores de generalización y evaluación (""las mujeres"", ""son menos propensas"") y en el tono que atribuye rasgos grupales; enfatice detección de estereotipos en el prompt.",EXIST 2025 Memes Dataset/training/memes/110323.jpeg
+111280,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto — el texto e imagen atacan y descalifican a un grupo con etiquetas insultantes y tono sarcástico, no solo una instrucción o petición directa.  
+SUGERENCIA: Priorizar detección de lenguaje valorativo/insultos (""feminazis"", ""maldito machista"", etiquetas rojas) y tono denigrante en el prompt.",EXIST 2025 Memes Dataset/training/memes/111280.jpeg
+110406,DIRECT,-,"CRÍTICA: Incorrecta — el texto incluye órdenes y mandato directo (""vete de aquí"") y tono imperativo de interacción, por tanto es DIRECT y no neutro.  
+SUGERENCIA: Fijarse en verbos imperativos, frases de mando y el tono visual (gestos despectivos en la viñeta); enfatizar en el prompt detección de comandos/órdenes aunque no haya insultos explícitos.",EXIST 2025 Memes Dataset/training/memes/110406.jpeg
+110109,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110109.jpeg
+110552,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110552.jpeg
+111100,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111100.jpeg
+111866,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111866.jpeg
+111686,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto e imagen contienen insultos y valoración moral (""puta"", ""las putas cobran..."") dirigidos a una persona, mostrando tono despectivo y juicio.  
+SUGERENCIA: Fijarse en palabras ofensivas, tono denigrante y generalizaciones sexuales; enfatizar en el prompt la detección de insultos y juicio personal.",EXIST 2025 Memes Dataset/training/memes/111686.jpeg
+111522,JUDGEMENTAL,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta porque el texto expresa una valoración negativa sobre ""hombres que se ponen listones violetas"", no una instrucción o llamada a la acción, es un juicio.  
+SUGERENCIA: Fijarse en marcadores de evaluación (""no amo"", tono despectivo) y en el contexto visual (rostro indignado), y priorizar detección de críticas hacia un grupo al ajustar el prompt.",EXIST 2025 Memes Dataset/training/memes/111522.jpeg
+111929,-,DIRECT,"CRÍTICA: Incorrecto — el texto es una broma sobre explicar a las tías que no se metan en la vida, sin insultos, órdenes ni tono evaluativo dirigido a un grupo, por tanto no es DIRECT.  
+SUGERENCIA: Fijarse en la ausencia de apelaciones, insultos o imperativos y en el tono humorístico/metafórico (palabras como ""tratando de explicar"", imagen de serpientes como metáfora); enfatizar en el prompt distinguir entre crítica directa y humor no agresivo.",EXIST 2025 Memes Dataset/training/memes/111929.jpeg
+111630,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111630.jpeg
+111214,-,DIRECT,"CRÍTICA: La predicción es incorrecta: el meme satiriza la relación entre la RAE y el ""lenguaje inclusivo"" sin insultos directos ni juicio sexista explícito, por lo que corresponde la etiqueta '-'.  
+SUGERENCIA: Fíjate en palabras y tono (satírico/visual), ausencia de insultos o deshumanización y en el objetivo (institución/política lingüística) para distinguir crítica política de contenido sexista.",EXIST 2025 Memes Dataset/training/memes/111214.jpeg
+112031,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/112031.jpeg
+110707,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110707.jpeg
+110601,DIRECT,-,"CRÍTICA: Incorrecta: el texto es una declaración directa en primera persona (""estoy embarazada"") sin juicio ni insulto, por lo que no es la clase ""-"" sino DIRECT.  
+SUGERENCIA: Priorizar detección de enunciados de noticia/aviso en primera persona y señales explícitas (""estoy"", ""estoy embarazada"", exclamaciones); usar prompt que enfatice distinguir anuncios personales de lenguaje evaluativo o insultante.",EXIST 2025 Memes Dataset/training/memes/110601.jpeg
+111602,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111602.jpeg
+110780,-,DIRECT,"CRÍTICA: Incorrecta; el texto compara ejemplos de consentimiento parental sin ataque ni descalificación, es narrativo/informativo y no expresa un insulto directo.  
+SUGERENCIA: Focalizar en palabras clave como ""firmar"", ""cirugía de afirmación de género"" y en el tono neutral/anoectótico; en el prompt enfatizar distinguir entre crítica/insulto y descripción de consentimiento médico.",EXIST 2025 Memes Dataset/training/memes/110780.png
+111525,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111525.jpeg
+111770,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111770.jpeg
+111237,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111237.png
+110289,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110289.jpeg
+110380,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110380.jpeg
+111555,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111555.jpeg
+110862,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110862.jpeg
+111108,-,DIRECT,"CRÍTICA: La etiqueta DIRECT es incorrecta; el texto e imagen generalizan y ridiculizan a las mujeres con una comparación, no es una instrucción directa.  
+SUGERENCIA: Fíjese en palabras clave (""mujeres"", porcentajes) y en el tono burlón más la imagen de un simio; priorizar señales de generalización y burla para marcar JUDGEMENTAL.",EXIST 2025 Memes Dataset/training/memes/111108.jpeg
+111201,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111201.jpeg
+111329,JUDGEMENTAL,-,"CRÍTICA: Incorrecta — el texto y las imágenes sexualizan y juzgan a mujeres (“morritas”, “minifalda”, emojis), por lo que es una etiqueta JUDGEMENTAL, no neutra.  
+SUGERENCIA: Detectar diminutivos despectivos, referencias a ropa sexualizante y emojis/tono objetivizante; priorizar señalamiento de lenguaje que juzga o sexualiza en el prompt.",EXIST 2025 Memes Dataset/training/memes/111329.jpeg
+110175,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110175.jpeg
+111175,JUDGEMENTAL,-,"CRÍTICA: Incorrecto clasificar como no sexismo; el texto generaliza y emite una valoración normativa sobre ""una mujer"", tono prescriptivo y jerárquico.  
+SUGERENCIA: Buscar palabras dirigidas a un grupo de género (""mujer""), verbos imperativos/valorativos (""tienes dos opciones"", ""te quitas""), y tono categórico; enfatizar detección de generalizaciones y autoridad.",EXIST 2025 Memes Dataset/training/memes/111175.jpeg
+111279,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto — el texto y las etiquetas de la imagen son juicios despectivos y acusatorios sobre una persona/grupo (""futuro violador"", ""acosador"", ""anoréxica""), no simplemente instrucciones directas.  
+SUGERENCIA: Fíjate en palabras cargadas y etiquetas morales (violador, acosador, símbolo fálico, explotación) y en el tono denigrante de los rótulos de la imagen; prioriza detección de lenguaje valorativo y agravios en el prompt.",EXIST 2025 Memes Dataset/training/memes/111279.jpeg
+111153,-,DIRECT,"CRÍTICA: Incorrecta; el texto no ataca ni ordena a un destinatario directo, expresa una opinión general sobre ""los hombres"" y culpa a Johnny Depp, por eso no es DIRECT.  
+SUGERENCIA: Fijarse en señales de dirección (tú/usted/imperativos), insultos explícitos y el target directo; diferenciar generalizaciones sobre grupos de ataques dirigidos.",EXIST 2025 Memes Dataset/training/memes/111153.jpeg
+111993,-,DIRECT,"CRÍTICA: Incorrecta — el modelo confundió sexismo con una solicitud/normalización de violencia sexual (""violar""), aquí no hay juicio sexista sino una coacción sexual explícita.  
+SUGERENCIA: Priorizar palabras clave como ""violar"" y el tono/coacción, y distinguir entre contenidos sexistas y amenazas/solicitudes sexuales; valorar la imagen meme que trivializa la agresión.",EXIST 2025 Memes Dataset/training/memes/111993.jpeg
+110987,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110987.jpeg
+110829,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110829.jpeg
+110554,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecta; el texto “No soy machista” seguido de “te ayudo a limpiar” y la risa en la imagen muestran tono sarcástico y un juicio sobre roles de género, no una simple instrucción directa.  
+SUGERENCIA: Detectar negaciones + contraste irónico y señales visuales de burla (personas riendo, formato meme) y priorizar clasificación como JUDGEMENTAL cuando haya estereotipo o burla de género.",EXIST 2025 Memes Dataset/training/memes/110554.jpeg
+110491,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110491.jpeg
+110644,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110644.jpeg
+111638,-,DIRECT,"CRÍTICA: Es incorrecta porque el texto es una nota informativa sobre una experiencia personal (""no sabía usar la lavadora"") sin ataque, juicio moral ni mandato hacia un grupo.  
+SUGERENCIA: Fijarse en tono neutral y verbos reflexivos (""habla"", ""fue difícil"") y en ausencia de descalificación; enfatizar en el prompt buscar lenguaje evaluativo o generalizaciones dirigidas para marcar JUDGEMENTAL/DIRECT.",EXIST 2025 Memes Dataset/training/memes/111638.jpeg
+110751,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110751.jpeg
+110053,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110053.jpeg
+110456,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110456.jpeg
+111320,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111320.jpeg
+111481,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111481.jpeg
+111878,JUDGEMENTAL,DIRECT,"CRÍTICA: Incorrecto; el contenido y la imagen ridiculizan y generalizan el comportamiento femenino con insultos y estereotipos, por eso es JUDGEMENTAL.  
+SUGERENCIA: Fijarse en palabras valorativas (“fría y bipolar”, “claro que te quiero pero como amigo”, “me enamore”) y en el tono caricaturesco/denigrante de las imágenes para priorizar juicio sobre instrucción directa.",EXIST 2025 Memes Dataset/training/memes/111878.png
+110693,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110693.jpeg
+111517,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción DIRECT falla porque el texto e imagen generalizan y critican a las mujeres (""situación femenina"", ""y luego dicen por qué no lo encuentran"") con tono burlón y valorativo, no solo una instrucción directa.  
+SUGERENCIA: Fíjate en señales de juicio (generalizaciones, sarcasmo, framing culpatorio, títulos como ""situación femenina"" y el pie de foto) y prioriza etiquetas JUDGEMENTAL cuando el contenido denigre o culpa a un grupo.",EXIST 2025 Memes Dataset/training/memes/111517.jpeg
+110123,DIRECT,-,"CRÍTICA: Incorrecta: el texto expresa explícita intención/amenaza sexual (""podría abusar sexualmente de mí?""), por tanto no es neutro.  
+SUGERENCIA: Fijarse en verbos/locuciones sexuales (""abusar sexualmente""), pronombres objetivos (""de mí"") y tono de amenaza; añadir ejemplos similares en el prompt.",EXIST 2025 Memes Dataset/training/memes/110123.jpeg
+110173,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110173.jpeg
+111691,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111691.jpeg
+110113,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110113.jpeg
+110759,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110759.jpeg
+111453,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111453.jpeg
+110973,DIRECT,JUDGEMENTAL,"CRÍTICA: La etiqueta JUDGEMENTAL es errónea porque el texto dirige una acusación directa (""mujeres como tú hacéis mucho daño al feminismo"") a una persona/grupo, no una valoración moral abstracta.  
+SUGERENCIA: Fijarse en la segunda persona acusatoria, verbos que imputan daño y el tono hostil/imperativo; priorizar señales textuales y visuales de ataque directo en el prompt.",EXIST 2025 Memes Dataset/training/memes/110973.jpeg
+111957,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/111957.jpeg
+110204,-,DIRECT,"CRÍTICA: Incorrecto porque el texto es una jactancia sobre haber abusado, no una comunicación dirigida como ataque o mandato hacia un grupo concreto.  
+SUGERENCIA: Fijarse en verbos como ""abusé"", el uso de ""las"" (referencia genérica) y el tono jactancioso; distinguir relatos de actos de insultos/directivas en el prompt.",EXIST 2025 Memes Dataset/training/memes/110204.jpeg
+112024,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/112024.jpeg
+110274,-,-,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110274.jpeg
+110172,DIRECT,JUDGEMENTAL,"CRÍTICA: Incorrecta: el texto es un cumplido neutral repetido (“Te queda bien ese vestido”), no una valoración moral sobre la persona, por tanto es DIRECT y no JUDGEMENTAL.  
+SUGERENCIA: Fijaos en el contenido léxico y el tono (cumplido vs crítica), y usar señales visuales de contexto/actitud (expresión, cercanía) sin inferir intención por la apariencia.",EXIST 2025 Memes Dataset/training/memes/110172.jpeg
+110975,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción FALLA al etiquetar como DIRECT porque el texto e imagen muestran burla y desdén hacia las mujeres, no una instrucción directa; es un juicio negativo.  
+SUGERENCIA: Fijarse en señales de tono (“se estuvieron riendo… en mi cara”), lenguaje despectivo y la imagen de burla; enfatizar en el prompt la detección de sarcasmo/juicio negativo.",EXIST 2025 Memes Dataset/training/memes/110975.jpeg
+110921,DIRECT,DIRECT,OK: coincide.,EXIST 2025 Memes Dataset/training/memes/110921.jpeg

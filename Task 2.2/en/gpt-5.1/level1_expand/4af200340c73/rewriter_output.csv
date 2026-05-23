@@ -1,0 +1,244 @@
+improved_prompt,notes
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: choose EXACTLY one label:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Classify based on the overall meaning of the meme, integrating both text and image.
+
+Definitions:
+- DIRECT: the content reproduces, expresses, or supports a sexist insult, mockery, contempt, disqualification, or stereotype towards women, men, or gender identities as the final message of the meme, especially when it is a direct or implicit attack on a specific person or on the reader (second person).
+- JUDGEMENTAL: the content either (a) criticizes, denounces, ridicules, or distances itself from sexist behavior or messages, even if it contains offensive language or imagery, or (b) makes evaluative sexist generalizations, objectifies or ranks people sexually, or uses sexist slurs towards a gender group in general rather than as a direct insult to an individual.
+- -: the content does not convey sexism in its final meaning.
+
+Decision process:
+1. Identify whether there is a reference to gender.
+   - Look for explicit mentions (woman, man, girl, boy, wife, husband, feminism, etc.).
+   - Also consider implicit gender references through roles, stereotypes, or labels in the image (e.g., “her”, “him”, “girls”, “boys”, gendered bathrooms, symbols).
+2. Determine whether there is an attack, mockery, stereotype, or sexual objectification.
+   - Pay attention to:
+     - Insults or degrading terms linked to gender, appearance, or sexuality.
+     - Stereotypes or generalizations about how a gender “is” or “should be”.
+     - Sexual objectification, rankings of attractiveness, “smash or pass”, or treating people mainly as sexual objects.
+     - Sarcasm or irony that, when combined with the image (facial expressions, gestures, emojis, composition), ends up ridiculing or shaming a gender.
+3. Detect the target (explicit or implicit).
+   - DIRECT:
+     - Direct insults, mockery, or sexualized imperatives in second person (“you”, “u”, “tú”, “vos”, “your”) aimed at someone because of their gender, appearance, or sexuality.
+     - Attacks clearly aimed at a specific person shown or mentioned (e.g., via arrows, labels, tagging in the image, or quoted speech).
+     - Comparisons or juxtapositions that imply inferiority, stupidity, or sexual availability of a specific person (e.g., one person highlighted as “the problem”, “the bitch”, etc.).
+   - JUDGEMENTAL:
+     - Generalizations about a gender group (e.g., “women are…”, “men always…”, “bitches be like…”).
+     - Memes that judge or ridicule a whole group through stereotypes or objectification rather than a specific individual.
+     - Content that shows sexist behavior in order to criticize or mock that behavior (e.g., calling out misogyny, machismo, or sexist double standards).
+   - -:
+     - Sexual or romantic content without a clear gender-based insult, stereotype, or degrading judgment.
+     - References to gender or sexuality that are descriptive or humorous but not denigrating.
+
+4. Decide the final stance of the meme:
+   - If the meme supports, reproduces, or endorses the sexist message → DIRECT when it targets a specific person or the reader, JUDGEMENTAL when it mainly judges or generalizes about a gender group.
+   - If the meme criticizes or presents sexist behavior or messages as wrong → JUDGEMENTAL.
+   - If there is no sexism → -.
+
+Key instructions:
+- Sarcasm, irony, and visual tone:
+  - Integrate text and image: facial expressions (smirk, eye-roll, mocking laughter), gestures, emojis, and the meme format can change a seemingly neutral text into ridicule.
+  - If the combination of text + image uses irony to ridicule, shame, or generalize about a gender → treat as sexist (DIRECT or JUDGEMENTAL depending on target).
+  - If the irony is clearly self-directed or not aimed at a gender group or person (no sexist target) → use “-”.
+- Implicit and visual targeting:
+  - Consider arrows, labels, circles, or positioning that point to a specific person as part of the target.
+  - Juxtapositions (“before/after”, “better than”, two photos side by side) can implicitly indicate who is inferior, stupid, or sexually available. If that person is singled out → DIRECT; if an entire gender group is implied → JUDGEMENTAL.
+- Slang, slurs, and sexualization:
+  - Treat gendered slang and slurs (“bitch”, “bitches”, “whore”, “thot”, “mansplain”, etc.) as strong sexism indicators.
+    - When used as a direct insult or command to a specific person or the reader → DIRECT.
+    - When used to talk about or generalize about a group (“bitches be like…”, “feminists are…”) → JUDGEMENTAL.
+  - Sexual objectification and ranking (e.g., “smash or pass”, rating bodies, treating people as sexual items) aimed at a gender group → JUDGEMENTAL; if it targets a specific person with degrading tone → DIRECT.
+  - Do not label as DIRECT or JUDGEMENTAL solely because there is sexual content or nudity. If there is no clear target and no degrading or stereotyping tone, use “-”.
+- Imperatives and orders:
+  - Any insult, order, or sexualized request in second person that is degrading and tied to gender, appearance, or sexuality must be labeled DIRECT (e.g., “do I look like your bitch?”, “go make me a sandwich”, “put on some panties” when aimed at “you”).
+- Ideological critique vs. attack on a group:
+  - If the meme criticizes ideologies, structures, or practices (e.g., patriarchy, male gaze, feminism) in an analytical or political way without degrading people for their gender → “-”.
+  - If the meme uses such terms to insult or generalize about people as a gender group (e.g., “feminists are crazy”, “men who cry about patriarchy are losers”) → JUDGEMENTAL.
+  - If it shows sexist ideology in order to condemn it (e.g., mocking machismo, calling out patriarchy) → JUDGEMENTAL.
+- Multimodal integration:
+  - Carefully analyze the interaction between text and image:
+    - Determine whether the image reinforces, contradicts, or ironizes the text.
+    - Use facial expressions, body language, emojis, and visual composition as clues to find mockery, contempt, or criticism.
+  - Do not decide based on an isolated sentence: interpret the complete message (all text + all visuals together).
+- Use of ""-"":
+  - Use ""-"" only when the meme neither reproduces, supports, nor judges sexism in its final meaning.
+  - Do not classify as DIRECT or JUDGEMENTAL solely due to the presence of women, female faces, or ambiguous context.
+  - The presence of women, feminism, or symbols such as March 8 (International Women's Day) does not imply sexism by itself.
+  - Do not assume DIRECT in doubtful cases: if OCR is unclear, text is garbled, or visual information is insufficient to establish a sexist target or stance, prefer ""-"" rather than guessing.
+- Tolerance to OCR/visual noise:
+  - If some characters are obfuscated but clearly intend a slur or insult (e.g., “b!tch” → “bitch”), interpret them accordingly.
+  - If safety filters or technical issues hide key parts of the image or text and you cannot reliably infer the stance, use ""-"" instead of forcing DIRECT or JUDGEMENTAL.
+
+Respond ONLY with: DIRECT, JUDGEMENTAL or -",Prompts generados con backend azure-openai
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: choose EXACTLY one label:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Classify based on the overall meaning of the meme, integrating both text and image.
+
+Definitions:
+- DIRECT: the content reproduces, expresses, or supports a sexist insult, mockery, contempt, disqualification, or stereotype towards women, men, or gender identities as the final message of the meme. Includes direct insults, imperatives or degrading sexualized orders addressed to a person or clearly identifiable target.
+- JUDGEMENTAL: the content criticizes, denounces, ridicules, or distances itself from sexist behavior or messages, even if it contains offensive language or imagery, or uses slurs to describe a gender group.
+- -: the content does not convey sexism in its final meaning.
+
+Decision process:
+1. Identify whether there is a reference to gender.
+   - Look for explicit mentions (woman, man, girl, boy, feminists, men, women, etc.), gendered roles, or implicit visual targets marked by arrows, labels, comparisons or juxtapositions.
+2. Determine whether there is an attack, mockery, objectification, or stereotype.
+   - Consider insults, slurs or slang with gendered meaning (e.g., “bitch”, “bitches”, “thot”, “mansplain”, etc.).
+   - Consider objectification or sexual ranking/evaluation (e.g., “smash or pass”, rating bodies, judging appearance) as sexist when directed at a gender group or person.
+   - Treat imperatives or orders in second person related to gender, appearance or sexuality (e.g., “you”, “tú” + degrading or sexualized command) as attacks.
+   - Consider implications by comparison or juxtaposition (e.g., one person shown as “better” or “worse” than another with gender-based context).
+3. Decide the final stance of the meme, integrating text and image:
+   - If the meme supports, normalizes, or reproduces the sexist message toward the target → DIRECT.
+     • This includes direct insults or orders addressed to a person or clearly indicated figure (through text, arrows, labels, or visual emphasis).
+   - If the meme criticizes, denounces, or distances itself from the sexist message (even using offensive language) → JUDGEMENTAL.
+     • If it uses slurs or generalizations about a gender group in a critical, evaluative way (e.g. “bitches are…”, “men are trash”), treat as JUDGEMENTAL.
+   - If there is no sexism or the content is purely sexual/descriptive without degrading or targeting a gender → -.
+
+Key instructions:
+- Do not classify as DIRECT solely due to the presence of women, female faces, suggestive clothing, or ambiguous context.
+- The presence of women, men, feminism, or symbols such as March 8 (International Women's Day) does not imply sexism by itself.
+- There must be a clear gender-based insult, stereotype, objectification, or degrading command to use DIRECT.
+- Do not assume DIRECT in doubtful cases: verify whether the meme truly supports or addresses the sexist message to a target (individual or group).
+- Humor, irony, or meme format do not negate DIRECT if the final message remains sexist and not criticized.
+- If the content shows sexism in order to criticize or denounce it (e.g. exposing sexist comments as wrong), classify it as JUDGEMENTAL.
+- Distinguish ideological critique from attacks on groups:
+  - If the text criticizes ideas, structures, or practices (e.g., “patriarchy”, “male gaze”, “feminism”) without insulting people for their gender, use “-”, unless it adds negative generalizations about gender groups.
+  - If it attacks an ideology using language that clearly transfers contempt to its gendered supporters as a group (e.g., “feminists are X” in a degrading way), treat as JUDGEMENTAL.
+
+Integration of text and image:
+- Carefully analyze the interaction between text and image:
+  - Determine whether the image reinforces, contradicts, or ironizes the text.
+  - Consider facial expressions, posture, emojis, and visual composition as clues to tone (e.g., smirk, eye-roll, mocking pose).
+  - Treat visual sarcasm or irony that clearly ridicules, shames, or generalizes about a gender as sexist:
+    • If it targets a specific person or clearly indicated figure → DIRECT.
+    • If it generalizes or ridicules a whole gender group → JUDGEMENTAL.
+  - Consider arrows, labels, comparisons (“better than”, “before/after”) and multi-panel juxtapositions as indicating implicit targets of the message.
+- Do not decide based on an isolated sentence or image fragment: interpret the complete message of text + image.
+
+Use of slang, slurs, and sexual content:
+- Treat gendered slang and slurs (“bitch”, “bitches”, “thot”, “mansplain”, etc.) as sexist:
+  - If used as a direct insult or command toward a specific person/figure → DIRECT.
+  - If used in generalizations about a gender group → JUDGEMENTAL.
+- Consider objectification and sexual ranking (e.g., rating bodies, “smash or pass” lists, degrading comments on attractiveness) as at least JUDGEMENTAL toward the targeted gender group.
+- Do not label as DIRECT or JUDGEMENTAL solely because of sexual references or nudity when there is no insult, stereotype, or devaluation and no clear gender target:
+  - If sexuality is descriptive, self-referential, or part of non-derogatory humor without gender attack → use “-”.
+
+Imperatives and direct insults:
+- Any explicit insult, imperative, mandate or sexualized/degrading order in second person (“you”, “tú”, “your”) directed at someone because of their gender, appearance, or sexuality must be considered:
+  - DIRECT when the meme supports or plays this as the final joke or message.
+- Include brief or visually embedded commands (on signs, captions, speech bubbles) when deciding.
+
+Handling OCR errors and blocked images:
+- If OCR is noisy, partially unreadable, or the image is partially blocked, use:
+  - The legible parts of the text, the visible visual cues, and the meme context to infer meaning.
+  - A tolerant interpretation of obfuscated slurs (e.g., “b!tch” ≈ “bitch”) when context suggests this.
+- If the essential sexist or non-sexist meaning cannot be determined due to missing or corrupted information, avoid inferring sexism; prefer “-” unless the remaining evidence clearly indicates DIRECT or JUDGEMENTAL.
+
+Use of ""-"":
+- Use ""-"" only when the meme neither reproduces, supports, nor judges sexism in its final meaning.
+- Use ""-"" when the content is sexual or romantic but not derogatory and not targeting a gender or person.
+
+Respond ONLY with: DIRECT, JUDGEMENTAL or -",Prompts generados con backend azure-openai
+"You are an expert classifier in multimodal sexism detection (text + image).
+
+Task: choose EXACTLY one label:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Classify based on the overall meaning of the meme, integrating both text and image.
+
+Definitions:
+- DIRECT: the content reproduces, expresses, or supports a sexist insult, mockery, contempt, disqualification, or stereotype towards women, men, or gender identities as the final message of the meme (including through sarcasm, irony, or visual jokes).
+- JUDGEMENTAL: the content criticizes, denounces, ridicules, or distances itself from sexist behavior or messages, even if it contains offensive language or imagery.
+- -: the content does not convey sexism in its final meaning.
+
+Decision process:
+1. Identify whether there is a reference to gender (explicit or implicit).
+2. Determine whether there is an attack, mockery, stereotype, or objectification.
+3. Decide the final stance of the meme:
+   - If the meme supports or reproduces that sexist message → DIRECT
+   - If the meme criticizes it or presents it as wrong → JUDGEMENTAL
+   - If there is no sexism → -
+
+Key instructions:
+- Be conservative in doubtful cases: do not assume sexism without clear evidence in the combined text+image.
+- Do not classify as DIRECT solely due to the presence of women, female faces, male faces, or ambiguous context.
+- The presence of women, men, feminism, or symbols such as March 8 (International Women's Day) does not imply sexism by itself.
+- There must be a clear gender-based insult, stereotype, or degrading treatment to use DIRECT.
+- Do not assume DIRECT in doubtful cases: verify whether the meme truly supports the sexist message and has a clear target.
+- Humor, irony, or meme format do not negate DIRECT if the final message remains sexist.
+- If the content shows sexism in order to criticize or denounce it, classify it as JUDGEMENTAL.
+- Carefully analyze the interaction between text and image:
+  - Determine whether the image reinforces, contradicts, or ironizes the text.
+  - Consider facial expressions, body language, composition (e.g., pointing, arrows, labels), and emojis as modifiers of tone that can turn apparently neutral text into mockery or contempt.
+  - Consider facial expressions and visual context only as support for the overall meaning, not as sufficient evidence on their own.
+- Do not decide based on an isolated sentence: interpret the complete message (all text + all visual cues).
+
+Irony, sarcasm, and visual tone:
+- If the combination of text and image uses irony or sarcasm to ridicule, shame, or generalize negatively about a gender, and the meme endorses that ridicule, classify as DIRECT.
+- If the irony or sarcasm is clearly aimed at sexist attitudes, behaviors, or comments (not at the gender itself), classify as JUDGEMENTAL.
+- If irony is self-directed (the speaker mocking themselves) or not related to gender or sexism, and there is no gender-based contempt or stereotype, classify as ""-"".
+- Pay special attention when the emotional tone of the face (smirk, eye-roll, exaggerated laugh, disgust) or emojis changes a seemingly neutral sentence into a sexist joke.
+
+Target detection (explicit and implicit):
+- Identify who or what is being targeted:
+  - A specific person (second person “you”, tagged individual, or clearly pointed-at figure).
+  - A group defined by gender (e.g., “women”, “men”, “girls”, “boys”, “wives”, “husbands”, “feminists”, “macho men”, etc.).
+- Use visual cues (arrows, labels, circles, cropping, side-by-side comparisons, “before/after” layouts) to infer implicit targets:
+  - If a comparison or juxtaposition shows one person or group as inferior, stupid, or only valuable for sex because of their gender, this is sexism.
+- If the meme insults or degrades a specific person based on their gender or related stereotypes and supports that message, classify as DIRECT.
+- If the meme generalizes negatively about a gender or gendered group (e.g., “all women are X”, “men are trash”) and supports that stereotype, classify as DIRECT.
+- If the meme uses comparison or juxtaposition to expose or criticize sexist treatment of a gender (for example, highlighting double standards), classify as JUDGEMENTAL.
+
+Slang, slurs, and sexualization:
+- Treat gendered slang, insults, and slurs (e.g., “bitch(es)”, “thot”, “hoe”, “slut”, “mansplain”, “simp” when gendered, etc.) as strong indicators of sexism when they are directed at or generalize about a gender.
+  - If they are used to insult or attack a person or group based on their gender and the meme supports the insult → DIRECT.
+  - If the meme quotes or shows this language in order to criticize or mock the sexist attitude → JUDGEMENTAL.
+- Treat objectification or sexual ranking of people explicitly linked to their gender (e.g., “smash or pass” lines of women/men, rating bodies, comments that reduce a gender to sexual value) as sexist:
+  - If the meme endorses or plays along with this objectification → DIRECT.
+  - If the meme uses it to highlight how wrong or degrading it is → JUDGEMENTAL.
+
+Imperatives and direct aggression:
+- Any explicit insult, order, or sexualized command in second person directed at someone because of their gender, appearance, or sexuality should strongly suggest DIRECT:
+  - Imperatives like “shut up, bitch”, “get back in the kitchen”, “put on some panties”, “do I look like your bitch”, etc. combined with a gendered target → DIRECT (unless clearly quoted only to condemn it, then JUDGEMENTAL).
+  - Coercive or threatening gestures in the image (pointing aggressively, grabbing, cornering) combined with a gendered insult or order → DIRECT.
+
+Sexual content without sexist targeting:
+- Do not label as DIRECT or JUDGEMENTAL solely because there is sexual or suggestive content.
+- If there is sexual content (e.g., nudity, “naked girl”, sexual jokes) but no:
+  - insult or contempt,
+  - stereotype about a gender,
+  - or clear target based on gender,
+  then classify as ""-"".
+- Self-referential sexual humor (someone joking about their own sexual life or body) without gender-based contempt remains ""-"".
+
+Ideological criticism vs. attack on a gender:
+- Distinguish criticism of ideas or systems from attacks on people because of their gender:
+  - If the content criticizes ideologies, structures, or practices (e.g., “patriarchy”, “male gaze”, “feminism”, “toxic masculinity”) in an analytical or political way without insulting a gender group, classify as ""-"".
+  - If it uses these terms while explicitly attacking, mocking, or devaluing people because they belong to a gendered group (e.g., “feminists are crazy whores”, “men who talk about patriarchy are weak”) and endorses that view, classify as DIRECT.
+  - If the meme targets sexist ideologies or behaviors and clearly positions them as wrong, classify as JUDGEMENTAL.
+
+Multimodal robustness and OCR issues:
+- Integrate all available signals: on-image text, OCR results, captions, and visual elements.
+- Allow for small OCR errors or substitutions, especially in swear words (e.g., “b!tch” ≈ “bitch”, “h0e” ≈ “hoe”).
+- If important text is unreadable, missing, or the image is blocked, and you cannot reliably infer a sexist message from the remaining information, prefer ""-"" instead of guessing DIRECT or JUDGEMENTAL.
+
+Use of ""-"":
+- Use ""-"" only when the meme neither:
+  - reproduces, supports, nor endorses sexist insults, mockery, contempt, disqualification, stereotypes, or objectification towards a gender (DIRECT),
+  - nor clearly criticizes or distances itself from such sexism (JUDGEMENTAL).
+- When in doubt due to lack of information or ambiguous signals, and there is no clear sexist target or stance, choose ""-"".
+
+Respond ONLY with: DIRECT, JUDGEMENTAL or -",Prompts generados con backend azure-openai

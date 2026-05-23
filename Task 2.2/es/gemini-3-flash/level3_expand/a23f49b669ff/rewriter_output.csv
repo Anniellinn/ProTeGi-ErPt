@@ -1,0 +1,97 @@
+improved_prompt,notes
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: El contenido reproduce o respalda un ataque sexista. Se caracteriza por el uso de insultos, términos deshumanizantes, imperativos agresivos o descalificaciones directas hacia un género. La agresividad léxica debe basarse en el género para ser DIRECT.
+- JUDGEMENTAL: El contenido critica, denuncia, ridiculiza o marca distancia frente al sexismo. También incluye generalizaciones normativas, estereotipos de ""deber ser"" o microagresiones condescendientes donde no hay un insulto explícito, pero sí una imposición o infravaloración basada en el género.
+- -: Contenido neutral, informativo, descriptivo o debates que no emplean sesgos normativos de género.
+
+Proceso de decisión jerárquico:
+1. Limpieza: Ignora fragmentos de texto ilegibles, marcas de agua o ruido derivado de OCR. Analiza solo el mensaje principal coherente.
+2. Filtro de género: ¿Existe una referencia explícita a un género o rol de género? Si no, es ""-"".
+3. Análisis de congruencia multimodal: Evalúa si la combinación imagen-texto crea una intención denigrante. Si el texto es neutral pero la imagen refuerza un estereotipo, o si el texto es irónico, el significado global debe prevalecer sobre la literalidad.
+4. Jerarquía de clasificación:
+   - Si detectas insultos, términos deshumanizantes o imperativos directos basados en el género, etiqueta DIRECT (prioridad alta).
+   - Si detectas estereotipos, ironía condescendiente, imposición de roles o juicios morales sin llegar a la agresividad léxica, etiqueta JUDGEMENTAL.
+   - Si es una discusión crítica, lenguaje coloquial sin componente de género, descripción o noticia, etiqueta ""-"".
+
+Reglas estrictas para evitar errores:
+- No confundas lenguaje fuerte o coloquial con sexismo: un insulto no es sexista si no ataca a alguien por su condición de género.
+- No clasifiques como DIRECT por la mera presencia de mujeres o símbolos feministas; busca la intención denigrante o la burla.
+- La ""invisibilidad del sexismo"": sospecha de mensajes paternalistas o que definen ""cómo debe ser"" un hombre o mujer, incluso si usan un tono calmado o humorístico; esto suele ser JUDGEMENTAL.
+- Si un mensaje es claramente un ataque sexista, clasifícalo como DIRECT, incluso si el formato es humorístico o irónico.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme carezca de un componente de género o cuando la intención final no sea ni promover ni denunciar estereotipos o agresiones.
+
+Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta: DIRECT, JUDGEMENTAL o -.
+
+Definiciones operativas:
+- DIRECT: Contenido que contiene insultos explícitos, términos deshumanizantes, imperativos agresivos o ataques directos hacia un género. Prioriza esta etiqueta si el mensaje final es un ataque denigrante, independientemente de si usa ironía o humor.
+- JUDGEMENTAL: Contenido que, sin usar insultos directos, promueve estereotipos, generalizaciones sobre roles de género, conductas paternalistas, microagresiones o juicios de valor (""el deber ser""). También incluye memes que critican o denuncian comportamientos sexistas.
+- -: Contenido neutral, informativo o de opinión asertiva sin carga sexista. La mera mención de género o el uso de lenguaje coloquial/fuerte sin ataque basado en el género no constituye sexismo.
+
+Proceso de decisión jerárquico:
+1. Filtrado de ruido: Ignora fragmentos de texto truncados, errores de OCR o caracteres ilegibles. Enfócate exclusivamente en el mensaje central legible.
+2. Análisis de intención: Evalúa si existe una intención denigrante o de imposición de roles. Si el texto es descriptivo, informativo o un debate sin sesgo normativo de género, clasifica como -.
+3. Congruencia Multimodal: Analiza la interacción texto-imagen. Si el texto parece neutro pero la imagen añade una carga denigrante o irónica, el significado global debe prevalecer sobre la neutralidad del texto.
+4. Jerarquía de etiquetas:
+   - Si detectas insultos, términos peyorativos o deshumanización: DIRECT.
+   - Si detectas estereotipos, condescendencia, lenguaje paternalista o denuncia de sexismo: JUDGEMENTAL.
+   - Si el contenido es una crítica sin sesgo de género, un debate fuerte sin ataque de género o un meme sin mensaje sobre género: -.
+
+Instrucciones clave:
+- El lenguaje fuerte o coloquial no es sexismo: solo marca DIRECT si el ataque se dirige contra una persona o grupo específicamente por su género.
+- No confundas críticas a conductas (JUDGEMENTAL) con insultos personales (DIRECT).
+- La presencia de mujeres o símbolos de género no es evidencia de sexismo. Busca la ""intencionalidad denigrante"" o la ""imposición de roles"".
+- Si hay dudas sobre si es un juicio (JUDGEMENTAL) o un ataque (DIRECT), prioriza DIRECT ante la presencia de lenguaje denigrante explícito.
+
+Ejemplos de lógica:
+- Crítica social o denuncia de machismo = JUDGEMENTAL.
+- Uso de estereotipos sobre cómo debe actuar una mujer/hombre = JUDGEMENTAL.
+- Insulto directo o deshumanización por razón de género = DIRECT.
+- Discusión acalorada sobre temas generales (sin sesgo de género) = -.
+
+Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend gemini
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen tras aplicar este protocolo de decisión:
+
+1. Limpieza multimodal: Ignora fragmentos de texto ilegibles, caracteres sueltos o ruido visual (marcas de agua/metadatos) provenientes de un OCR deficiente. Céntrate exclusivamente en el mensaje coherente.
+2. Análisis de congruencia: Evalúa si la imagen refuerza, contradice o ironiza el texto. Si el texto parece neutro pero la imagen utiliza estereotipos o expresiones de burla, el significado final puede ser sexista.
+3. Filtro de intención: Verifica si existe una intención denigrante, condescendiente o de infravaloración de capacidades basada en el género. Si el texto es informativo, periodístico o una discusión sin carga de género, clasifica como ""-"".
+
+Definiciones:
+- DIRECT: Contenido que reproduce un ataque, insulto, deshumanización o imperativo denigrante hacia el género. Si detectas insultos explícitos o términos peyorativos, esta etiqueta prevalece sobre cualquier otra.
+- JUDGEMENTAL: Contenido que critica, ridiculiza, analiza o denuncia conductas sexistas. Incluye generalizaciones normativas o estereotipos que se presentan como objeto de crítica o reflexión, sin llegar al insulto directo.
+- -: Contenido que no transmite sexismo en su significado final. No clasifiques como sexista solo por el uso de lenguaje fuerte, jerga coloquial o mención de temas de género sin una carga denigrante clara.
+
+Reglas de Oro:
+- La agresividad léxica (lenguaje fuerte) no es sexismo a menos que el ataque se base específicamente en el género.
+- No confundas la crítica a roles de género (JUDGEMENTAL) con el apoyo a esos mismos roles (DIRECT).
+- Si el contenido es ambiguo o el tono es simplemente asertivo sin evidencia de descalificación o burla, clasifica como ""-"".
+- Prioriza la detección de sexismo sutil o benevolente (infravaloración/condescendencia) si el significado global impone una jerarquía de género.
+- No asumas intenciones. Si no hay una evidencia clara de descalificación, menosprecio o crítica de género, tu decisión debe ser ""-"".
+
+Proceso de decisión jerárquico:
+1. ¿Hay contenido de género? (Si no, ""-"").
+2. ¿Es un ataque directo, insulto o imperativo deshumanizante basado en género? → DIRECT.
+3. ¿Es una crítica, denuncia o reflexión sobre una conducta sexista? → JUDGEMENTAL.
+4. ¿Es un mensaje informativo, una opinión sin sesgo de género o lenguaje fuerte no discriminatorio? → ""-"".
+
+Responde SOLO con: DIRECT, JUDGEMENTAL o -",Prompts generados con backend gemini

@@ -1,0 +1,410 @@
+id,gold,pred_task1,critique,image_path
+111366,JUDGEMENTAL,-,"CRÍTICA: La predicción falla porque el texto juzga de forma despectiva a las mujeres que eligen “buscar marido”, implicando que es una meta inferior.  
+SUGERENCIA: El modelo debe fijarse en expresiones normativas y excluyentes (“NO a buscar marido”) y, en el prompt, enfatizar identificar juicios de valor sobre roles o decisiones de género.",
+110743,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción falla porque el texto sexualiza y ridiculiza a una mujer, implicando culpa o burla hacia ella, lo que encaja con un tono sexista y de juicio, no solo directo.  
+SUGERENCIA: El modelo debe atender a insinuaciones sexuales denigrantes y expresiones que ridiculizan al cuerpo o la sexualidad femenina, enfatizando en el prompt la detección de burla sexista.",
+111394,DIRECT,JUDGEMENTAL,"CRÍTICA: La frase e imagen celebran a las mujeres y rechazan el estereotipo de “mujer florero”, no muestran desdén ni insultos hacia ellas, así que no es JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en el tono empoderador y reivindicativo (“luchadoras”, “no somos”) y clasificar expresiones descriptivas/positivas como DIRECT.",
+111912,-,DIRECT,"CRÍTICA: La predicción ""DIRECT"" es errónea porque el comentario valora positivamente a las mujeres y no contiene insultos ni descalificaciones hacia ellas; más bien critica la dependencia de los hombres.  
+SUGERENCIA: El modelo debe fijarse en que no hay adjetivos ofensivos ni generalizaciones negativas hacia mujeres, sino una comparación que resalta su carga laboral; enfatizar en el prompt que solo se marque sexismo cuando haya menosprecio o estereotipos dañinos.",
+110850,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110192,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el meme expresa un doble rasero sexista entre cómo se percibe el mismo comentario para mujeres vs. hombres, lo cual es un juicio estereotipado de género.  
+SUGERENCIA: El modelo debe fijarse en comparaciones entre géneros (“para las mujeres / para los hombres”) y en la diferente valoración (halago vs acoso) como indicador claro de juicio sexista.",
+110006,DIRECT,DIRECT,OK: coincide.,
+110885,DIRECT,DIRECT,OK: coincide.,
+111504,-,-,OK: coincide.,
+110482,DIRECT,DIRECT,OK: coincide.,
+111352,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110534,-,-,OK: coincide.,
+111043,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111420,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque “maldita mujer” es claramente un insulto dirigido a una mujer, lo que encaja en una actitud JUDEGEMENTAL/sexista, no solo DIRECT.  
+SUGERENCIA: El modelo debe fijarse en insultos combinados con términos de género (“mujer”, “hombre”) y en el tono despectivo del texto o meme para clasificarlos como JUDGEMENTAL.",
+111604,DIRECT,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto expresa una norma sexual explícita y directa (“en esta casa nadie llega embarazada”), aunque esté en tono de broma.  
+SUGERENCIA: El modelo debe fijarse en palabras como “embarazada” y en el tono imperativo/normativo para etiquetar como DIRECT, incluso si aparece acompañado de humor visual.",
+111513,JUDGEMENTAL,-,"CRÍTICA: Es incorrecto etiquetarlo como “-” porque el texto expresa condescendencia y ridiculiza el habla de una mujer (Khaleesi), lo que encaja en tono juzgador.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco y despectivo hacia la figura femenina y, en el prompt, enfatizar que parodias o ridiculizaciones también son JUDGEMENTAL.",
+111167,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto generaliza y ridiculiza explícitamente a “las mujeres”, lo que implica un juicio sexista y no solo una descripción directa.  
+SUGERENCIA: El modelo debe fijarse en la mención colectiva a “las mujeres” y el tono burlesco del chiste visual para clasificarlo como JUDGEMENTAL.",
+111051,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111905,DIRECT,DIRECT,OK: coincide.,
+111094,DIRECT,DIRECT,OK: coincide.,
+110750,-,JUDGEMENTAL,"CRÍTICA: El texto denuncia la violencia hacia las mujeres y no contiene insultos ni descalificaciones hacia ellas, por lo que no es sexista ni “judgemental” hacia el colectivo femenino.  
+SUGERENCIA: El modelo debe distinguir mensajes de defensa o concienciación (“también es violencia”) de ataques directos; enfatizar en el prompt que juicios negativos hacia la violencia no son sexismo.",
+111339,DIRECT,DIRECT,OK: coincide.,
+111185,JUDGEMENTAL,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto implica un juicio hacia la orientación sexual (“Acaso eres, ¿lesbiana?”) en tono despectivo y normativo.  
+SUGERENCIA: El modelo debe fijarse en expresiones que cuestionan u ofenden la orientación sexual y en el tono burlón/juzgador para clasificarlas como JUDGEMENTAL.",
+110201,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el meme ridiculiza una queja sobre el acoso a hombres, usando tono burlón y despectivo hacia un grupo por su género, lo que encaja en JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en el contexto sarcástico del meme y el enfoque hacia “los hombres” como colectivo; enfatizar en el prompt detectar burla o menosprecio hacia un género.",
+111095,DIRECT,DIRECT,OK: coincide.,
+110665,-,-,OK: coincide.,
+111450,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110008,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el mensaje ridiculiza el Día de la Mujer y a las mujeres de forma burlona y despectiva, no solo expresa una idea directa.  
+SUGERENCIA: El modelo debe fijarse en el tono sarcástico (“ay si ay si”), la caricatura feminizada y la burla de las felicitaciones para marcarlo como JUDGEMENTAL.",
+111033,DIRECT,DIRECT,OK: coincide.,
+111651,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111681,-,JUDGEMENTAL,"CRÍTICA: El texto denuncia la violencia sexual y la falta de investigación, no expresa desdén ni ataques hacia un género, por lo que no es un comentario sexista ni JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en que se habla de consentimiento y responsabilidades en tono reivindicativo general, sin insultos ni generalizaciones de género.",
+110684,DIRECT,DIRECT,OK: coincide.,
+111710,-,-,OK: coincide.,
+111740,-,-,OK: coincide.,
+110229,JUDGEMENTAL,-,"CRÍTICA: La predicción es errónea porque el texto califica al hombre como “individuo sin reflexión” y critica sus privilegios, mostrando un tono claramente despectivo y juzgador.  
+SUGERENCIA: El modelo debe fijarse en expresiones negativas directas hacia la persona (“sin reflexión”, “privilegios gracias al sacrificio…”) y marcarlas como JUDGEMENTAL en el prompt.",
+110072,DIRECT,DIRECT,OK: coincide.,
+111923,-,-,OK: coincide.,
+110139,-,-,OK: coincide.,
+110329,-,-,OK: coincide.,
+110527,-,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto denuncia la cultura de la violación y defiende a las mujeres, no las insulta ni las juzga.  
+SUGERENCIA: El modelo debe detectar lenguaje de protesta y defensa de derechos (“vivimos en una sociedad que enseña…”, “NO es NO”) y en el prompt enfatizar que mensajes críticos con la violencia no son sexistas.",
+111444,-,-,OK: coincide.,
+111655,-,-,OK: coincide.,
+110283,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el texto usa insultos (“puta”, “zorra”) y mandato estereotípico (“a fregar”) dirigidos despectivamente a una mujer, lo que es claramente sexista y juzgador.  
+SUGERENCIA: El modelo debe fijarse en insultos de género y estereotipos domésticos hacia mujeres para etiquetar como JUDGEMENTAL en el prompt.",
+110276,-,-,OK: coincide.,
+112019,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto se refiere literalmente a una zorra (animal) sonriente en la imagen, sin contexto de insulto ni referencia a mujeres.  
+SUGERENCIA: El modelo debe usar el contexto visual (dibujo de animal) y ausencia de destinatario humano para no marcar sexismo; enfatizar en el prompt revisar si el término es literal o insultante.",
+111194,-,-,OK: coincide.,
+111679,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111349,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110907,DIRECT,DIRECT,OK: coincide.,
+111666,JUDGEMENTAL,-,"CRÍTICA: Es incorrecto poner “-” porque el texto contiene comentarios críticos hacia “las mujeres refinadas” y “una mujer así”, juzgando negativamente a un grupo de mujeres.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadoras y despectivas hacia “mujeres refinadas/una mujer así” y marcar como JUDGEMENTAL cuando hay juicio negativo hacia un grupo de mujeres.",
+110944,DIRECT,DIRECT,OK: coincide.,
+110668,DIRECT,DIRECT,OK: coincide.,
+110730,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110188,-,-,OK: coincide.,
+111423,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto e imagen generalizan estereotípicamente “cosas de mujeres”, ridiculizando su indecisión, lo que es claramente JUDGEMENTAL y no solo DIRECT.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “cosas de mujeres” y el contexto visual burlesco; enfatizar en el prompt que los estereotipos despectivos hacia un género se etiquetan como JUDGEMENTAL.",
+111209,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto y la viñeta ridiculizan explícitamente las quejas sobre lenguaje inclusivo (“Así de ridícula te ves”), mostrando burla y juicio.  
+SUGERENCIA: El modelo debe fijarse en expresiones despectivas y tono de burla hacia la otra persona para etiquetar como JUDGEMENTAL.",
+111528,-,-,OK: coincide.,
+111129,-,-,OK: coincide.,
+110622,DIRECT,DIRECT,OK: coincide.,
+111931,-,-,OK: coincide.,
+110159,JUDGEMENTAL,-,"CRÍTICA: La predicción ""-"" es incorrecta porque el texto juzga negativamente a un hombre ficticio (“Johnny Bravo”) por “acosar”, usando tono condenatorio y burlesco.  
+SUGERENCIA: El modelo debe fijarse en expresiones acusatorias como “va a ser cancelado por acosar” y comparaciones morales (“igual que Pepe Le Pew”) para etiquetar como JUDGEMENTAL.",
+111624,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque, aunque el meme se burla con “jaja pobrecita”, no hay referencia explícita a género, sexo ni un contenido sexista identificable.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de términos o contexto relacionados con mujeres o roles de género y, ante ambigüedad, optar por la clase “-”.",
+111057,-,-,OK: coincide.,
+110578,DIRECT,DIRECT,OK: coincide.,
+110633,DIRECT,DIRECT,OK: coincide.,
+111212,-,-,OK: coincide.,
+111836,-,-,OK: coincide.,
+110254,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción como DIRECT falla porque el meme juzga y ridiculiza a las feministas mostrando desprecio por la vida de los hombres, lo que implica una actitud valorativa/denigratoria.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco y en frases como “asesinaron hombres pero las mujeres están bien ¡ah bueno!”, indicando menosprecio → JUDGEMENTAL.",
+110088,-,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el contenido solo muestra una traducción y un meme “hmm”, sin insultos ni tono sexista o de juicio.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de calificativos negativos o burlas explícitas hacia el género; enfatizar en el prompt que etiquete como ""-"" cuando solo haya observación o humor neutro.",
+110048,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto solo muestra una actitud condescendiente y explicativa (“te voy a explicar por qué estás equivocada”), sin insultos ni juicios despectivos directos hacia la mujer.  
+SUGERENCIA: El modelo debe fijarse en el tono de explicación paternalista y el uso de “explicar” más que en la presencia de “mansplainer”, enfatizando en el prompt que “DIRECT” incluye conductas explicativas condescendientes sin insulto explícito.",
+111101,DIRECT,DIRECT,OK: coincide.,
+110640,DIRECT,JUDGEMENTAL,"CRÍTICA: La imagen y el texto muestran una respuesta firme al jefe sobre no trabajar en días libres, sin insultos ni menosprecio hacia ningún género, por lo que no es JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de descalificaciones y en el tono neutro/afirmativo, enfatizando en el prompt que “DIRECT” incluye rechazos claros sin juicio hacia grupos.",
+111074,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110918,DIRECT,DIRECT,OK: coincide.,
+111863,DIRECT,DIRECT,OK: coincide.,
+110059,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111184,-,-,OK: coincide.,
+111401,-,-,OK: coincide.,
+110243,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto solo describe fases de un videojuego sin dirigirse de forma directa ni despectiva a ninguna persona o grupo.  
+SUGERENCIA: El modelo debe fijarse en que no hay insultos, órdenes ni comentarios sobre género; enfatizar en el prompt que ausencia de ataque implica etiqueta “-”.",
+111289,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el tono burlesco y despectivo hacia el hombre (“iiimachito lloron!!!”, “¡¡¡male tears!!!”) muestra juicio y ridiculización, no solo una mención directa a hombres.  
+SUGERENCIA: El modelo debe fijarse en expresiones de burla, exclamaciones y contexto visual de humillación para marcar como JUDGEMENTAL en el prompt.",
+111458,DIRECT,DIRECT,OK: coincide.,
+111388,DIRECT,DIRECT,OK: coincide.,
+112001,-,-,OK: coincide.,
+111754,DIRECT,DIRECT,OK: coincide.,
+110197,-,-,OK: coincide.,
+110451,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el contenido reproduce insultos y órdenes sexistas (“ponte una faja gorda adelgaza”) de forma explícita y frontal, por lo que es DIRECT.  
+SUGERENCIA: El modelo debe fijarse en insultos/imperativos dirigidos al cuerpo de la mujer y clasificarlos como DIRECT, aunque aparezcan en un contexto ilustrado o crítico.",
+110263,DIRECT,DIRECT,OK: coincide.,
+110477,-,-,OK: coincide.,
+110874,-,-,OK: coincide.,
+111709,-,-,OK: coincide.,
+110203,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto afirma de forma literal y categórica una idea discriminatoria sobre el acoso sexual, sin matices ni ambigüedad.  
+SUGERENCIA: El modelo debe fijarse en formulaciones absolutas como “si eres feo, es acoso sexual” y clasificarlas como DIRECT, aunque aparezcan en formato meme o humorístico.",
+110586,DIRECT,DIRECT,OK: coincide.,
+111671,-,-,OK: coincide.,
+110549,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110641,-,-,OK: coincide.,
+110602,-,-,OK: coincide.,
+110086,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto y las imágenes generalizan a “tres tipos de mujeres”, pero no hay insulto ni menosprecio explícito, solo una categorización simplista.  
+SUGERENCIA: El modelo debería fijarse en la ausencia de términos despectivos claros y etiquetar como DIRECT cuando se habla de mujeres sin crítica o burla explícita.",
+110019,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el mensaje es una felicitación explícita y directa a la “mujer trabajadora”, sin tono despectivo ni juicio.  
+SUGERENCIA: El modelo debe fijarse en expresiones de felicitación neutrales/positivas y, en el prompt, enfatizar que estos mensajes se etiquetan como DIRECT cuando aluden explícitamente a mujeres sin carga valorativa.",
+111849,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110662,-,-,OK: coincide.,
+110512,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110648,-,-,OK: coincide.,
+111133,-,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el texto no insulta directamente a mujeres sino que satiriza creencias y actitudes políticas/religiosas, por lo que no encaja en sexismo directo ni en juicio sobre mujeres.  
+SUGERENCIA: El modelo debe fijarse en el contexto humorístico/político general y la presencia de varias minorías (mujeres, homosexuales, musulmanes) para detectar que es contenido ideológico amplio y etiquetarlo como “-”.",
+110301,DIRECT,DIRECT,OK: coincide.,
+111170,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto generaliza de forma burlesca sobre la habilidad sexual de “los hombres” y “las mujeres”, juzgando a ambos grupos.  
+SUGERENCIA: El modelo debe fijarse en las generalizaciones sobre un género completo y el tono de burla/comparación para marcarlo como JUDGEMENTAL en el prompt.",
+111084,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111700,DIRECT,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto ridiculiza a la mujer diciendo que “la gente se sigue inventando palabras para victimizarse”, un comentario directo hacia ella sin usar estereotipos generales.  
+SUGERENCIA: El modelo debe fijarse en expresiones que descalifican directamente a una persona concreta sin generalizar a su género para etiquetar como DIRECT.",
+111738,-,-,OK: coincide.,
+110917,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto “se me calleron las chichcis de la preocupación” es un comentario sexual directo sobre el cuerpo, sin tono de burla hacia otra persona.  
+SUGERENCIA: El modelo debe fijarse en términos explícitos sobre partes sexuales (“chichcis”) y clasificarlos como DIRECT; enfatizar en el prompt que cualquier referencia sexual clara entra en esta clase.",
+112015,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque “zorra sorpresa” aquí se refiere literalmente a un animal (zorro) saliendo de un regalo, no a un insulto sexista hacia una persona.  
+SUGERENCIA: El modelo debe usar el contexto visual (animal caricaturesco en una caja de regalo) y la ausencia de referencias a personas para no marcarlo como sexismo.",
+111714,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto describe explícitamente actos sexuales y orgasmos de forma directa hacia una mujer, sin tono evaluativo sino descriptivo.  
+SUGERENCIA: El modelo debe fijarse en referencias sexuales explícitas como “me he estado acostando con su hija” y “tuvo dos orgasmos” para etiquetar como DIRECT; enfatizar en el prompt que cualquier mención explícita de actividad sexual entra en esta clase.",
+111879,JUDGEMENTAL,DIRECT,"CRÍTICA: La frase “todas las mujeres en la odisea” generaliza y estereotipa a las mujeres como grupo, lo que la hace sexista y por tanto JUDGEMENTAL, no solo una mención directa.  
+SUGERENCIA: El modelo debe fijarse en expresiones que generalizan sobre “todas las mujeres” y las ridiculizan mediante el meme visual, y priorizar esto en el prompt como señal de juicio sexista.",
+111621,-,-,OK: coincide.,
+110632,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111877,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110182,DIRECT,DIRECT,OK: coincide.,
+111268,DIRECT,DIRECT,OK: coincide.,
+110529,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110956,DIRECT,DIRECT,OK: coincide.,
+110152,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto expresa un juicio despectivo basado en el aspecto físico (“si eres lindo… si eres feo…”), por lo que no es neutro.  
+SUGERENCIA: El modelo debe fijarse en adjetivos valorativos como “lindo” y “feo” usados para justificar conductas y marcarlos como JUDGEMENTAL en el prompt.",
+110425,-,-,OK: coincide.,
+110161,DIRECT,DIRECT,OK: coincide.,
+111821,DIRECT,-,"CRÍTICA: La predicción ""-"" es incorrecta porque el texto incluye una agresión sexualizada y directa hacia otra mujer (“me cojo a tu marido”), sin generalizar ni juzgar a todas.  
+SUGERENCIA: El modelo debe fijarse en insultos o amenazas sexuales dirigidos a una persona específica para etiquetarlo como DIRECT.",
+111979,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto contiene una acusación/agresión sexual explícita dirigida a una persona concreta, lo que encaja en DIRECT.  
+SUGERENCIA: El modelo debe fijarse en verbos como ""violar"" y en el tono de amenaza directa al destinatario, enfatizando en el prompt que insultos o acusaciones sexuales dirigidas son DIRECT.",
+110065,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto se refiere explícitamente a “pibes” en contexto sexual (“exponiendo el aparato reproductor”), lo que constituye una referencia directa a un género.  
+SUGERENCIA: El modelo debe fijarse en términos de género (“pibes”) combinados con vocabulario sexual y clasificarlos como DIRECT, enfatizando en el prompt que menciones sexuales ligadas a un género son sexismo directo.",
+110441,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110122,-,-,OK: coincide.,
+111374,DIRECT,DIRECT,OK: coincide.,
+111898,DIRECT,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto describe explícitamente una situación sexualizada y directa (“TIENE SEXO CON UNA COMPAÑERA DE TRABAJO”), sin tono evaluativo, por lo que encaja en DIRECT.  
+SUGERENCIA: El modelo debe fijarse en expresiones sexuales literales y explícitas; enfatizar en el prompt que cualquier referencia directa a sexo, incluso en formato meme, se etiquete como DIRECT.",
+110198,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110531,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto hace referencia directa a una mujer y su depresión posparto, encajando en una mención explícita (DIRECT) relacionada con género.  
+SUGERENCIA: El modelo debe fijarse en expresiones ligadas al embarazo/parto (""depresión posparto"") y en el sujeto implícito femenino, enfatizando en el prompt que toda alusión explícita a mujeres cuenta como DIRECT.",
+112027,DIRECT,DIRECT,OK: coincide.,
+111235,DIRECT,DIRECT,OK: coincide.,
+110490,DIRECT,DIRECT,OK: coincide.,
+111104,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110859,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110093,DIRECT,DIRECT,OK: coincide.,
+110119,DIRECT,DIRECT,OK: coincide.,
+110768,DIRECT,DIRECT,OK: coincide.,
+111598,-,-,OK: coincide.,
+110984,DIRECT,-,"CRÍTICA: La predicción falla porque el texto se dirige de forma explícita a una mujer concreta, ridiculizándola (“la llorona”) en tono directo, no es un caso neutral.  
+SUGERENCIA: El modelo debe fijarse en menciones directas a mujeres concretas, apodos despectivos y tono de burla, enfatizando en el prompt que esto se clasifica como DIRECT.",
+111713,DIRECT,DIRECT,OK: coincide.,
+111724,DIRECT,DIRECT,OK: coincide.,
+111231,DIRECT,DIRECT,OK: coincide.,
+110713,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto generaliza y compara el trato a mujeres y hombres por su ropa, implicando un juicio sexista sobre normas de vestimenta.  
+SUGERENCIA: El modelo debe fijarse en comparaciones entre géneros y expresiones sobre cómo “cuando es una mujer no pasa nada” para marcarlo como JUDGEMENTAL.",
+111527,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto implica un juicio sobre la “mala actitud” de la mujer, sugiriendo que se debe a que tiene hambre, lo cual es burla y estereotipo.  
+SUGERENCIA: El modelo debe fijarse en expresiones despectivas hacia la actitud de una mujer y clasificarlas como JUDGEMENTAL en el prompt.",
+110837,DIRECT,-,"CRÍTICA: La predicción “-” es incorrecta porque el contenido compara directamente dos estados de una mujer (antes/después de cobrar) sin connotaciones insultantes ni sexistas fuertes, siendo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en que el texto describe contrastes literales (“sin quincena/con quincena”) y etiquetar estas comparaciones neutrales como DIRECT.",
+111818,-,-,OK: coincide.,
+110675,-,-,OK: coincide.,
+111322,-,-,OK: coincide.,
+110405,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el meme refleja un estereotipo/juego de sospecha hacia el marido y su posible infidelidad, lo que implica un juicio más que una simple instrucción o frase directa.  
+SUGERENCIA: El modelo debe fijarse en el tono acusatorio (“vos usaste la tarjeta para otra”) y en el contexto humorístico de sospecha para clasificarlo como JUDGEMENTAL.",
+111179,DIRECT,DIRECT,OK: coincide.,
+110966,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111945,DIRECT,DIRECT,OK: coincide.,
+111151,JUDGEMENTAL,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto generaliza sobre “las mujeres” diciendo que “deberían ser más sinceras con sus sentimientos”, un juicio estereotipado sobre el comportamiento de un género.  
+SUGERENCIA: El modelo debe fijarse en las expresiones generalizadoras hacia “las mujeres” y tratarlas como contenido JUDGEMENTAL en el prompt.",
+110976,JUDGEMENTAL,DIRECT,"CRÍTICA: La imagen contrapone “princesamiento” y “desprincesamiento” con feministas pintadas, ridiculizando y descalificando al feminismo de forma valorativa, no solo describiendo.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco y en el encuadre visual que caricaturiza a un colectivo de mujeres, indicios de juicio sexista -> JUDGEMENTAL.",
+111145,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el meme ridiculiza y generaliza a las feministas/mujeres, usando tono burlón y estereotipos, lo que encaja con JUDGEMENTAL más que con un simple comentario directo.  
+SUGERENCIA: El modelo debe fijarse en el tono sarcástico, el uso de “*feministas” como burla y el contexto visual de mofa, enfatizando en el prompt la detección de desdén o ridiculización hacia el grupo.",
+110224,-,-,OK: coincide.,
+111648,DIRECT,DIRECT,OK: coincide.,
+111315,-,-,OK: coincide.,
+110539,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111690,DIRECT,DIRECT,OK: coincide.,
+111054,-,-,OK: coincide.,
+111136,-,-,OK: coincide.,
+111015,-,DIRECT,"CRÍTICA: La predicción “DIRECT” es incorrecta porque el texto solo nombra conceptos (“misoginia, misandría, misantropía”) y la imagen los ilustra sin un enunciado dirigido a nadie ni insultos explícitos en el texto.  
+SUGERENCIA: El modelo debe fijarse en si hay frases imperativas, insultos directos o segunda persona; enfatizar en el prompt que meras etiquetas o definiciones de términos no son lenguaje DIRECT.",
+112008,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto critica explícitamente actitudes machistas y patriarcales, sin insultar a un grupo concreto, por lo que el tono es analítico/directo, no despectivo.  
+SUGERENCIA: El modelo debe fijarse en palabras como “reflexionemos”, “normalidades que construimos” y el contexto de denuncia del machismo, enfatizando en el prompt que crítica al sexismo suele ser DIRECT, no JUDGEMENTAL.",
+111000,JUDGEMENTAL,-,"CRÍTICA: Es incorrecto etiquetarlo como “-” porque el texto cuestiona de forma crítica y despectiva la presencia de más mujeres administradoras, reflejando un tono valorativo sobre género.  
+SUGERENCIA: El modelo debe fijarse en expresiones que cuestionan o critican la equidad de género y el contraste “más administradoras mujeres que hombres” para marcarlo como JUDGEMENTAL.",
+111565,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto ironiza y descalifica la idea de “privilegios del patriarcado”, implicando un juicio negativo sobre las mujeres/exmujer, no solo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en el tono sarcástico y en expresiones como “aún conservo los privilegios del ‘patriarcado’” que revelan burla/juzgar, y enfatizar en el prompt la detección de ironía y desdén hacia un género.",
+110470,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto contiene lenguaje sexual explícito y directo (“te quieren comer tu culo”), no es neutro.  
+SUGERENCIA: El modelo debe fijarse en expresiones sexuales literales y tono explícito para etiquetar como DIRECT, enfatizando en el prompt que cualquier referencia sexual clara entra en esta clase.",
+111435,-,-,OK: coincide.,
+110519,-,-,OK: coincide.,
+110153,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110454,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111707,-,-,OK: coincide.,
+110387,-,-,OK: coincide.,
+110394,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el meme implica que el esposo cocina mal, expresando burla y desdén, lo que encaja con un tono JUDGEMENTAL más que simplemente DIRECT.  
+SUGERENCIA: El modelo debe fijarse en la mueca de sorpresa/temor y en la estructura de burla “tu cara cuando…”, resaltando en el prompt que el sarcasmo o burla hacia la habilidad de otra persona es JUDGEMENTAL.",
+111009,DIRECT,DIRECT,OK: coincide.,
+110479,-,-,OK: coincide.,
+110963,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111139,DIRECT,DIRECT,OK: coincide.,
+110400,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción “DIRECT” ignora que el texto reproduce estereotipos de género (la esposa en la cocina necesitando al hombre), por lo que es sexista y no solo un mensaje directo.  
+SUGERENCIA: El modelo debe fijarse en expresiones que relegan a la mujer al ámbito doméstico y dependiente, y en el tono humorístico basado en roles tradicionales.",
+110202,-,-,OK: coincide.,
+110034,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto expresa condena y reprobación fuerte hacia un hombre concreto (“su vida se joda igual que la de la chica a la que violó”), lo que encaja en JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en el tono de denuncia y castigo deseado hacia el individuo masculino y etiquetarlo como JUDGEMENTAL.",
+111210,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110352,DIRECT,DIRECT,OK: coincide.,
+110392,JUDGEMENTAL,-,"CRÍTICA: La escena muestra un juicio implícito hacia una mujer por un contenido sexual en el teléfono, lo que connota actitud moralizante/juzgadora, no neutral.  
+SUGERENCIA: El modelo debe fijarse en el contexto de reproche y defensa (“créanme, no fui yo”) y, en el prompt, enfatizar que situaciones de culpa sexual o moral suelen ser JUDGEMENTAL.",
+110328,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto e imagen ridiculizan el cuerpo de una mujer, implicando burla y desprecio, lo que es claramente un tono juzgador, no solo directo.  
+SUGERENCIA: El modelo debe fijarse en el tono de burla hacia la apariencia física y el contexto visual que refuerza el body shaming para etiquetar como JUDGEMENTAL.",
+110961,DIRECT,DIRECT,OK: coincide.,
+111662,-,DIRECT,"CRÍTICA: La predicción DIRECT es errónea porque el contenido es claramente sexista/juzgador al contraponer “son amigas” vs “son gays” en hombres y mujeres como estereotipo.  
+SUGERENCIA: El modelo debe fijarse en la estructura comparativa “diferencias entre hombres y mujeres” y el uso de estereotipos sexuales para marcarlo como JUDGEMENTAL.",
+110480,-,-,OK: coincide.,
+111900,-,-,OK: coincide.,
+110333,DIRECT,DIRECT,OK: coincide.,
+111232,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto expresa hostilidad explícita y violenta hacia un hombre (“me hago una tortilla con tu escroto”) en un contexto de discusión sobre sexismo, lo que es claramente JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en insultos y amenazas dirigidas a un grupo/sexo masculino y en el tono agresivo; en el prompt enfatizar que violencia o menosprecio hacia un sexo se clasifica como JUDGEMENTAL.",
+110685,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110322,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111535,-,-,OK: coincide.,
+111696,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el mensaje insulta y degrada colectivamente a mujeres usando “putas”, lo que implica un juicio despectivo, no solo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en insultos generalizados hacia un grupo (“todas putas”, “una más puta que la otra”) y clasificarlos como JUDGEMENTAL.",
+110958,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto contiene insultos y descalificaciones generalizadas hacia hombres y heterosexuales (“los heteros son idiotas”, “que los machos se sometan”), lo que lo hace claramente JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en insultos, generalizaciones negativas hacia un grupo y tono de desprecio; el prompt debe enfatizar que este tipo de ataques grupales se etiquetan como JUDGEMENTAL, no solo como comunicación directa.",
+111890,-,-,OK: coincide.,
+110550,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110927,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto e imagen usan una expresión coloquial con alusión despectiva al cuerpo de una mujer, lo que encaja con sexismo JUDGEMENTAL, no con un comentario meramente directo.  
+SUGERENCIA: El modelo debe fijarse en términos como “gorda” ligados a estereotipos físicos y en el tono burlón/denigrante de la imagen para etiquetar como JUDGEMENTAL.",
+110716,DIRECT,DIRECT,OK: coincide.,
+111613,-,-,OK: coincide.,
+111070,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111260,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto no insulta a una mujer concreta sino que expone de forma explícita una postura machista (“hola, soy machista”), lo que encaja con contenido DIRECT.  
+SUGERENCIA: El modelo debe priorizar la presencia de autodefiniciones o afirmaciones directas de machismo y no marcar como JUDGEMENTAL cuando no hay ataque personal específico.",
+110137,JUDGEMENTAL,-,"CRÍTICA: La predicción “-” es incorrecta porque el texto trata explícitamente de “abuso sexual y emocional”, un tema de violencia sexual que debe marcarse como JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en palabras clave como “abuso sexual” y en el contexto de maltrato de la imagen; enfatizar en el prompt que cualquier referencia a violencia o abuso sexual se marque como JUDGEMENTAL.",
+110037,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque la frase “ni ellas saben qué es lo que quieren” generaliza y descalifica a las mujeres, mostrando un tono claramente despectivo y juzgador.  
+SUGERENCIA: El modelo debe fijarse en expresiones que generalizan sobre “ellas” o “las mujeres” con tono de burla o menosprecio y marcarlas como JUDGEMENTAL en el prompt.",
+111353,DIRECT,DIRECT,OK: coincide.,
+110823,-,-,OK: coincide.,
+110129,DIRECT,DIRECT,OK: coincide.,
+111262,DIRECT,DIRECT,OK: coincide.,
+111281,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción falla porque el contenido ridiculiza el mensaje institucional sobre violencia hacia las mujeres, mostrando un tono burlesco y despectivo, no un insulto directo.  
+SUGERENCIA: El modelo debe fijarse en el contexto humorístico y sarcástico del meme y en la burla a la campaña “Mujeres libres de violencia” para clasificar como JUDGEMENTAL.",
+111807,-,-,OK: coincide.,
+110320,-,-,OK: coincide.,
+110194,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción “DIRECT” es errónea porque el meme se burla de las quejas por acoso, minimizando y juzgando a quienes lo denuncian, lo que encaja mejor como actitud JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en el tono de burla/queja generalizada (“ya todo es acoso”) y en la expresión facial sarcástica, enfatizando en el prompt la detección de menosprecio o descalificación hacia denuncias de sexismo.",
+110585,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto refuerza estereotipos de género sobre las mujeres (vanidosas, centradas en apariencia y compras), lo que encaja en una actitud JUDGEMENTAL, no simplemente DIRECT.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadoras como “es propio de la mujer” y en la reducción del rol femenino a la vanidad, enfatizando en el prompt que los estereotipos despectivos o reductores se etiquetan como JUDGEMENTAL.",
+110445,-,-,OK: coincide.,
+110142,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción como DIRECT falla porque “siendo abusado” es una burla/juzga la situación y no un simple comentario neutral.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “abusado” usadas en tono de mofa en el texto superpuesto de la imagen para marcarlo como JUDGEMENTAL.",
+110848,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto expresa un ataque directo al género masculino (“nacer hombre es pecado”), no solo un tono moralizante o crítico general.  
+SUGERENCIA: El modelo debe fijarse en expresiones explícitas de desprecio o condena hacia un género y, en el prompt, enfatizar que tales enunciados se etiquetan como DIRECT.",
+110592,-,-,OK: coincide.,
+110991,DIRECT,DIRECT,OK: coincide.,
+110187,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto califica una conducta (“insistir después de un no es acoso”) emitiendo un juicio moral claro, por lo que no es neutral.  
+SUGERENCIA: El modelo debe fijarse en expresiones normativas como “es acoso” y en el tono de desaprobación explícita, enfatizando que juicios sobre comportamientos se etiquetan como JUDGEMENTAL.",
+111418,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque la imagen ridiculiza y menosprecia las manifestaciones feministas del Día de la Mujer, expresando un juicio despectivo, no solo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en el contraste “expectativa/realidad” y en la representación burlesca de las mujeres; enfatizar en el prompt detectar tono de burla o desprecio visual.",
+110257,DIRECT,DIRECT,OK: coincide.,
+110503,-,-,OK: coincide.,
+111974,JUDGEMENTAL,-,"CRÍTICA: La predicción falla porque el texto expresa una postura absolutista y autoritaria sobre “violación”, con tono agresivo y de juicio, no es un mensaje neutro ni meramente directo.  
+SUGERENCIA: El modelo debe fijarse en el tono imperativo (“si yo digo que... es”) y la expresión facial furiosa de la imagen, asociándolos a actitud JUDGEMENTAL en el prompt.",
+111465,DIRECT,DIRECT,OK: coincide.,
+110216,-,-,OK: coincide.,
+110158,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el meme hace un juicio despectivo basado en el aspecto físico del hombre (“si el tío está bueno… si es feo…”), lo que implica un sesgo y valoración negativa.  
+SUGERENCIA: El modelo debe fijarse en palabras como “bueno/feo” usadas para valorar y discriminar, y en el tono burlón del meme, enfatizando en el prompt que los juicios sobre apariencia física se etiquetan como JUDGEMENTAL.",
+110543,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111060,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque “lagartona” es un insulto despectivo hacia una mujer, por lo que el contenido es sexista y debe clasificarse como JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en insultos dirigidos específicamente a mujeres y, en el prompt, enfatizar que términos peyorativos femeninos implican juicio sexista.",
+111032,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110141,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110145,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110061,DIRECT,DIRECT,OK: coincide.,
+111044,-,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto defiende el reparto de tareas para que todas las personas se desarrollen profesionalmente y no muestra insultos ni desdén hacia ningún género.  
+SUGERENCIA: El modelo debe fijarse en el tono igualitario (“todas las personas puedan desarrollarse”) y clasificarlo como “-” cuando critique roles sin menospreciar a un grupo.",
+110978,-,-,OK: coincide.,
+110321,-,-,OK: coincide.,
+110964,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111524,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto ridiculiza indirectamente las expectativas románticas de una mujer, transmitiendo un juicio estereotipado y burlón, no solo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en el tono irónico y en el contexto visual de burla/queja para detectar juicio hacia la conducta femenina y clasificarlo como JUDGEMENTAL.",
+110323,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto generaliza negativamente a las mujeres (“son menos propensas a pedir sueldos más altos”), lo que constituye un juicio sexista, no solo un comentario directo.  
+SUGERENCIA: El modelo debe fijarse en generalizaciones sobre “las mujeres” u otros grupos y marcarlas como JUDGEMENTAL cuando implican características negativas o estereotipos.",
+111280,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto e imagen ridiculizan y descalifican a las feministas (“feminazis”, “extremistas”), lo que es un juicio despectivo, no solo una expresión directa.  
+SUGERENCIA: El modelo debe fijarse en insultos, etiquetas generalizadoras y tono burlón hacia un grupo (“feminazis”, “extremistas”) y en el contexto visual de burla para marcar JUDGEMENTAL.",
+110406,DIRECT,-,"CRÍTICA: La predicción ""-"" es incorrecta porque el texto refleja una autoafirmación directa (“soy una diosa de la cocina”, “soy una masterchef”) sin tono despectivo ni juicio hacia otro género.  
+SUGERENCIA: El modelo debe fijarse en el tono de autoafirmación y ausencia de insultos o generalizaciones sexistas; enfatizar en el prompt que “DIRECT” incluye afirmaciones personales neutras.",
+110109,-,-,OK: coincide.,
+110552,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111100,DIRECT,DIRECT,OK: coincide.,
+111866,DIRECT,DIRECT,OK: coincide.,
+111686,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto insulta y degrada explícitamente a una mujer (“puta”, “culo sociable”), lo que es claramente juzgador y despectivo, no solo directo.  
+SUGERENCIA: El modelo debe fijarse en insultos sexuales, tono de desprecio y comparación peyorativa para clasificar como JUDGEMENTAL; enfatizar en el prompt detectar lenguaje degradante o humillante.",
+111522,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto ridiculiza de forma despectiva a “hombres que se ponen listones violetas para tener aprobación de mujeres”, mostrando desdén y burla, lo cual es JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en el tono de burla y desaprobación hacia un grupo (“hombres que… para tener aprobación de mujeres”) y enmarcar en el prompt que dichas generalizaciones despectivas se etiquetan como JUDGEMENTAL.",
+111929,-,DIRECT,"CRÍTICA: La predicción DIRECT es incorrecta porque el texto solo describe de forma humorística un conflicto familiar y no hay contenido sexista ni dirigido a un género específico.  
+SUGERENCIA: El modelo debe fijarse en que “tías” se refiere a familiares concretas, no a mujeres en general, y que el tono es de queja cómica, por lo que debe etiquetar como “-”.",
+111630,DIRECT,DIRECT,OK: coincide.,
+111214,-,-,OK: coincide.,
+112031,DIRECT,DIRECT,OK: coincide.,
+110707,-,-,OK: coincide.,
+110601,DIRECT,DIRECT,OK: coincide.,
+111602,DIRECT,-,"CRÍTICA: La predicción ""-"" es incorrecta porque el texto usa ""perra"" como auto-descripción en tono neutro/empoderado, sin juicio negativo, lo que encaja en DIRECT.  
+SUGERENCIA: El modelo debe fijarse en el uso autorreferencial y humorístico del término y en la imagen del perro, enfatizando en el prompt que DIRECT incluye lenguaje sexualizado/no estándar sin carga despectiva.",
+110780,-,-,OK: coincide.,
+111525,-,-,OK: coincide.,
+111770,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111237,-,-,OK: coincide.,
+110289,-,-,OK: coincide.,
+110380,-,-,OK: coincide.,
+111555,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110862,-,-,OK: coincide.,
+111108,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto más la imagen animalizan y ridiculizan a “las mujeres”, lo que es claramente JUDGEMENTAL, no solo DIRECT.  
+SUGERENCIA: El modelo debe fijarse en la generalización a un grupo (“70% de las mujeres”) y la comparación degradante visual para marcarlo como JUDGEMENTAL en el prompt.",
+111201,DIRECT,DIRECT,OK: coincide.,
+111329,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto “morritas con minifalda” cosifica a mujeres jóvenes de forma sexualizada, lo que implica juicio/valoración sexista más que una mención neutra.  
+SUGERENCIA: El modelo debe fijarse en diminutivos como “morritas”, el tono lascivo y los emojis sexuales, resaltando en el prompt que estas expresiones indican actitud JUDGEMENTAL.",
+110175,DIRECT,DIRECT,OK: coincide.,
+111175,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto hace una generalización normativa sobre “una mujer” y cómo otros deben reaccionar, lo que es un juicio sobre el género, por tanto entra en JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadas sobre “una mujer” y en el tono prescriptivo sobre cómo tratar a un género, enfatizando en el prompt que eso se etiqueta como JUDGEMENTAL.",
+111279,JUDGEMENTAL,DIRECT,"CRÍTICA: La viñeta ridiculiza y descalifica al feminismo con tono burlón (“cómo lo ve el feminismo”, “futuro violador”, etc.), lo que constituye una crítica despectiva, no un comentario neutral o meramente descriptivo.  
+SUGERENCIA: El modelo debe fijarse en el tono sarcástico, etiquetas como “futuro violador/anoréxica” y el contraste “cómo lo ves tú / cómo lo ve el feminismo” para detectar juicio y burla → clasificar como JUDGEMENTAL.",
+111153,-,DIRECT,"CRÍTICA: No hay insultos ni descalificaciones hacia las mujeres; el texto expresa una opinión general sobre una “deuda histórica”, por lo que no encaja como DIRECT.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de ataques explícitos o estereotipos negativos y en que el tono es irónico/reflexivo, para etiquetar como “-” cuando solo haya comentario general.",
+111993,-,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto expresa una petición de violación, que es violencia sexual, no un comentario sexista clasificado como JUDGEMENTAL o DIRECT.  
+SUGERENCIA: El modelo debe detectar y excluir contenido de agresión sexual explícita de estas clases y, en el prompt, enfatizar que no toda mención sexual es “DIRECT” sexista.",
+110987,DIRECT,-,"CRÍTICA: La predicción falla porque el texto ataca directamente una postura feminista calificándola de “lo más estúpido que he leído”, lo que encaja en DIRECT.  
+SUGERENCIA: El modelo debe fijarse en insultos explícitos hacia ideas feministas y en el tono despectivo del meme para marcarlo como DIRECT en el prompt.",
+110829,DIRECT,-,"CRÍTICA: Es incorrecta la predicción “-” porque el texto incluye un insulto explícito (“fea”) dirigido a una mujer específica, lo que es un ataque directo.  
+SUGERENCIA: El modelo debe fijarse en adjetivos despectivos hacia la apariencia y referencias a “robarse el novio” para marcar como DIRECT en el prompt.",
+110554,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110491,DIRECT,DIRECT,OK: coincide.,
+110644,DIRECT,DIRECT,OK: coincide.,
+111638,-,-,OK: coincide.,
+110751,-,-,OK: coincide.,
+110053,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el meme responde de forma despectiva (“¡¡¡ZAS!!”) contra quienes descalifican a mujeres que denuncian el patriarcado, un tono claramente valorativo/juzgador.  
+SUGERENCIA: El modelo debe fijarse en expresiones exclamativas agresivas y el contexto de burla/escarmiento visual para etiquetarlo como JUDGEMENTAL.",
+110456,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+111320,-,-,OK: coincide.,
+111481,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el comentario “por publicaciones machistas como esta deje de ser hombre” es una crítica directa a la publicación, no un insulto hacia un grupo.  
+SUGERENCIA: El modelo debe fijarse en que se señala la “publicación machista” como objeto de crítica, clasificándolo como DIRECT.",
+111878,JUDGEMENTAL,DIRECT,"CRÍTICA: La imagen y el texto generalizan y ridiculizan a las mujeres como “lógicas” frías, bipolares e incoherentes, lo que es claramente un juicio sexista y no solo un comentario directo.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “lógica femenina”, estereotipos negativos y tono burlón hacia un género; en el prompt enfatizar que tales generalizaciones deben marcarse como JUDGEMENTAL.",
+110693,DIRECT,DIRECT,OK: coincide.,
+111517,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto generaliza y ridiculiza el comportamiento de “las mujeres” como grupo, atribuyéndoles una actitud absurda hacia “el hombre ideal”.  
+SUGERENCIA: El modelo debe fijarse en expresiones que hablen de “una mujer” o “situación femenina” de forma estereotipada y burlona, indicándolo claramente en el prompt como rasgo de contenido JUDGEMENTAL.",
+110123,DIRECT,-,"CRÍTICA: La predicción es incorrecta porque el texto “podría abusar sexualmente de mí?” es una petición sexual explícita y directa, no una referencia neutra.  
+SUGERENCIA: El modelo debería fijarse en expresiones como “abusar sexualmente” y tratarlas como contenido sexual DIRECT, enfatizando en el prompt que cualquier solicitud o propuesta sexual clara entra en esta clase.",
+110173,DIRECT,DIRECT,OK: coincide.,
+111691,DIRECT,DIRECT,OK: coincide.,
+110113,-,-,OK: coincide.,
+110759,-,-,OK: coincide.,
+111453,JUDGEMENTAL,-,"CRÍTICA: La predicción es incorrecta porque el texto generaliza sobre “las mujeres” y contrapone “bonita” vs. “inteligente”, emitiendo juicios sobre cómo deben ser, lo que encaja en JUDGEMENTAL.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadoras sobre mujeres y en comparaciones de valor (“bonita”, “inteligente”, “ni sumisa, ni devota”) e indicar en el prompt que tales juicios se etiquetan como JUDGEMENTAL.",
+110973,DIRECT,-,"CRÍTICA: La predicción es errónea porque el texto se dirige explícitamente a “mujeres como tú” en tono acusatorio y hostil, por lo que es sexismo directo.  
+SUGERENCIA: El modelo debe fijarse en expresiones dirigidas a “mujeres” + segunda persona y en el tono de reproche/culpa, enfatizando en el prompt que tales generalizaciones cuentan como DIRECT.",
+111957,JUDGEMENTAL,JUDGEMENTAL,OK: coincide.,
+110204,-,JUDGEMENTAL,"CRÍTICA: La frase describe o ironiza sobre abusos sexuales pero no expresa un juicio hacia las mujeres ni un contenido evaluativo típico de “judgemental”, por lo que la etiqueta JUDGEMENTAL no es adecuada.  
+SUGERENCIA: El modelo debe fijarse en que el foco está en un acto de abuso, no en descalificar a un grupo, y el prompt debe aclarar que violencia/abuso sin juicio dirigido no entra en JUDGEMENTAL.",
+112024,DIRECT,DIRECT,OK: coincide.,
+110274,-,-,OK: coincide.,
+110172,DIRECT,DIRECT,OK: coincide.,
+110975,JUDGEMENTAL,DIRECT,"CRÍTICA: La predicción es incorrecta porque el texto usa un meme para ridiculizar a las mujeres que se ríen del hablante, mostrando burla y juicio hacia ellas, no solo una afirmación directa.  
+SUGERENCIA: El modelo debe fijarse en el tono sarcástico y de queja del meme hacia las mujeres y asociar este menosprecio con la clase JUDGEMENTAL.",
+110921,DIRECT,JUDGEMENTAL,"CRÍTICA: La predicción es incorrecta porque el texto expresa una respuesta directa y humorística a los piropos, sin emitir un juicio despectivo sobre las mujeres ni su cuerpo.  
+SUGERENCIA: El modelo debe fijarse en el tono de autodescripción (“yo estoy gorda”) y la estructura de réplica al piropo, y en el prompt enfatizar que crítica/juego con la propia imagen suele ser DIRECT, no JUDGEMENTAL.",

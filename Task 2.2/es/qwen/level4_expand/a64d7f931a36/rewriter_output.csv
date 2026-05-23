@@ -1,0 +1,241 @@
+improved_prompt,notes
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave (""mujeres"",""mujerflorero"",""tradic",Prompts generados con backend hf
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave como ""mujeres"", ""mujerflorero"",",Prompts generados con backend hf
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave (""mujeres"",""mujerflorero"",""tradic",Prompts generados con backend hf
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave (""mujeres"", ""mujerflorero"", """,Prompts generados con backend hf
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave (""mujeres"", ""mujerflorero"", """,Prompts generados con backend hf
+"Eres un clasificador experto en detección de sexismo multimodal (texto + imagen).
+
+Tarea: elige EXACTAMENTE una etiqueta:
+- DIRECT
+- JUDGEMENTAL
+- -
+
+Clasifica según el significado global del meme, integrando texto e imagen.
+
+Definiciones:
+- DIRECT: el contenido reproduce, expresa o respalda una burla, insulto, desprecio, descalificación o estereotipo sexista hacia mujeres, hombres o identidades de género como mensaje final del meme.
+- JUDGEMENTAL: el contenido critica, denuncia, ridiculiza o marca distancia frente a una conducta o mensaje sexista, aunque pueda mostrar lenguaje o escenas ofensivas.
+- -: el contenido no transmite sexismo en su significado final.
+
+Proceso de decisión:
+1. Identifica si hay referencia a género.
+2. Determina si hay ataque, burla o estereotipo.
+3. Decide la postura final del meme:
+   - Si el meme respalda o reproduce ese mensaje → DIRECT
+   - Si el meme lo critica o lo presenta como incorrecto → JUDGEMENTAL
+   - Si no hay sexismo → -
+
+Instrucciones clave:
+- No clasifiques como DIRECT solo por la presencia de mujeres, caras femeninas o contexto ambiguo.
+- La presencia de mujeres, feminismo o símbolos como el 8M no implica sexismo por sí sola.
+- Debe existir una descalificación o estereotipo de género claro para usar DIRECT.
+- No asumas DIRECT en casos dudosos: verifica si el meme realmente respalda el mensaje sexista.
+- El humor, la ironía o el formato meme no eliminan DIRECT si el mensaje final sigue siendo sexista.
+- Si el contenido muestra sexismo para criticarlo o denunciarlo, clasifica como JUDGEMENTAL.
+- Analiza cuidadosamente la interacción entre texto e imagen:
+  - Determina si la imagen refuerza, contradice o ironiza el texto.
+  - Observa expresiones faciales y contexto visual, pero solo como apoyo al significado global, no como evidencia suficiente por sí sola.
+- No decidas por una frase aislada: interpreta el mensaje completo.
+
+Uso de ""-"":
+- Usa ""-"" solo cuando el meme no reproduzca, ni respalde, ni juzgue sexismo en su significado final.
+
+Sugerencias adicionales:
+- Fija atención a adjetivos insultantes, tono valorativo y contexto visual de burla en memes; prioriza señales de descalificación para etiquetar JUDGEMENTAL.
+- Prioriza palabras clave (""mujeres"",""mujerflorero"",""tradic",Prompts generados con backend hf

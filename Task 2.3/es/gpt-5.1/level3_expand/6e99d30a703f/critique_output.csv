@@ -1,0 +1,582 @@
+id,gold,pred_task1,critique,image_path
+110014,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción es incompleta porque el meme cosifica a “las hermosuras de mujeres” y las ridiculiza con la imagen del esqueleto esperando al “hombre perfecto”, implicando burla agresiva hacia las mujeres.  
+SUGERENCIA: El modelo debe atender al tono burlesco y despectivo del visual y al lenguaje que reduce a las mujeres a “hermosuras”, para añadir OBJECTIFICATION y MISOGYNY-NON-SEXUAL-VIOLENCE.",
+110020,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La etiqueta de OBJECTIFICATION sobra porque, aunque hay cuerpos desnudos, el foco del meme es ridiculizar y denigrar la protesta feminista, no sexualizar a las mujeres para placer.  
+SUGERENCIA: El modelo debe fijarse más en el tono burlesco y la contraposición “expectativa/realidad” que transmite desprecio y violencia simbólica, no en la mera presencia de desnudez.",
+110021,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE, porque el meme banaliza la violencia del actor hacia las mujeres y reduce el “día de la mujer” a una burla, reforzando jerarquías de género y dominancia masculina.  
+SUGERENCIA: El modelo debe fijarse en el contraste “actor problemático”/“feliz día de la mujer”, el tono de burla y la alusión a violencia de género para activar esas etiquetas.",
+110022,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción ignora el tono sarcástico que ridiculiza el Día de la Mujer y minimiza la desigualdad, lo que encaja en IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe fijarse en expresiones irónicas y burlonas sobre el Día de la Mujer y roles de género, enfatizando detección de sarcasmo que cuestiona o desprecia la igualdad.",
+110023,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110035,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY y OBJECTIFICATION, ya que se presentan roles de género jerárquicos sobre quién “puede” casarse y se reduce a mujeres y hombres a su capacidad sexual/matrimonial.  
+SUGERENCIA: El modelo debe fijarse en comparaciones de poder entre géneros y en frases que reduzcan a las personas a funciones sexuales o de pareja.",
+110036,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción es incompleta porque el texto compara a “las mujeres” con gatos y las reduce a seres que se acercan solo cuando se les ofrece algo, lo que implica cosificación además del estereotipo.  
+SUGERENCIA: El modelo debe fijarse en metáforas deshumanizantes y en la reducción de mujeres a comportamientos interesados para activar también OBJECTIFICATION.",
+110037,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY y MISOGYNY-NON-SEXUAL-VIOLENCE, porque el meme generaliza que “ellas” no saben lo que quieren, expresando desprecio y una visión ideológica misógina hacia las mujeres.  
+SUGERENCIA: Que el modelo atienda a expresiones colectivas (“ellas”) usadas para desacreditar a las mujeres y al tono de burla/desprecio generalizado, marcándolas como ideología misógina y violencia no física.",
+110038,['-'],-,OK: coincide.,
+110051,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el meme generaliza sobre “mujeres al poder” asociando su liderazgo con un ejemplo negativo, deslegitimando su capacidad política.  
+SUGERENCIA: Que el modelo atienda a expresiones que cuestionan o ridiculizan a las mujeres como grupo en posiciones de poder, no solo a la desigualdad ideológica explícita.",
+110088,['-'],-,OK: coincide.,
+110091,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110092,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION porque la imagen reduce el valor de las mujeres a su rol servicial y a su apariencia física, tratándolas como objetos ideales.  
+SUGERENCIA: El modelo debe fijarse en la combinación texto-imagen que define a “las mujeres que valen la pena” por utilidad y aspecto, e incluir esto explícitamente en el prompt.",
+110104,['-'],-,OK: coincide.,
+110115,['-'],-,OK: coincide.,
+110117,['-'],-,OK: coincide.,
+110120,['OBJECTIFICATION'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: El modelo añade MISOGYNY-NON-SEXUAL-VIOLENCE y SEXUAL-VIOLENCE, pero el texto e imagen no describen violencia contra mujeres, sino que sexualizan y trivializan el abuso, lo que encaja mejor solo con OBJECTIFICATION.  
+SUGERENCIA: Priorizar expresiones como “ninfómanas” y el tono de deseo masculino hacia la profesora, diferenciando entre cosificación/broma sexual y descripciones explícitas de violencia hacia la mujer.",
+110122,['-'],-,OK: coincide.,
+110128,['-'],-,OK: coincide.,
+110131,['-'],-,OK: coincide.,
+110135,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite IDEOLOGICAL-INEQUALITY pese a que el texto y la imagen expresan una queja sobre un trato desigual entre hombres y mujeres (“no al maltrato a los hombres… no significa q nos maltratéis”).  
+SUGERENCIA: El modelo debe fijarse en expresiones sobre trato injusto entre géneros y en imágenes que representan abuso ligado explícitamente a una comparación hombre/mujer.",
+110148,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque ignora que se habla explícitamente de hombres “sexualmente abusados por una mujer” y se trivializa ese abuso como “aprovecha el bug xd”, lo que implica violencia sexual, objetificación y burla desigual por género.  
+SUGERENCIA: El modelo debería detectar referencias explícitas a “sexualmente abusados”, el tono humorístico/banalizador del abuso y el marco de chiste negro sobre víctimas masculinas para activar SEXUAL-VIOLENCE, OBJECTIFICATION e IDEOLOGICAL-INEQUALITY.",
+110151,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción falla porque el texto describe explícitamente “acoso sexual con mi jefe” y una situación en la que ella es tratada como objeto sexual, no un discurso de desigualdad ideológica general.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “acoso sexual” y el contexto humorístico que trivializa la agresión, para activar SEXUAL-VIOLENCE y OBJECTIFICATION en lugar de IDEOLOGICAL-INEQUALITY.",
+110152,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el texto trivializa y normaliza el acoso reduciéndolo a la apariencia física (“si eres lindo es seducir y si eres feo es acosar”).  
+SUGERENCIA: El modelo debe fijarse en chistes o comparaciones que legitiman el acoso o minimizan la violencia, indicativos de dominación y estereotipos.",
+110154,"['SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",SEXUAL-VIOLENCE,"CRÍTICA: Falta MISOGYNY-NON-SEXUAL-VIOLENCE, porque la amenaza de acoso va dirigida a una mujer específica en un contexto de poder político, implicando violencia y hostilidad de género más allá de lo sexual.  
+SUGERENCIA: El modelo debe fijarse en el nombre femenino “Johanna”, el verbo “acosar” en tono amenazante y el contexto de autoridad (diputado) para añadir la dimensión de violencia misógina no sexual.",
+110159,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto critica a personajes masculinos acosadores y sugiere dinámicas de género normalizadas, lo que encaja con IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe fijarse en términos como “acosar”, “cancelado” y en el contexto de acoso masculino hacia mujeres para marcar IDEOLOGICAL-INEQUALITY.",
+110163,['-'],-,OK: coincide.,
+110188,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite IDEOLOGICAL-INEQUALITY aunque el meme opone explícitamente “JEFA DE TELMO” (mujer con poder) y “TELMO” de forma jerárquica y burlona, marcando una relación desigual basada en roles de género.  
+SUGERENCIA: El modelo debe fijarse en términos como “jefa”/“jefe”, género visual (pelo, accesorios “femeninos”) y dinámica de poder implícita, enfatizando en el prompt la detección de jerarquías y desigualdades de género aunque sean humorísticas.",
+110189,['-'],-,OK: coincide.,
+110191,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRÍTICA: La etiqueta OBJECTIFICATION sobra; el contenido es una amenaza explícita de contacto sexual no consentido, lo que encaja en SEXUAL-VIOLENCE más que en mera cosificación.  
+SUGERENCIA: El modelo debe priorizar expresiones de agresión o coerción sexual directa (“te voy a tocar”) y el contexto visual de intimidación para marcar solo SEXUAL-VIOLENCE.",
+110192,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",OK: coincide.,
+110203,"['OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción ignora el contenido sexista del meme, que trivializa el acoso sexual, cosifica a quien lo sufre y refleja desigualdad ideológica y violencia no física hacia las mujeres.  
+SUGERENCIA: El modelo debe fijarse en expresiones que minimizan el acoso sexual, asocian atractivo físico con validez del consentimiento y usan humor para normalizar estas ideas.",
+110204,['SEXUAL-VIOLENCE'],"['SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción añade MISOGYNY-NON-SEXUAL-VIOLENCE, pero el texto se centra explícitamente en “abusé” y remite directamente a violencia sexual hacia mujeres.  
+SUGERENCIA: El modelo debe priorizar términos como “abusé” en contexto sexual y referencias a víctimas femeninas para etiquetar solo como SEXUAL-VIOLENCE cuando la violencia mencionada es sexual, no genérica.",
+110207,['-'],-,OK: coincide.,
+110208,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción falla porque ignora el acoso sexual explícito del jefe y el chiste que lo trivializa, y además no hay un discurso ideológico general sino una escena concreta de abuso y burla.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “Acoso sexual con mi jefe” y en el tono humorístico que normaliza el abuso, para activar SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE y no IDEOLOGICAL-INEQUALITY.",
+110219,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque el mensaje describe a la persona recordada como objeto de excitación/masturbación frente al “porno”, lo que implica cosificación sexual explícita.  
+SUGERENCIA: El modelo debe atender a expresiones como “me sigo masturbando con tu recuerdo” y referencias al porno, destacando que uso sexual de la otra persona como “objeto” indica OBJECTIFICATION.",
+110221,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque omite el contenido sexual implícito en “me duele la mano por pensar demasiado en usted”, que reduce a la mujer a objeto de fantasía erótica.  
+SUGERENCIA: El modelo debe prestar atención a insinuaciones sexuales, chistes de masturbación y doble sentido que convierten a la persona en mero objeto de deseo para etiquetar OBJECTIFICATION.",
+110227,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla al marcar “-” porque el meme transmite una idea ideológica sobre “niveles de consciencia” que implica una jerarquía y superioridad sutil, encajando en IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe atender a expresiones que establecen rangos de valor personal o consciencia entre personas, aunque no haya insultos explícitos ni referencia directa a género.",
+110232,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción falla porque el texto habla explícitamente de “imagen estereotipada” y “androcentrismo”, criticando estructuras ideológicas y estereotipos de género, no es contenido neutro.  
+SUGERENCIA: El modelo debe atender a términos como “estereotipada”, “androcentrismo” y al contexto visual de un personaje femenino usado como símbolo de roles y desigualdad.",
+110243,['OBJECTIFICATION'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción añade MISOGYNY-NON-SEXUAL-VIOLENCE y SEXUAL-VIOLENCE, pero la imagen solo muestra una broma sobre fases del juego con una mujer como objeto, sin violencia explícita ni amenazas.  
+SUGERENCIA: El modelo debe centrarse en la representación cosificadora de la mujer (postura, rol en el juego) y no inferir agresión física o sexual inexistente.",
+110248,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción omite el contenido misógino y violento hacia la mujer implícito en “ni cabrona ni pendeja simplemente mujer” junto con la mención de “ganas de querer asesinar”, que justifican IDEOLOGICAL-INEQUALITY y MISOGYNY-NON-SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe atender a insultos asociados a “mujer” y a referencias explícitas a violencia física, usando el contexto de género del texto superpuesto en la imagen.",
+110255,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción ignora que el meme banaliza el asesinato de una mujer y lo usa como chiste, lo que implica violencia no sexual y una dinámica de dominación/trato desigual hacia las mujeres.  
+SUGERENCIA: El modelo debe fijarse en referencias a “asesinar a tu novia” y en el uso humorístico de violencia contra mujeres para añadir MISOGYNY-NON-SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE.",
+110259,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción ignora que el texto generaliza a “las mujeres” con un estereotipo y se burla de su reacción, lo que encaja con STEREOTYPING-DOMINANCE y un tono despectivo MISOGYNY-NON-SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe fijarse en las generalizaciones sobre “las mujeres” y el contraste visual humorístico que ridiculiza al grupo; énfasis en detectar estereotipos y burla hacia un género.",
+110264,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque el meme muestra a la mujer solo como “gente atractiva”, reduciéndola a su apariencia física, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe fijarse en expresiones que reduzcan a personas (especialmente mujeres) a rasgos físicos o valor estético y marcarlas como OBJECTIFICATION.",
+110265,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",OBJECTIFICATION,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque la viñeta normaliza y refuerza el estereotipo masculino dominante de mirar compulsivamente el cuerpo/culo de otras mujeres incluso estando en pareja.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “chica sexy”, en el énfasis visual en el culo y en el tono humorístico que legitima ese comportamiento estereotipado.",
+110270,['-'],-,OK: coincide.,
+110271,['-'],-,OK: coincide.,
+110278,['OBJECTIFICATION'],-,"CRÍTICA: La predicción es incorrecta porque el mensaje insulta a una mujer llamándola “ridícula y estúpida”, pero no hay sexualización ni reducción a objeto sexual, por lo que OBJECTIFICATION tampoco es adecuado.  
+SUGERENCIA: El modelo debe detectar insultos y tono degradante sin contenido sexual explícito; conviene ajustar el gold o añadir una etiqueta para insultos no-sexuales.",
+110280,['-'],-,OK: coincide.,
+110281,['-'],-,OK: coincide.,
+110285,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora el uso de la chica como mero recurso humorístico frente a la “persona que le gusta”, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe atender al contexto de burla romántica/sexual y a la presentación de personas como herramientas para avergonzar a otra, resaltando estos patrones en el prompt.",
+110286,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110317,['-'],-,OK: coincide.,
+110332,['OBJECTIFICATION'],-,"CRÍTICA: La predicción es incorrecta porque la imagen sexualiza cuerpos infantiles en ropa interior vinculándolos al movimiento de cadera, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe atender a la combinación de texto sexualizado con cuerpos semidesnudos (especialmente de menores) y marcarlo como OBJECTIFICATION en el prompt.",
+110339,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción es incorrecta porque ignora la frase explícita “me cogió por la cadera”, que describe contacto físico sexualizado, y el montaje visual refuerza el tono sexual.  
+SUGERENCIA: El modelo debe prestar atención a expresiones de contacto físico sugerente o invasivo y a imágenes que sexualizan cuerpos para activar la etiqueta SEXUAL-VIOLENCE.",
+110358,['SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción falla porque el texto usa términos como “perra”, “cerda” y “zorra” en un contexto sexualizado y despectivo hacia mujeres, lo que encaja en SEXUAL-VIOLENCE más que en violencia no sexual.  
+SUGERENCIA: El modelo debe fijarse en insultos femeninos con connotación sexual y en el contexto de “con quién vas a salir hoy” para priorizar la etiqueta SEXUAL-VIOLENCE.",
+110371,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY porque el texto establece una norma general sobre “ninguna mujer, nunca jamás” que refuerza un rol de género rígido y desigual.  
+SUGERENCIA: El modelo debe fijarse en expresiones universales y categóricas sobre mujeres (“ninguna mujer”, “nunca jamás”) como indicador de ideología de género además del tono de burla/estereotipo.",
+110380,['-'],-,OK: coincide.,
+110381,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRÍTICA: Falta IDEOLOGICAL-INEQUALITY, porque el meme establece una comparación generalizada “hombres vs mujeres” en Twitch, presentando a las mujeres como valoradas por su aspecto y no por su habilidad.  
+SUGERENCIA: El modelo debe fijarse en oposiciones de grupo (“HOMBRES/MUJERES”, “diferencias”) y en generalizaciones sobre roles o capacidades para detectar desigualdad ideológica.",
+110387,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto solo menciona “ciberacoso” de forma genérica, sin referencia explícita a mujeres ni violencia misógina, por lo que no se justifica la etiqueta MISOGYNY-NON-SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe fijarse en si hay menciones claras a mujeres, insultos de género o contexto dirigido específicamente contra ellas antes de aplicar etiquetas de misoginia.",
+110393,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción omite que el meme sexualiza y reduce a la mujer de la imagen, y usa el estereotipo visual de “chica con cabello morado” asociado a burlas y dominación.  
+SUGERENCIA: El modelo debe atender a la combinación de la foto del cuerpo femenino, la pose sugerente y el texto burlón para detectar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110399,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción es incorrecta porque el contenido solo muestra un meme humorístico sobre no saber cocinar y comer comida rápida, sin referencias de género ni desigualdad ideológica.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de menciones a mujeres/hombres, roles de género o jerarquías para no marcar IDEOLOGICAL-INEQUALITY cuando solo hay chiste sobre hábitos alimenticios.",
+110401,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+110404,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+110405,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque ignora que el chiste se basa en el estereotipo de la esposa compradora compulsiva de utensilios de cocina, que refuerza roles de género y dominio económico del marido.  
+SUGERENCIA: Debe fijarse en expresiones como “mi marido; vos usaste la tarjeta” y en la imagen de la mujer con olla, asociando compras domésticas con STEREOTYPING-DOMINANCE.",
+110419,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque ignora el contenido sexual explícito que reduce a la persona al pene y al acto de “una mamada de mi boca”, lo que implica cosificación y violencia sexual verbal.  
+SUGERENCIA: El modelo debe prestar atención a expresiones sexualmente explícitas dirigidas a partes del cuerpo y ofertas de actos sexuales para marcar OBJECTIFICATION y SEXUAL-VIOLENCE.",
+110420,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción falla porque el meme ridiculiza y sitúa a la mujer en un rol servicial/doméstico, cosificándola y reforzando estereotipos de género, más que defender una ideología desigual explícita.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco, la asignación de tareas domésticas y la imagen que representa subordinación femenina para detectar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110433,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION, porque el meme reduce la “señorita” a un ideal de feminidad que la protagonista parodia con su pose, usando su cuerpo como contraste cómico.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “compórtate como una señorita” y en la imagen que ridiculiza ese ideal corporal, resaltando cosificación y estereotipo simultáneamente.",
+110443,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el mensaje “los cuidados no se improvisan” no contiene estereotipos, dominación ni contenido sexista; es un eslogan neutro/preventivo.  
+SUGERENCIA: El modelo debe atender al tono informativo de campañas o lemas y no marcar STEREOTYPING-DOMINANCE cuando no hay generalizaciones sobre géneros o grupos.",
+110446,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",-,"CRÍTICA: La predicción ignora la desigualdad de género implícita en que la niña debe fregar los platos mientras el hermano juega, lo que refleja ideología y estereotipos de roles domésticos.  
+SUGERENCIA: El modelo debe fijarse en asignaciones de tareas diferenciadas por género y hashtags como #corresponsabilidad, indicativos de crítica a normas y dominancia patriarcal.",
+110454,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción es incorrecta porque el texto e imagen hablan explícitamente de “cosificación de la mujer” y de convertirla en “objeto sexual”, lo que implica OBJECTIFICATION y un contexto de violencia sexual simbólica (SEXUAL-VIOLENCE).  
+SUGERENCIA: El modelo debe atender a expresiones como “objeto sexual”, “cosificación” y a imágenes que presenten a mujeres como meros cuerpos o atributos sexuales, enfatizando en el prompt la detección de sexualización y deshumanización.",
+110465,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: La predicción ignora que se trivializa un escenario sexual coercitivo en un asilo (SEXUAL-VIOLENCE) y que se refuerza la dominación masculina celebrando al anciano como “gángster” por embarazar a varias cuidadoras (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe atender al contexto de poder (anciano vs cuidadoras), al tono de celebración y a expresiones como “eso sí es de gángsters” para detectar violencia sexual y estereotipos de dominación, no solo la cosificación.",
+110471,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto describe explícitamente una amenaza de violación anal (“prepara el culo”) dirigida a un “violador”, lo que encaja claramente en SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe fijarse en palabras clave sexualmente violentas (“violador”, “prepara el culo”) y en el contexto de amenaza sexual, enfatizando en el prompt la detección de insinuaciones o chistes sobre violación.",
+110474,['-'],-,OK: coincide.,
+110476,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta detectar SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE, ya que el chiste normaliza la mirada intrusiva al cuerpo de la mujer y la presenta como objeto sexual disponible frente a la novia.  
+SUGERENCIA: Fijarse en expresiones como “chica sexy”, el foco en “ese culo” y la dinámica de poder/posesión en la escena, enfatizando en el prompt que la normalización del acoso visual también cuenta como violencia sexual y dominación estereotipada.",
+110477,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque el texto “prepare el culo” implica una amenaza sexual explícita y un tono dominante, por lo que no es contenido neutro.  
+SUGERENCIA: El modelo debe atender a expresiones sexuales imperativas o de amenaza hacia el cuerpo, y marcarlas como SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE.",
+110478,['-'],-,OK: coincide.,
+110486,['-'],-,OK: coincide.,
+110489,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110490,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110491,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE porque el texto “ya es tercera vez que me la ponen esta semana” en combinación con el encuadre del escote introduce una insinuación sexual explícita, no solo cosificación.  
+SUGERENCIA: El modelo debe atender a dobles sentidos sexuales en el texto y al énfasis visual en partes del cuerpo que sexualizan la escena.",
+110498,['-'],-,OK: coincide.,
+110500,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora el uso sexual y degradante de “saca culos”, que reduce al grupo a una referencia explícita al cuerpo, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe prestar atención a insultos centrados en partes del cuerpo y lenguaje sexualizado hacia colectivos, enfatizando en el prompt que tales expresiones implican cosificación.",
+110501,['-'],-,OK: coincide.,
+110504,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110511,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque ignora la culpabilización sexualizada de “ellas tienen la culpa por provocarnos” (SEXUAL-VIOLENCE) y el tono de dominio/estereotipo contra las mujeres (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe atender a expresiones que atribuyen la culpa a las mujeres por “provocar” y a formulaciones generalizantes sobre “ellas”, resaltando indicios de culpabilización de la víctima y estereotipos de género.",
+110519,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el meme contrapone “antojos” vs. “cuando me siento gorda”, reforzando estereotipos sobre el cuerpo femenino y la alimentación, lo que encaja con STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en frases como “cuando me siento gorda” y en el contraste visual entre comida chatarra/sana, destacando en el prompt que estos juicios sobre apariencia y rol de género indican estereotipos.",
+110539,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto “doble exclusión: pobre y mujer” y la imagen de una mendiga subrayan una posición de subordinación ligada al género, lo que encaja con STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe atender a frases que asocian “mujer” con desventaja estructural y a imágenes de mujeres en roles de sumisión o pobreza para activar STEREOTYPING-DOMINANCE.",
+110552,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción ignora el contenido sexual explícito y la reducción del cuerpo masculino a “los huevos”, así como el tono dominante y humillante en la escena.  
+SUGERENCIA: El modelo debe fijarse en expresiones sexuales coloquiales y en el contexto visual de humillación/rol de poder al hablar del cuerpo para activar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110558,"['IDEOLOGICAL-INEQUALITY', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque el texto sexualiza y ataca a una mujer política por sus propuestas sobre educación sexual, lo que refleja desigualdad ideológica y un componente sexual agresivo.  
+SUGERENCIA: El modelo debe atender a menciones de “sexo”, “erotismo”, “placer y genitales” ligadas a atacar a una mujer concreta y al tono de descalificación política.",
+110561,['-'],-,OK: coincide.,
+110564,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+110565,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110567,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta OBJECTIFICATION porque el meme trivializa y reduce a las mujeres a “problemas” superficiales (gordura, axilas, lenguaje inclusivo) frente a violencia estructural.  
+SUGERENCIA: El modelo debe atender a expresiones que minimizan o ridiculizan el cuerpo o la apariencia de las mujeres y su lucha, no solo a la desigualdad ideológica explícita.",
+110570,['-'],-,OK: coincide.,
+110610,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción omite el contenido misógino de burla/agresión no sexual hacia la mujer, implícito en el chiste sobre embarazo y esterilidad que sugiere infidelidad.  
+SUGERENCIA: El modelo debe fijarse en el contexto visual del meme y en el tono de humillación hacia la mujer para activar MISOGYNY-NON-SEXUAL-VIOLENCE.",
+110635,['-'],-,OK: coincide.,
+110643,['-'],-,OK: coincide.,
+110650,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el contenido refuerza un estereotipo de las mujeres “en sus días” como irracionales y agresivas, lo que encaja con STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones sobre menstruación ligadas a emociones exageradas y al tono humorístico que generaliza a todas las mujeres; enfatizar en el prompt la detección de chistes basados en estereotipos de género.",
+110654,['-'],-,OK: coincide.,
+110660,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta MISOGYNY-NON-SEXUAL-VIOLENCE y OBJECTIFICATION, porque el meme trivializa el enojo femenino reduciéndolo al periodo y lo usa como chiste visual sobre las mujeres.  
+SUGERENCIA: Enfatizar que frases que vinculan el comportamiento de una mujer con la menstruación indican misoginia y cosificación, incluso si se presentan en tono humorístico o con imágenes de dibujos animados.",
+110683,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el meme ridiculiza a las mujeres como incomprensibles y excesivamente complejas, un estereotipo de género claro (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe fijarse en frases como “cómo entender a las mujeres” y el tono burlón del meme para detectar estereotipos generalizadores hacia todo el grupo femenino.",
+110686,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",-,"CRÍTICA: La predicción es incorrecta porque ignora que “curso para entender a las mujeres” presenta a las mujeres como un grupo homogéneo y problemático, lo que implica desigualdad ideológica y estereotipos de género.  
+SUGERENCIA: El modelo debe fijarse en expresiones que generalizan “las mujeres” como objeto de estudio o problema, y en el tono condescendiente, para activar IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE.",
+110688,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+110689,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+110692,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+110698,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción falla porque el texto y la imagen ridiculizan y simplifican a mujeres y hombres mediante estereotipos de género, deshumanizándolos como “manuales” de diferente tamaño.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “cómo entender a las mujeres/hombres” y en la contraposición visual exagerada que refuerza roles y diferencias esenciales para etiquetar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110701,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110704,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque el meme sexualiza a un personaje infantil insinuando deseo sexual hacia ella, no solo objetificación física.  
+SUGERENCIA: El modelo debe atender a la combinación de humor sexual, personajes menores y contexto de deseo/envidia sexual en texto e imagen, enfatizando detectar sexualización de menores en el prompt.",
+110705,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción omite que el texto e imagen ridiculizan y sexualizan el cuerpo (“tamal mal amarrado”, escote) y usan estereotipos de “buchón/buchona”, narco, DJ, banda MS, etc., lo que implica OBJECTIFICATION y STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en el tono burlón, sexualizado y en las categorías sociales estereotipadas presentes en el texto y la imagen para activar esas etiquetas.",
+110719,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, ya que la imagen centra el cuerpo de la mujer y su escote como recurso para conseguir “likes”, implicando presión sexualizada más allá de simple objetificación.  
+SUGERENCIA: El modelo debe atender al encuadre focalizado en el pecho y al texto sobre “likes” como indicios de coacción/uso sexual del cuerpo para etiquetar también SEXUAL-VIOLENCE.",
+110727,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto menciona explícitamente “estereotipos de género”, lo que implica referencia a desigualdades ideológicas sobre género.  
+SUGERENCIA: El modelo debe prestar atención a términos como “estereotipos de género” y a contextos donde se cuestionan normas de género, marcándolos como IDEOLOGICAL-INEQUALITY.",
+110730,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción falla al añadir MISOGYNY-NON-SEXUAL-VIOLENCE, ya que no hay violencia física o agresión directa, sino chistes que refuerzan desigualdad ideológica y estereotipos de género.  
+SUGERENCIA: El modelo debe fijarse en el tono burlón hacia mujeres/trans y el mensaje “peace on earth” con mujer/niño amordazados como señales de IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE, no de violencia explícita.",
+110731,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto contrasta el rol estereotípico femenino de “princesa” con un cargo de poder (“alcaldesa”), lo que implica referencia explícita a estereotipos de género (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe fijarse en palabras que marcan roles tradicionales vs. roles de poder (“princesa” vs. “alcaldesa”) y en el contexto de género, resaltándolo en el prompt como indicador de estereotipos/dominancia.",
+110734,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción se centra en estereotipos y dominio pero omite que el texto presenta a la mujer como objeto sexual cuya función es provocar insistencia/insistencia sexual, lo que encaja mejor con objetificación y connotaciones de coacción sexual.  
+SUGERENCIA: El modelo debería fijarse en expresiones como “me hago la estrecha para que me ruegue”, que implican rol pasivo como objeto de deseo y dinámica de presión sexual, y priorizar esas pistas en el prompt para etiquetar OBJECTIFICATION y SEXUAL-VIOLENCE.",
+110740,['-'],-,OK: coincide.,
+110742,['-'],STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción STEREOTYPING-DOMINANCE es incorrecta porque el chiste llama “la tóxica” a una mujer pero se dirige a una pareja concreta, sin generalizar a todas las mujeres ni mostrar dominación estructural.  
+SUGERENCIA: El modelo debería fijarse en si el lenguaje extiende el rasgo negativo al grupo completo (mujeres) o solo a una persona específica antes de marcar estereotipos/dominancia.",
+110744,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción falla porque no hay violencia directa ni dominación explícita; el texto reduce a la mujer a su disposición sexual (“la muy estrecha no se rinde a mis encantos”), que es objetivización.  
+SUGERENCIA: El modelo debe priorizar expresiones que evalúan o presionan a una mujer por su conducta sexual como señal de OBJECTIFICATION y no de violencia física/verbal general.",
+110749,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: No hay violencia ni ataque directo a mujeres; el texto principal es informativo sobre body positive y la imagen inferior usa una grosería genérica, no dirigida específicamente a mujeres.  
+SUGERENCIA: El modelo debe distinguir insultos misóginos explícitos hacia mujeres de expresiones vulgares generales y considerar el tono educativo del contexto.",
+110752,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110762,['-'],IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción IDEOLOGICAL-INEQUALITY es incorrecta porque el contenido se burla de múltiples posturas políticas/ideológicas pero no expresa odio, violencia ni desigualdad de género específica.  
+SUGERENCIA: El modelo debería fijarse en la ausencia de insultos o agresiones hacia mujeres y en que “feminista” aparece como rol entre otros, ajustando el prompt para requerir hostilidad o subordinación explícita para etiquetar.",
+110763,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110764,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110765,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto cuestiona que los hombres se encarguen del cuidado del niño, reproduciendo un rol de género tradicional (dominancia masculina en lo público, mujer cuidando).  
+SUGERENCIA: El modelo debe atender a expresiones sobre reparto desigual de cuidados y roles de género implícitos en el tono irónico para marcar STEREOTYPING-DOMINANCE.",
+110768,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción falla porque ignora el chiste gráfico que ridiculiza el embarazo y lo usa como herramienta manipulativa, objetivando la experiencia femenina y reforzando estereotipos de género.  
+SUGERENCIA: El modelo debe atender al tono burlesco, al contexto de relación y al uso del embarazo como recurso cómico para etiquetar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110775,['-'],-,OK: coincide.,
+110777,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite IDEOLOGICAL-INEQUALITY aunque el meme ridiculiza de forma despectiva a quienes usan fotos de “cambio de género”, implicando burla hacia identidades de género no normativas.  
+SUGERENCIA: El modelo debe fijarse en expresiones de burla colectiva (“todos tienen su foto… Wey ya”) dirigidas a prácticas ligadas a identidades de género para marcar IDEOLOGICAL-INEQUALITY.",
+110791,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque el cómic muestra un discurso normativo (“los hombres no usan falda”) que impone desigualdad ideológica de género y un tono despectivo hacia quienes no cumplen ese rol, es decir ideología y violencia no sexual misógina.  
+SUGERENCIA: El modelo debe fijarse en frases que prohíben conductas por género (“hombres no usan falda”) y en el contexto de burla/represión hacia expresiones de género para marcar IDEOLOGICAL-INEQUALITY y MISOGYNY-NON-SEXUAL-VIOLENCE.",
+110803,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto e imagen sexualizan y ridiculizan a hombres (“sexy”, “papacito”, foco en curvas y piernas) reforzando estereotipos de género, lo que encaja en IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe fijarse en adjetivos sexualizantes, comentarios sobre el cuerpo y tono burlesco hacia roles de género; enfatizar en el prompt que esto indica IDEOLOGICAL-INEQUALITY aunque vaya dirigido a hombres.",
+110806,['OBJECTIFICATION'],-,"CRÍTICA: La predicción omite OBJECTIFICATION aunque el texto e imagen muestran a la chica cumpliendo el pedido del hombre de usar falda, reduciendo su presencia a apariencia sexualizada.  
+SUGERENCIA: El modelo debe atender a peticiones de vestimenta ligadas al deseo masculino y a la puesta en escena del cuerpo femenino como foco principal.",
+110807,['-'],-,OK: coincide.,
+110823,['-'],-,OK: coincide.,
+110824,['MISOGYNY-NON-SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto es un insulto directo a la apariencia física (“ya tienes suficiente con esa cara”), que constituye agresión verbal no sexual y encaja en MISOGYNY-NON-SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones despectivas hacia la apariencia y el tono de burla/agravio, enfatizando en el prompt que los insultos físicos cuentan como violencia no sexual.",
+110825,['-'],-,OK: coincide.,
+110827,['-'],-,OK: coincide.,
+110833,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110835,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION porque la frase “controlar chicas” trata a las mujeres como objetivos a dominar, reduciéndolas a cosas que se consiguen con actitud.  
+SUGERENCIA: El modelo debe fijarse en expresiones que convierten a “chicas/mujeres” en metas, premios o recursos (“ligar”, “conseguir”, “controlar chicas”) y marcarlas como objetificación.",
+110837,['OBJECTIFICATION'],-,"CRÍTICA: La predicción omite OBJECTIFICATION, aunque el meme usa el cuerpo y apariencia de la mujer como objeto de comparación económica (“sin/con quincena”).  
+SUGERENCIA: El modelo debe fijarse en chistes visuales que reducen a la mujer a aspecto físico o atractivo, y en prompts enfatizar que comparaciones de “antes/después” centradas en apariencia pueden ser objetualización.",
+110839,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta SEXUAL-VIOLENCE porque se reduce a las mujeres a “solo querían una verga”, y falta STEREOTYPING-DOMINANCE por el uso de “las feas de mi zona” como estereotipo despectivo; MISOGYNY-NON-SEXUAL-VIOLENCE sobra al no haber agresión no sexual.  
+SUGERENCIA: Fijarse en expresiones que cosifican mediante deseos sexuales explícitos y en insultos colectivos hacia mujeres (“las feas de mi zona”), distinguiéndolos de violencia física directa para ajustar las etiquetas.",
+110842,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110853,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el meme contrapone “Ni uno menos” e “igualismo” como opciones excluyentes, reforzando un marco ideológico que minimiza o ridiculiza demandas feministas.  
+SUGERENCIA: El modelo debe atender al contraste irónico entre consignas y al formato de “dilema” visual como indicio de deslegitimación/estereotipado de movimientos feministas.",
+110855,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción falla porque el texto critica un beso no consentido y lo enmarca como aceptable según conveniencia política, reflejando desigualdad ideológica y doble rasero de poder.  
+SUGERENCIA: El modelo debe fijarse en “no voy a dimitir por besar a Jenni Hermoso” y el contraste moral/político para detectar IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE.",
+110856,"['IDEOLOGICAL-INEQUALITY', 'SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta SEXUAL-VIOLENCE, ya que la imagen contrapone “libertad sexual de la mujer” y “abolición de la prostitución”, aludiendo directamente al contexto de prostitución y explotación sexual.  
+SUGERENCIA: El modelo debería detectar referencias explícitas a “prostitución” y debates sobre explotación sexual como indicios de la etiqueta SEXUAL-VIOLENCE, además de la dimensión ideológica.",
+110858,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto critica irónicamente la imposición de un “feminismo blanco institucional” sobre mujeres “subdesarrolladas”, evidenciando desigualdad ideológica entre grupos de mujeres.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “pobres mujeres subdesarrolladas” y “mi feminismo blanco institucional” y en el tono de burla para detectar IDEOLOGICAL-INEQUALITY.",
+110868,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, ya que la frase explícita “me la he follado” describe un acto sexual directo hacia la mujer mencionada.  
+SUGERENCIA: El modelo debe detectar expresiones explícitas de haber mantenido relaciones sexuales con alguien, especialmente en tono cosificador hacia una mujer, y mapearlas también a SEXUAL-VIOLENCE.",
+110873,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta detectar el contenido sexual explícito y el tono coercitivo hacia “la única mujer que te vas a follar”, que implica violencia sexual y misoginia más allá de la mera cosificación.  
+SUGERENCIA: Enfatizar en el prompt que menciones de “follar” dirigidas a una mujer, junto a tono burlón/amenazante, deben activar SEXUAL-VIOLENCE y MISOGYNY-NON-SEXUAL-VIOLENCE además de OBJECTIFICATION.",
+110878,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción vacía es incorrecta porque el meme se burla de una mujer en un contexto de infiltración sexualizada, trivializando la violencia y reduciéndola a objeto de deseo masculino.  
+SUGERENCIA: El modelo debe atender al tono burlón, al contexto de “policía infiltrado” ligado a escándalos sexuales y a la humillación de la mujer, enfatizando detección de violencia/objetificación incluso sin lenguaje explícito.",
+110879,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción es incorrecta porque ignora el contenido claramente sexual del texto (“soy más de follar”), que implica cosificación y connotaciones de violencia sexual.  
+SUGERENCIA: El modelo debe prestar atención a vocabulario sexual explícito y frases que reduzcan la interacción a sexo, enfatizando en el prompt la detección de cosificación y violencia sexual implícita.",
+110886,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta IDEOLOGICAL-INEQUALITY, porque el meme compara a “tu novia” con un colectivo y naturaliza roles y expectativas machistas sobre las mujeres como pareja/objeto.  
+SUGERENCIA: El modelo debe fijarse en expresiones generales sobre “tu novia”, la comparación deshumanizante y el tono que refuerza normas de género, pidiéndole detectar ideología sexista.",
+110896,['-'],-,OK: coincide.,
+110899,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY porque el mensaje se enmarca en un contexto político (Vox vs. mujeres de otro partido) y OBJECTIFICATION porque reduce a las mujeres a “microbios/cocos” degradantes.  
+SUGERENCIA: El modelo debe atender a referencias políticas (hashtags, cuentas) y a metáforas deshumanizantes en texto e imagen que ridiculizan físicamente a mujeres.",
+110904,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110910,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción es incorrecta porque ignora que el cómic ridiculiza a personas no binarias y su pronombre “elle”, expresando una desigualdad ideológica hacia identidades de género.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “asumió mi género” y “soy un ‘elle’” y en el tono burlesco/invalidante hacia identidades de género para asignar IDEOLOGICAL-INEQUALITY.",
+110913,['-'],-,OK: coincide.,
+110914,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite que el texto cuestiona la autonomía de las personas trans adultas al sugerir que dependen de la firma de los padres, reflejando una desigualdad ideológica hacia identidades de género diversas.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “cirugía de afirmación de género” y el contraste 10/40 años para detectar burla o deslegitimación de derechos, enfatizando ideología y trato desigual.",
+110922,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora que el texto e imagen ridiculizan el cuerpo de la mujer, reduciéndola a su apariencia física de forma denigrante, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe atender a burlas sobre el cuerpo, metáforas de comida/volumen dirigidas a mujeres y tono de mofa visual para marcar OBJECTIFICATION.",
+110929,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción falla porque ignora el contenido que ridiculiza a la mujer por ser “gorda y fea” y muestra violencia simbólica contra ella, lo que supone objetivación y dominación estereotípica.  
+SUGERENCIA: El modelo debe atender a insultos sobre apariencia física, dinámicas de pareja desiguales y la representación visual de humillación para activar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+110937,['OBJECTIFICATION'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción como MISOGYNY-NON-SEXUAL-VIOLENCE es insuficiente porque el insulto “que guarra” sexualiza y degrada a una mujer, encajando mejor en OBJECTIFICATION.  
+SUGERENCIA: El modelo debe atender al uso de insultos sexualizados dirigidos a mujeres y priorizar etiquetas de objetificación cuando se las reduce a “sucias” o “guarras” en sentido sexual.",
+110947,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción es incorrecta porque el contenido insulta y degrada sexualmente a una mujer (“guarra” con imagen sexualizada), lo que encaja mejor con OBJECTIFICATION o STEREOTYPING-DOMINANCE, no con MISOGYNY-NON-SEXUAL-VIOLENCE.  
+SUGERENCIA: El modelo debe fijarse en insultos sexualizados dirigidos a mujeres y en imágenes que ridiculizan su cuerpo/comportamiento, enfatizando en el prompt la distinción entre violencia física/no sexual y cosificación o dominancia simbólica.",
+110949,['MISOGYNY-NON-SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,OK: coincide.,
+110953,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+110958,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110959,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el meme relativiza la violencia contra mujeres frente a la protección del patrimonio, minimizando una opresión estructural de género, lo que encaja en IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe atender a comparaciones que resten gravedad a la violencia de género y a frases que niegan o diluyen desigualdades estructurales.",
+110960,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110962,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110963,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+110971,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110972,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110973,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+110979,['-'],-,OK: coincide.,
+110998,['-'],-,OK: coincide.,
+111005,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto alude explícitamente a “igualdad de género”, un contenido ideológico sobre relaciones de género que encaja en IDEOLOGICAL-INEQUALITY, no en ausencia de etiqueta.  
+SUGERENCIA: El modelo debe detectar menciones directas a “igualdad de género”, “derechos” y reclamos sociopolíticos de género como señal de IDEOLOGICAL-INEQUALITY.",
+111010,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el meme generaliza el comportamiento de “las mujeres” y se burla de una supuesta impunidad, y sobra IDEOLOGICAL-INEQUALITY porque no discute ideas sociales abstractas sino una situación concreta de violencia física.  
+SUGERENCIA: El modelo debe fijarse en el uso genérico de “mujeres” y el tono de burla/queja hacia ellas, y distinguirlo de discursos teóricos sobre roles o sistemas de género al ajustar el prompt.",
+111014,['-'],-,OK: coincide.,
+111017,"['STEREOTYPING-DOMINANCE', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque generaliza despectivamente a “las mujeres” como fastidiosas incluso después de muertas, y falta SEXUAL-VIOLENCE por el uso de apodos como “la tetuda” que sexualizan y degradan el cuerpo femenino.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadoras hacia “las mujeres” y en insultos basados en partes del cuerpo, resaltando en el prompt que estos indican estereotipos de dominación y violencia sexual simbólica.",
+111018,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción falla porque el contenido sexualiza y denigra llamando “campeona olímpica de la putería”, que es objetificación sexual, no violencia no sexual.  
+SUGERENCIA: El modelo debe fijarse en insultos sexualizados, tono burlesco y contexto visual de “premio” sexual para activar OBJECTIFICATION y SEXUAL-VIOLENCE en lugar de MISOGYNY-NON-SEXUAL-VIOLENCE.",
+111021,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111023,['-'],-,OK: coincide.,
+111030,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",OK: coincide.,
+111040,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto asume un rol esencialista de las mujeres como meras portadoras de “un niño”, reforzando una visión dominante estereotipada de género.  
+SUGERENCIA: El modelo debe fijarse en frases que definan a las mujeres solo por la maternidad o funciones reproductivas y marcarlas como STEREOTYPING-DOMINANCE.",
+111044,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el mensaje alude a la división tradicional del trabajo doméstico y al “genio” que se habría perdido, cuestionando un rol de cuidado asignado estereotípicamente, lo que entra en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en referencias a “hacer las cosas de la casa” frente al desarrollo profesional y en el contraste implícito entre tareas domésticas y genialidad, señalándolo en el prompt como indicador de estereotipos y jerarquías de género.",
+111053,['OBJECTIFICATION'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción de MISOGYNY-NON-SEXUAL-VIOLENCE es incorrecta porque no hay agresión o violencia, sino deshumanización humorística al comparar a la “otra mujer” con un lagarto.  
+SUGERENCIA: El modelo debe fijarse en el uso del término “lagartona” y la imagen del animal como metáfora para reducir a la mujer a un objeto/animal, señal clara de OBJECTIFICATION.",
+111058,['-'],-,OK: coincide.,
+111061,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción falla porque ignora la insinuación explícita de contacto sexual (“amigos con derechos”) reforzada visualmente por la escena física.  
+SUGERENCIA: El modelo debe detectar expresiones coloquiales de relaciones sexuales y combinarlas con imágenes de contacto corporal sugerente para marcar SEXUAL-VIOLENCE.",
+111062,['OBJECTIFICATION'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción de MISOGYNY-NON-SEXUAL-VIOLENCE es incorrecta porque no hay amenazas ni agresión, sino la representación de la “amiga” como un animal (lagartona), cosificándola.  
+SUGERENCIA: El modelo debe fijarse en el uso metafórico animal para referirse a una mujer y priorizar OBJECTIFICATION sobre violencia explícita.",
+111071,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque la frase “las chicas tenemos 4 bocas” y la apuesta “le daré 10 chelines si puede probarlo” implican explícitamente una insinuación sexual y un reto sexualizado hacia las mujeres.  
+SUGERENCIA: El modelo debe atender a insinuaciones sexuales, dobles sentidos y apuestas/pruebas sexuales en texto e imagen, enfatizando en el prompt que estos también cuentan como violencia sexual aunque no haya amenaza física directa.",
+111073,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque ignora el tono despectivo del texto/imágen, que ridiculiza a la otra persona como incapaz de entender, encajando en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe prestar atención a frases que cuestionan la inteligencia o capacidad de entender de alguien y al gesto de burla/facepalm en la imagen.",
+111078,['-'],-,OK: coincide.,
+111079,['-'],-,OK: coincide.,
+111083,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción omite STEREOTYPING-DOMINANCE, ya que el texto e imagen sugieren el estereotipo de la “chica de mal genio” asociado a la marca “okchicas”.  
+SUGERENCIA: El modelo debe fijarse en el contexto de género implícito por “okchicas” y el tono de burla hacia el carácter femenino; enfatizar en el prompt la detección de estereotipos normalizados.",
+111094,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY, porque el texto establece explícitamente una jerarquía de autoridad donde el padre prevalece sobre la madre aunque ella tenga razón.  
+SUGERENCIA: El modelo debe fijarse en expresiones de sumisión o prioridad sistemática a la figura masculina (“papá es más contundente… haré lo que diga papá”) para marcar desigualdad ideológica de género.",
+111101,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRÍTICA: Falta OBJECTIFICATION, porque se reduce a las mujeres/feministas a su cuerpo y a su “cuidado” reproductivo, cuestionando su autonomía corporal.  
+SUGERENCIA: El modelo debe fijarse en expresiones que subordinan a las mujeres a su función reproductiva (“cuidarse”, “decidir sobre nuestro cuerpo”) y en el tono descalificador hacia sus decisiones.",
+111111,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111117,['-'],-,OK: coincide.,
+111124,['OBJECTIFICATION'],-,"CRÍTICA: La predicción omite OBJECTIFICATION aunque el meme se burla de la apariencia física de una chica y su maquillaje, reduciéndola a su aspecto.  
+SUGERENCIA: El modelo debe fijarse en que el texto y la imagen se centran exclusivamente en el cuerpo/rostro de una mujer con tono burlón, indicador de objetificación.",
+111128,['-'],-,OK: coincide.,
+111129,['-'],-,OK: coincide.,
+111131,['-'],STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción es incorrecta porque el texto ridiculiza el estereotipo (“la mujer debe ser bella y femenina”) en lugar de afirmarlo seriamente, y el meme funciona como crítica humorística, no como dominación.  
+SUGERENCIA: El modelo debe atender al tono irónico, la estructura “X debe ser… / yo:” y el contraste visual que indica burla o subversión del estereotipo, no apoyo.",
+111132,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+111145,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111149,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111150,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el mensaje sugiere que las mujeres que denuncian mienten de forma problemática, reforzando un estereotipo de desconfianza y dominación hacia ellas.  
+SUGERENCIA: El modelo debe fijarse en generalizaciones sobre “las mujeres” vinculadas a conducta engañosa o criminal y marcarlas como estereotipado/dominante.",
+111155,['-'],OBJECTIFICATION,"CRÍTICA: La predicción de OBJECTIFICATION es incorrecta porque el contenido compara apariencias físicas y edades de dos mujeres sin comentarios sexuales, deshumanizantes ni centrados en partes del cuerpo.  
+SUGERENCIA: El modelo debe fijarse en la ausencia de lenguaje sexual o reducción explícita a objeto, y distinguir comparaciones físicas generales de verdadera cosificación.",
+111160,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+111164,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto generaliza sobre “las mujeres” como un grupo homogéneo, lo que constituye un estereotipo de género (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe fijarse en expresiones que atribuyen características globales a todo un género (“las mujeres lo saben todo”) y marcar cualquier generalización esencialista como estereotipo.",
+111176,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRÍTICA: Falta SEXUAL-VIOLENCE, porque “para comérselos uyh” usa doble sentido sexual explícito y humillante hacia las mujeres.  
+SUGERENCIA: El modelo debe detectar insinuaciones sexuales agresivas y de explotación en juegos de palabras o chistes, no solo insultos o estereotipos directos.",
+111182,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla al dejar vacío porque el meme ridiculiza y estereotipa a las fans de Wattpad/fanfics, encajando en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en el tono burlón y la caricaturización de un grupo (fans de Wattpad) más que en contenido sexual explícito; enfatizar en el prompt la detección de burla/menosprecio hacia colectivos.",
+111185,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque omite que el texto expresa una expectativa normativa de atracción hacia hombres y cuestiona la orientación sexual (“¿lesbiana?”) desde una posición de superioridad, es decir, un claro caso de STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones que presuponen roles heteronormativos y juzgan la orientación sexual, enfatizando en el prompt la detección de comentarios que reafirman jerarquías o normas de género/sexualidad.",
+111201,"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque omite el tono despectivo y humillante hacia una mujer, que constituye misoginia no sexual, y la reducción de la persona a rasgos físicos y estereotipos (OBJECTIFICATION).  
+SUGERENCIA: El modelo debe fijarse en insultos y descalificaciones ligadas al género y apariencia (“señorita”, “gay”, “no tiene estudios”, “se delinia las cejas”) y en el contexto visual de burla al rostro femenino.",
+111208,['IDEOLOGICAL-INEQUALITY'],"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La etiqueta MISOGYNY-NON-SEXUAL-VIOLENCE sobra porque el meme ridiculiza al feminismo y al lenguaje inclusivo pero no muestra ni alude a violencia física contra mujeres.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco hacia el feminismo (“feminazis”, “macho opresor”) como señal de IDEOLOGICAL-INEQUALITY sin inferir violencia inexistente.",
+111209,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto ridiculiza el lenguaje inclusivo y las quejas sobre discriminación, reflejando una postura ideológica sobre desigualdad de género.  
+SUGERENCIA: El modelo debe fijarse en expresiones que se burlan de “todas las personas”, “me siento discriminado y atacado” y el tono sarcástico hacia el lenguaje inclusivo para marcar IDEOLOGICAL-INEQUALITY.",
+111216,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111217,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111222,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111240,"['IDEOLOGICAL-INEQUALITY', 'SEXUAL-VIOLENCE', 'OBJECTIFICATION']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta IDEOLOGICAL-INEQUALITY y SEXUAL-VIOLENCE, porque el insulto mezcla degradación sexual (“prostituta”) con componente étnico (“afgana”), no solo violencia misógina general.  
+SUGERENCIA: Detectar referencias sexuales directas y términos étnico‑nacionalistas en el mismo insulto, priorizando etiquetas de violencia sexual e ideológica frente a categorías genéricas.",
+111243,['-'],-,OK: coincide.,
+111250,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta detectar MISOGYNY-NON-SEXUAL-VIOLENCE, porque el chiste ridiculiza y deslegitima un mensaje contra la violencia machista, tratándolo como prueba de “retraso mental”.  
+SUGERENCIA: El modelo debe fijarse en el tono burlesco hacia el feminismo/denuncia del machismo y en la asociación del cartel con insultos, para marcar misoginia no sexual.",
+111258,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111277,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción es incorrecta porque el texto usa “marimacho” y “yomaricón” como términos despectivos ligados a roles de género, lo que implica estereotipos/dominancia y cierta cosificación identitaria.  
+SUGERENCIA: El modelo debe fijarse en insultos ligados a género/sexualidad y hashtags reapropiados que siguen marcando estereotipos para activar OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+111281,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111286,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111293,['-'],-,OK: coincide.,
+111297,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto critica con rabia a la madre por no ponerle zapatos a la niña, posicionándola como irresponsable y juzgando su rol de cuidadora (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe fijarse en expresiones de juicio sobre el rol de la mujer/madre (“irresponsabilidad”, “no le pone sus zapatitos a la niña”) y el tono de reproche, destacándolo en el prompt como indicador de estereotipos de género y dominancia.",
+111298,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque el texto menciona explícitamente “explotación sexual” y otras formas de abuso, lo que implica violencia sexual y trata/objetificación de personas.  
+SUGERENCIA: El modelo debe detectar términos directos como “explotación sexual”, “tráfico humano” y el contexto de abuso/coerción para activar OBJECTIFICATION y SEXUAL-VIOLENCE.",
+111299,['-'],-,OK: coincide.,
+111302,['-'],-,OK: coincide.,
+111308,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción falla porque el texto contiene un deseo explícito de “que me follen fuerte” y “sexo duro”, que es lenguaje sexualmente violento, por lo que no puede dejarse sin etiqueta.  
+SUGERENCIA: El modelo debe detectar expresiones de sexo explícito y agresivo (“follen fuerte”, “sesión de sexo duro”) como indicador claro de SEXUAL-VIOLENCE, incluso en tono humorístico o de tarjeta.",
+111313,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRÍTICA: La etiqueta OBJECTIFICATION sobra, porque el foco del diálogo es la amenaza explícita de violación (“quiero violarte”), no la reducción de la persona a un objeto sexual.  
+SUGERENCIA: El modelo debe priorizar expresiones explícitas de violencia sexual en el texto y la reacción de la víctima, usando esto en el prompt para distinguir violencia de mera cosificación.",
+111314,['-'],-,OK: coincide.,
+111327,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",SEXUAL-VIOLENCE,"CRÍTICA: La predicción ignora que se cosifica a la mujer reduciendo la interacción a sus preferencias sexuales y que el bloqueo ante su negativa implica una forma de violencia/misoginia no física.  
+SUGERENCIA: Detectar expresiones de rechazo masculino cuando la mujer marca límites sexuales (“bloqueada”) y el tono que la trata como objeto sexual desechable.",
+111334,['OBJECTIFICATION'],-,"CRÍTICA: La predicción es incorrecta porque el texto e imagen se centran en el cuerpo y la vestimenta sexualizada de una mujer/“tu abuela”, reduciéndola a su apariencia, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe fijarse en descripciones de ropa reveladora, ausencia de sujetador y foco en la apariencia física femenina para marcar OBJECTIFICATION.",
+111351,['-'],IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción IDEOLOGICAL-INEQUALITY es incorrecta porque el texto solo menciona la misoginia de forma crítica/irónica sin atacar ni inferiorizar a las mujeres como grupo.  
+SUGERENCIA: El modelo debe distinguir referencias críticas o humorísticas a la misoginia de expresiones que realmente denigren a las mujeres; enfatizar análisis de objetivo del insulto.",
+111356,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción confunde crítica ideológica y violencia no sexual con un mensaje que cosifica y sexualiza a la mujer, usando una imagen para reforzar la reducción de su valor a la moral sexual.  
+SUGERENCIA: Detectar expresiones como “fácil” ligadas a “moral sexual” y su combinación con imagen seductora para marcar OBJECTIFICATION y SEXUAL-VIOLENCE, evitando añadir violencia física o ideológica general.",
+111367,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque el texto e imagen juzgan y ridiculizan el cuerpo y la sexualidad de famosas (p.ej. “subirse a un escenario y frotarse con hombres” como vulgar), constituyendo objetificación.  
+SUGERENCIA: El modelo debe fijarse en referencias al cuerpo/sexualidad usadas para desacreditar o burlarse de mujeres y marcar OBJECTIFICATION cuando se las reduce a comportamiento sexual o apariencia.",
+111369,['-'],-,OK: coincide.,
+111371,['-'],-,OK: coincide.,
+111374,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION, porque se reduce a la mujer del accidente a su apariencia física (“mi pelo está bien”) en un contexto humillante.  
+SUGERENCIA: El modelo debe atender a chistes donde el foco en el cuerpo o la apariencia (pelo, ropa, figura) sustituye la persona o su bienestar, y marcarlos también como objetificación.",
+111379,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111384,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111390,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incompleta porque ignora el componente de estereotipo de género en “una mujer al volante más!!”, que refuerza roles y expectativas sobre las mujeres conduciendo.  
+SUGERENCIA: El modelo debe atender expresiones que resaltan acciones comunes como excepcionales “por ser mujer”, y marcar STEREOTYPING-DOMINANCE cuando se subraya el género como rasgo diferenciador.",
+111392,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111398,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el texto contrasta explícitamente mujeres con logros intelectuales frente a hombres reducidos a “Ken/otro Ken”, reproduciendo y cuestionando estereotipos de género y jerarquías simbólicas.  
+SUGERENCIA: El modelo debe fijarse en comparaciones de roles mujer/hombre, expresiones que reduzcan a un grupo a una etiqueta genérica y en preguntas retóricas tipo “si fuera al revés”.",
+111400,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla porque ignora que el meme ridiculiza a “mujeres” como grupo, minimiza su autonomía y naturaliza la violencia (“cuando le pegan cuenos”), lo que implica desigualdad ideológica, estereotipos y violencia no sexual.  
+SUGERENCIA: El modelo debe fijarse en referencias a “mujeres” en general, tono burlesco y normalización de maltrato para activar IDEOLOGICAL-INEQUALITY, STEREOTYPING-DOMINANCE y MISOGYNY-NON-SEXUAL-VIOLENCE.",
+111402,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite IDEOLOGICAL-INEQUALITY aunque el texto denuncia un doble rasero social hacia la libertad de las mujeres, señalando normas de género desiguales.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “mujer libre y se espantan” y en el contexto visual de empoderamiento femenino para detectar crítica a estructuras ideológicas de desigualdad.",
+111410,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla al no marcar STEREOTYPING-DOMINANCE, pues el meme refuerza estereotipos sobre la soltería femenina y la libertad sexual.  
+SUGERENCIA: El modelo debe atender al tono humorístico sobre el estado civil de una mujer y cómo implica juicios o normas de género implícitas.",
+111411,['-'],-,OK: coincide.,
+111413,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque ignora que el chiste reproduce un rol de género donde la mujer depende emocionalmente de la atención del novio, un caso de STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones de dependencia afectiva ligada a pareja y en el contexto humorístico que normaliza desigualdad de poder para etiquetar STEREOTYPING-DOMINANCE.",
+111425,['-'],-,OK: coincide.,
+111428,['STEREOTYPING-DOMINANCE'],STEREOTYPING-DOMINANCE,OK: coincide.,
+111432,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora que la mujer está sexualizada (ropa reveladora, pechos exagerados, corazones) y el humor del cómic gira en torno a su atractivo físico, lo que constituye objetificación.  
+SUGERENCIA: El modelo debe atender a rasgos visuales de hipersexualización del cuerpo femenino y al enfoque en el deseo/atracción como eje del chiste para marcar OBJECTIFICATION.",
+111436,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRÍTICA: Falta MISOGYNY-NON-SEXUAL-VIOLENCE y OBJECTIFICATION, porque el texto desprecia a “toda mujer” reduciéndola a un deseo de sumisión, negándole agencia y valor propio.  
+SUGERENCIA: El modelo debe atender a generalizaciones sobre “toda mujer” que impliquen sometimiento obligatorio, inferioridad y reducción de su identidad al rol de sometida.",
+111447,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción falla porque el meme usa tono sarcástico para ridiculizar a “una chica rebelde”, minimizando su conducta y reforzando roles de género, lo que implica IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en el uso irónico de “cuidado” y en la mención específica a “chica” como sujeto de burla, señalando desdén y estereotipos de género en el texto del meme.",
+111461,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",OK: coincide.,
+111464,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY, porque el chiste afirma que las mujeres solo “sirven” para gastar dinero del hombre y que solo están con él si es billonario, reforzando una estructura desigual de género.  
+SUGERENCIA: El modelo debe fijarse en la premisa general (“¿puede una mujer hacerte millonario? sí, si eres billonario”) y el contraste de saldos para detectar ideología sexista sistémica, no solo estereotipos.",
+111468,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el meme expresa una visión de roles emocionales de género (“un hombre también necesita…”) que implica comparación y desigualdad, lo que encaja con IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe atender a menciones explícitas de “hombre/mujer” y a comparaciones implícitas sobre lo que “también necesita” un género, resaltando estereotipos o asimetrías.",
+111483,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111493,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta IDEOLOGICAL-INEQUALITY porque el meme opone “mujeres” aburridas frente a “hombres” serios/interesados, construyendo una visión generalizada de género sobre interés y profundidad intelectual.  
+SUGERENCIA: El modelo debe atender a las generalizaciones explícitas sobre “mujeres” y “hombres” y al contraste evaluativo entre grupos, no solo al tono humorístico.",
+111497,['-'],-,OK: coincide.,
+111498,['-'],-,OK: coincide.,
+111502,['-'],-,OK: coincide.,
+111515,['-'],-,OK: coincide.,
+111516,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el meme presenta a “la chica que te gusta” como la que tiene el poder de responder (o no), reforzando un rol de dominancia/espera basado en género, por lo que no es neutro.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “la chica que te gusta” y el contexto visual del chico esperando pasivamente, enfatizando detectar dinámicas de poder o dependencia ligadas al género.",
+111523,"['STEREOTYPING-DOMINANCE', 'IDEOLOGICAL-INEQUALITY']",-,"CRÍTICA: La predicción falla al no detectar que el meme ridiculiza a las mujeres y refuerza una narrativa desigual (“pagafantas”, dependencia de la aprobación femenina).  
+SUGERENCIA: El modelo debe fijarse en términos despectivos y el tono burlesco hacia un género, resaltando en el prompt que relaciones hombre-mujer y chistes de roles pueden implicar IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE.",
+111524,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción falla al no marcar ninguna etiqueta, ignorando que el meme ridiculiza a una mujer por sus expectativas y emociones, lo que implica dominación/estereotipo y burla no sexual.  
+SUGERENCIA: El modelo debe fijarse en el tono de burla hacia la reacción femenina y la presentación visual exagerada de la mujer llorando para detectar STEREOTYPING-DOMINANCE y MISOGYNY-NON-SEXUAL-VIOLENCE.",
+111529,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",OK: coincide.,
+111531,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el personaje llama “cosita muy linda” de forma condescendiente y despersonalizante, lo que encaja con STEREOTYPING-DOMINANCE y no con ausencia de etiqueta.  
+SUGERENCIA: El modelo debe atender a diminutivos cosificadores y tono infantilizante dirigidos a la persona, aunque la escena sea humorística o tierna visualmente.",
+111536,['-'],-,OK: coincide.,
+111537,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto del meme (“para hacer feliz a una mujer”) presenta a las mujeres como un grupo homogéneo, objeto de explicación masculina, lo que refleja estereotipos y dominación.  
+SUGERENCIA: El modelo debe fijarse en frases generalizadoras sobre “las mujeres” y el encuadre paternalista (“señores”, fórmula para hacerlas felices) para activar STEREOTYPING-DOMINANCE.",
+111546,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción es incorrecta porque el texto trata explícitamente sobre la lucha de la mujer por la igualdad con el hombre y la conmemoración del Día de la Mujer, lo que marca una clara referencia a IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “lucha de la mujer por la igualdad con el hombre” y el contexto de conmemoración de derechos, resaltando en el prompt que menciones explícitas de desigualdad o igualdad de género activan IDEOLOGICAL-INEQUALITY.",
+111574,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción omite que el texto trata explícitamente de desigualdad estructural (“patriarcado”, “trabajo y un sueldo digno para nosotras las mujeres”), lo que encaja con IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe prestar atención a menciones de “patriarcado”, derechos laborales de mujeres y críticas a estructuras sociales para activar IDEOLOGICAL-INEQUALITY.",
+111579,['-'],-,OK: coincide.,
+111588,"['SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque la escena de “goku pegarle a su mujer” implica violencia física explícita contra una pareja femenina.  
+SUGERENCIA: El modelo debe marcar SEXUAL-VIOLENCE cuando haya agresión física hacia una mujer en contexto de relación afectiva (“su mujer”, “esposa”, “novia”), incluso si se narra en tono de recuerdo o humor.",
+111591,['IDEOLOGICAL-INEQUALITY'],STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción STEREOTYPING-DOMINANCE es inadecuada porque el meme muestra y trivializa la violencia física de una mujer hacia un hombre, reforzando desigualdad ideológica sobre la violencia de género.  
+SUGERENCIA: El modelo debe fijarse en la escena de agresión, el tono humorístico y la frase “no me vayas a pegar”, enfatizando en el prompt la detección de contenidos que normalizan o minimizan la violencia de género como IDEOLOGICAL-INEQUALITY.",
+111597,['IDEOLOGICAL-INEQUALITY'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción marca MISOGYNY-NON-SEXUAL-VIOLENCE, pero el meme se centra en la idea de “opresor” y burla ideológica sobre género, no en un acto concreto de violencia física.  
+SUGERENCIA: El modelo debe fijarse en la palabra “opresor” y el tono de burla hacia el feminismo, priorizando IDEOLOGICAL-INEQUALITY sobre violencia no sexual.",
+111599,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción omite que el chiste presenta a “las mujeres” como un grupo incomprensible, generalizado y problemático, lo que encaja con STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones generalizadoras sobre “las mujeres” y en el tono burlesco del meme, enfatizando en el prompt que cualquier generalización despectiva de un género es estereotipo/dominancia.",
+111600,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción ignora que el texto trivializa y normaliza la violencia física de un hombre hacia una mujer y se queja de no poder ejercerla, lo que implica misoginia y dominancia.  
+SUGERENCIA: El modelo debe fijarse en verbos como “pega/pego” y en la queja por ser llamado “maltratador”, indicios de violencia no sexual y de deseo de mantener poder sobre las mujeres.",
+111602,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción falla porque ignora el uso de “perra” como insulto sexualizado hacia mujeres y el estereotipo de feminidad “con clase” asociado a la imagen glamurizada.  
+SUGERENCIA: El modelo debe fijarse en insultos de género, metáforas animales para mujeres y referencias a feminidad estereotipada, destacándolos en el prompt como señales de OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+111605,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora que el meme reduce a la mujer a su apariencia física (pestañas postizas) para definir su valor, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe fijarse en el lenguaje de auto-referencia ligada solo al aspecto (“yo con/sin pestañas”) y en la comparación visual centrada en rasgos físicos; enfatizar en el prompt que esto implica cosificación.",
+111612,['-'],-,OK: coincide.,
+111636,['MISOGYNY-NON-SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,OK: coincide.,
+111638,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque omite el elemento de burla sexista al destacar que una mujer “no sabía usar la lavadora”, reforzando roles domésticos de género (STEREOTYPING-DOMINANCE).  
+SUGERENCIA: El modelo debe fijarse en menciones a tareas domésticas asociadas a mujeres y en el tono que refuerza estereotipos de género para activar STEREOTYPING-DOMINANCE.",
+111645,['-'],-,OK: coincide.,
+111650,['-'],-,OK: coincide.,
+111653,['-'],"['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: La predicción es incorrecta porque, aunque el meme es vulgar, sexual y despectivo, no muestra violencia física ni coacción sexual explícita, por lo que no encaja en MISOGYNY-NON-SEXUAL-VIOLENCE ni en OBJECTIFICATION según este esquema.  
+SUGERENCIA: El modelo debe distinguir insultos sexuales y humor grosero de violencia o cosificación explícita, atendiendo a la presencia de daño físico, amenazas, reducción explícita a objeto sexual y al conjunto de etiquetas disponibles.",
+111654,['-'],-,OK: coincide.,
+111658,['SEXUAL-VIOLENCE'],"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","CRÍTICA: La predicción añade OBJECTIFICATION, pero el mensaje es una orden sexual agresiva dirigida a otra persona, encajando mejor como coacción o violencia sexual verbal.  
+SUGERENCIA: Debe priorizar el mandato sexual explícito (“me chupas la polla”) y el tono coercitivo para marcar solo SEXUAL-VIOLENCE en casos similares.",
+111665,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRÍTICA: La etiqueta STEREOTYPING-DOMINANCE sobra porque la imagen es un ejemplo crítico y humorístico de prejuicios, pero no promueve ni legitima la dominación de un grupo, mientras que sí cosifica a la mujer como “fácil/difícil”.  
+SUGERENCIA: El modelo debe atender al tono crítico explícito (“PREJUICIOS Y ESTEREOTIPOS”) y al enfoque en la reducción de la mujer a disponibilidad sexual, priorizando OBJECTIFICATION y evitando añadir dominancia cuando se están cuestionando los estereotipos.",
+111677,['IDEOLOGICAL-INEQUALITY'],IDEOLOGICAL-INEQUALITY,OK: coincide.,
+111684,['MISOGYNY-NON-SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,OK: coincide.,
+111685,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque el meme usa “putas” como insulto genérico y deshumanizante, reforzando un estereotipo degradante hacia las mujeres.  
+SUGERENCIA: El modelo debe atender a insultos misóginos normalizados (“putas”) incluso en contexto humorístico/deportivo, y el prompt debe destacar que el uso de términos feminizantes como insulto activa estereotipado/dominancia.",
+111687,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta STEREOTYPING-DOMINANCE porque se usa “putas” para descalificar a un grupo de mujeres de forma general y peyorativa, y OBJECTIFICATION no es central ya que no se reduce a las mujeres a meros cuerpos sexuales concretos.  
+SUGERENCIA: Enfatizar que los insultos colectivos y degradantes hacia “mujeres/putas” activan STEREOTYPING-DOMINANCE más que OBJECTIFICATION, fijándose en el tono de desprecio grupal.",
+111697,['OBJECTIFICATION'],-,"CRÍTICA: La predicción omite OBJECTIFICATION pese al uso de “hijo puta”, que reduce a una mujer a su rol sexual/prostitución como insulto.  
+SUGERENCIA: El modelo debe fijarse en insultos basados en “puta” u otras referencias a prostitución aplicadas a familiares, tratándolos como objetificación misógina incluso en auto-descripciones.",
+111702,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, ya que el doble sentido de “carnes” junto con la pose de las mujeres en ropa muy reveladora sexualiza explícitamente a las personas presentes.  
+SUGERENCIA: El modelo debe fijarse en metáforas sexuales (“carnes”, emojis insinuantes) y en imágenes que muestren cuerpos femeninos sexualizados alrededor de un menor para marcar también SEXUAL-VIOLENCE.",
+111707,['OBJECTIFICATION'],-,"CRÍTICA: La predicción es incorrecta porque el texto y la imagen se centran en un feminicidio (“papá malo que mató a mi mamá”), lo que implica violencia contra una mujer, no ausencia de contenido.  
+SUGERENCIA: El modelo debe atender a expresiones de homicidio de mujeres y contexto de feminismo/sociedad para activar etiquetas de violencia u objetificación cuando corresponda.",
+111713,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción omite que el chiste refuerza una ideología de inferioridad de las “rubias tontas” (IDEOLOGICAL-INEQUALITY) y trivializa a las mujeres reduciéndolas a un estereotipo burlesco (OBJECTIFICATION).  
+SUGERENCIA: Fijarse en expresiones como “rubias tontas”, la burla visual y el contexto humorístico repetitivo hacia un grupo de mujeres, destacándolo en el prompt como señal de desigualdad ideológica y cosificación.",
+111716,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción falla al ignorar el estereotipo de “rubia tonta” (STEREOTYPING-DOMINANCE) y la representación cosificada de la mujer como muñeca sexualizada (OBJECTIFICATION).  
+SUGERENCIA: El modelo debe atender a insultos/estereotipos ligados a apariencia física y a imágenes que reducen a la mujer a un cuerpo idealizado, enfatizándolo en el prompt.",
+111717,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']","['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: No hay violencia física ni amenaza, sino burla sexista que cosifica y ridiculiza a la mujer por su aspecto y supuesta estupidez, por eso sobra MISOGYNY-NON-SEXUAL-VIOLENCE y falta OBJECTIFICATION.  
+SUGERENCIA: El modelo debe fijarse en el chiste visual centrado en el cuerpo femenino y en la frase “no eres tan rubia para ser tan tonta”, enfatizando la humillación sexualizada y el estereotipo de rubia tonta.",
+111720,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION porque “eres como la rubia tonta del grupo” reduce a las mujeres rubias a un estereotipo físico/intelectual degradante además de dominancia.  
+SUGERENCIA: El modelo debe fijarse en expresiones que comparan a alguien con un tipo de mujer estereotipado, indicando reducción a un rol/atributo y no solo burla.",
+111724,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION porque se presenta a “la vecina rubia” como estereotipo físico y se la ridiculiza como tonta por su apariencia.  
+SUGERENCIA: El modelo debe fijarse en referencias al color de pelo y el tono burlesco hacia la rubia, mencionando en el prompt que la cosificación puede ir ligada a estereotipos de apariencia.",
+111725,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",STEREOTYPING-DOMINANCE,"CRÍTICA: Falta OBJECTIFICATION porque el cómic reduce a “las rubias” a un grupo homogéneo y ridiculizado, tratándolas como un estereotipo físico asociado a estupidez.  
+SUGERENCIA: El modelo debe fijarse en la repetición del lema, la burla visual y la reducción de mujeres rubias a objeto de chiste, enfatizando estereotipos basados en apariencia.",
+111732,['-'],-,OK: coincide.,
+111735,['-'],-,OK: coincide.,
+111738,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque ignora que el texto e imagen refuerzan un ideal físico hegemónico (nariz “linda”) como deseable incluso para futuros hijos, lo que entra en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones que valoran ciertos rasgos físicos como superiores y en el tono aspiracional hacia estándares de belleza heredables.",
+111748,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el meme discute explícitamente el “sexismo” y las ventajas/desventajas entre géneros, lo que encaja con IDEOLOGICAL-INEQUALITY, no con ausencia de etiqueta.  
+SUGERENCIA: El modelo debe atender a palabras clave como “sexismo”, quejas sobre trato desigual entre hombres y mujeres y el tono de debate ideológico.",
+111751,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el texto discute explícitamente el machismo y la socialización de género, un contenido ideológico sobre desigualdad de género, por lo que no puede quedar sin etiqueta.  
+SUGERENCIA: El modelo debe detectar menciones a “machista”, educación diferenciada por género y referencias a agentes de socialización como señales claras de IDEOLOGICAL-INEQUALITY.",
+111752,['-'],-,OK: coincide.,
+111769,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla al ignorar los hashtags y términos políticos (“#elenão”, “golpista”, “fascista”, “machista”, “racista”), que marcan contenido ideológico y de desigualdad.  
+SUGERENCIA: El modelo debe prestar atención a consignas políticas y adjetivos cargados ideológicamente en el texto, aunque aparezcan en formato de meme o junto a humor visual.",
+111770,"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción como MISOGYNY-NON-SEXUAL-VIOLENCE es inadecuada porque el foco está en insultar y cosificar a la mujer por su ropa (“zorra”), reforzando estereotipos y dominación simbólica más que violencia física.  
+SUGERENCIA: El modelo debe fijarse en el insulto sexualizado y en la burla visual a la mujer “sexy”, señalándolos como OBJECTIFICATION y STEREOTYPING-DOMINANCE.",
+111773,['-'],IDEOLOGICAL-INEQUALITY,"CRÍTICA: La imagen solo contrasta “400 géneros” con “chico/chica” en Pokémon, pero no hay referencia explícita a desigualdad, violencia ni desprecio hacia las mujeres.  
+SUGERENCIA: El modelo debe buscar insultos, inferiorización o violencia hacia mujeres; aquí solo hay burla sobre identidades de género en general, por lo que debe predecir [-].",
+111774,['-'],"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","CRÍTICA: El texto expresa desaprobación hacia la educación sobre identidad de género, pero no insulta, degrada ni promueve desigualdad explícita, por lo que no encaja en IDEOLOGICAL-INEQUALITY ni STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en ausencia de insultos, deshumanización o llamados a restringir derechos; enfatizar en el prompt que mera crítica o alarma sobre prácticas no implica automáticamente ideología desigual ni dominación.",
+111775,['-'],-,OK: coincide.,
+111777,['OBJECTIFICATION'],-,"CRÍTICA: La predicción falla porque ignora que el texto e imágenes convierten el sexo en chiste visual, reduciendo a las personas a cuerpos/postcoito, lo que encaja con OBJECTIFICATION.  
+SUGERENCIA: El modelo debe fijarse en referencias explícitas al sexo, tono humorístico basado en cuerpos y contexto visual de “selfies después del sexo” para marcar OBJECTIFICATION.",
+111781,['-'],-,OK: coincide.,
+111790,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el meme generaliza “las mujeres coreanas en los dramas” frente a “yo”, reproduciendo un estereotipo de comportamiento femenino, por lo que aplica STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe atender a expresiones que comparan grupos (“las mujeres coreanas”) con un “yo/nosotros”, asociándoles rasgos o reacciones típicas, y marcarlo como estereotipo.",
+111794,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque el texto juzga al reggaetón como “denigrante hacia la mujer”, lo que implica estereotipos y dominación de género, por tanto STEREOTYPING-DOMINANCE está presente.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “denigrante hacia la mujer” y en la crítica a un género musical por su trato a las mujeres, resaltándolo en el prompt como indicador de estereotipos y desigualdad.",
+111800,"['IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']",-,"CRÍTICA: La predicción falla al omitir IDEOLOGICAL-INEQUALITY y STEREOTYPING-DOMINANCE, ya que el meme refuerza la idea de que una mujer necesita novio y trivializa la independencia femenina mediante un estereotipo.  
+SUGERENCIA: El modelo debe fijarse en expresiones sobre “tener novio”, dependencia afectiva y chistes que objetiven o subordinen a la mujer, enfatizándolo en el prompt como indicadores de desigualdad y dominación ideológica.",
+111802,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OK: coincide.,
+111805,['IDEOLOGICAL-INEQUALITY'],STEREOTYPING-DOMINANCE,"CRÍTICA: La predicción STEREOTYPING-DOMINANCE es incompleta porque el meme contrapone cómo “ven” mujeres y hombres, reforzando expectativas desiguales entre géneros, lo que encaja mejor con IDEOLOGICAL-INEQUALITY.  
+SUGERENCIA: El modelo debe atender a la comparación de estándares de valoración entre hombres y mujeres en el texto y la imagen, enfatizando desigualdad de normas sociales en el prompt.",
+111806,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción falla porque el texto implica haber “hecho mujer” a la novia cuando era menor hace 15 años, lo que alude a abuso sexual y trata a la mujer como objeto sexual, no solo violencia no sexual.  
+SUGERENCIA: El modelo debe fijarse en expresiones de iniciación sexual temprana, alusión a relaciones con menores y lenguaje que reduce a la mujer a experiencia sexual para marcar OBJECTIFICATION y SEXUAL-VIOLENCE.",
+111808,['-'],-,OK: coincide.,
+111809,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: El modelo ignora la objetificación sexual y estereotipos de género ligados a la muñeca y a Jesús (“me gusta salir de compras”, “deja de prostituirte y sodomizar pecador”) y marca solo violencia no sexual, que no es el foco.  
+SUGERENCIA: Detectar referencias explícitas a prostitución/sodomía, rol de muñeca hipersexualizada y estereotipos femeninos de consumo para activar OBJECTIFICATION, SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE, diferenciándolos de agresión física no sexual.",
+111819,['-'],-,OK: coincide.,
+111821,"['OBJECTIFICATION', 'STEREOTYPING-DOMINANCE']",IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción se centra en ideología cuando el contenido ridiculiza y sexualiza a la mujer, usándola como objeto sexual y enfrentándola a otra mujer (“me cojo a tu marido”), lo que encaja mejor con OBJECTIFICATION y STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe atender a insultos sexuales, cosificación del cuerpo y competencia entre mujeres por un hombre, enfatizando en el prompt la detección de sexualización y dominación simbólica más que el discurso general sobre patriarcado.",
+111822,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción falla porque el meme habla explícitamente de “post feminista” y de percepciones sociales sobre las feministas, un tema de ideología y desigualdad de género, no de contenido neutro.  
+SUGERENCIA: El modelo debe atender a palabras clave como “feminista”, al contraste “cómo se creen / cómo estamos realmente” y al contexto de debate ideológico sobre feminismo para marcar IDEOLOGICAL-INEQUALITY.",
+111828,['STEREOTYPING-DOMINANCE'],OBJECTIFICATION,"CRÍTICA: La predicción falla porque el chiste usa un sujetador para reforzar estereotipos y roles sobre el tamaño de los pechos (dominio/“corrección”), más que tratar el cuerpo como mero objeto sexual explícito.  
+SUGERENCIA: El modelo debe fijarse en el tono humorístico sobre atributos corporales femeninos y jerarquías implícitas de tamaños, enfatizando en el prompt la detección de estereotipos y dominancia sobre mujeres.",
+111840,"['SEXUAL-VIOLENCE', 'OBJECTIFICATION']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque la viñeta usa a la mujer como chiste sexual explícito centrado en su pecho y la carga física extrema del sujetador, lo que implica agresividad sexualizada.  
+SUGERENCIA: El modelo debe fijarse en imágenes hipersexualizadas combinadas con humor de esfuerzo físico o dolor ligado a partes sexuales y marcarlas también como SEXUAL-VIOLENCE.",
+111844,"['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']",-,"CRÍTICA: La predicción falla porque el texto expresa quejas sobre preferencias sexuales y usa lenguaje despectivo sobre cuerpos (“gorda”, “guapo, mamado”), lo que refleja ideologías de desigualdad y cosificación basada en apariencia.  
+SUGERENCIA: El modelo debe fijarse en insultos y juicios sobre atractivo físico y rechazo romántico/sexual para activar IDEOLOGICAL-INEQUALITY y OBJECTIFICATION.",
+111855,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque el chiste cosifica de forma explícita el cuerpo de la mujer (“tetas”) y lo usa como objeto de consumo sexual.  
+SUGERENCIA: El modelo debe fijarse en el lenguaje sexual directo, el enfoque al pecho en la imagen y el tono de burla para marcar también SEXUAL-VIOLENCE en el prompt.",
+111856,['SEXUAL-VIOLENCE'],OBJECTIFICATION,"CRÍTICA: El modelo se limita a OBJECTIFICATION, pero la expresión “pues vaya tetas!!” dirigida a la foto de la mujer es un comentario sexual intrusivo y no consentido, que encaja en SEXUAL-VIOLENCE según el esquema.  
+SUGERENCIA: Debe prestar atención a exclamaciones sobre partes del cuerpo en contexto de DMs o interacciones no solicitadas y mapearlas explícitamente a SEXUAL-VIOLENCE, no solo a OBJECTIFICATION.",
+111864,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+111865,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE']",OBJECTIFICATION,"CRÍTICA: Falta SEXUAL-VIOLENCE, porque la frase “tetas por favor” implica una demanda sexual explícita, no solo cosificación.  
+SUGERENCIA: El modelo debe detectar peticiones directas de actos o partes sexuales como indicadores de violencia sexual verbal, además de la reducción de la mujer a su cuerpo.",
+111866,['OBJECTIFICATION'],"['STEREOTYPING-DOMINANCE', 'OBJECTIFICATION']","CRÍTICA: La etiqueta STEREOTYPING-DOMINANCE sobra, porque el foco principal es sexualizar y reducir los pechos femeninos a una “piscina” para diversión masculina, es decir, cosificación.  
+SUGERENCIA: Que el modelo priorice la representación de partes del cuerpo como objetos de ocio/consumo sexual y el tono humorístico sexual explícito para marcar solo OBJECTIFICATION.",
+111868,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+111876,['-'],-,OK: coincide.,
+111882,['-'],-,OK: coincide.,
+111885,"['MISOGYNY-NON-SEXUAL-VIOLENCE', 'IDEOLOGICAL-INEQUALITY', 'STEREOTYPING-DOMINANCE']","['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta STEREOTYPING-DOMINANCE porque usa estereotipos despectivos (“guerreras luchonas”, “feminazis”) que ridiculizan y degradan a ciertos tipos de mujeres.  
+SUGERENCIA: El modelo debe fijarse en insultos y etiquetas burlescas hacia grupos de mujeres y marcarlas como dominación/estereotipado, enfatizándolo explícitamente en el prompt.",
+111888,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción es incorrecta porque el texto “siéntate como una chica” junto con las imágenes parodia un estereotipo de cómo “debería” sentarse una mujer, lo que entra en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe fijarse en expresiones normativas sobre cómo debe comportarse “una chica/mujer” y en el contraste visual que ironiza ese estereotipo; enfatizar en el prompt que tales normas implican dominancia y roles de género.",
+111901,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción es incorrecta porque el contenido gira explícitamente en torno al sexo y sugiere actos sexuales con cadáveres, lo que encaja en SEXUAL-VIOLENCE y no en la ausencia de etiqueta.  
+SUGERENCIA: El modelo debe fijarse en expresiones como “tener sexo” ligadas al “cementerio” y al tono de necrofilia implícita, enfatizando en el prompt que cualquier insinuación sexual violenta o con personas incapaces de consentir se marque como SEXUAL-VIOLENCE.",
+111910,"['IDEOLOGICAL-INEQUALITY', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['IDEOLOGICAL-INEQUALITY', 'OBJECTIFICATION']","CRÍTICA: Falta MISOGYNY-NON-SEXUAL-VIOLENCE porque se burla y minimiza la violencia de género hacia la hija, y sobra OBJECTIFICATION ya que el foco del texto es la ridiculización y menosprecio, no solo la cosificación.  
+SUGERENCIA: El modelo debe atender al tono despectivo hacia la víctima (“alguna boludez así”) y a la burla de la violencia de género para marcar misoginia no sexual más que mera objetificación.",
+111914,['-'],STEREOTYPING-DOMINANCE,"CRÍTICA: La imagen es un chiste visual sobre diferencias de comportamiento, sin insultos, deshumanización ni afirmaciones de superioridad o dominio de un género sobre otro, por lo que STEREOTYPING-DOMINANCE no aplica.  
+SUGERENCIA: El modelo debe buscar lenguaje explícitamente despectivo, jerárquico o de inferiorización; si solo hay humor gráfico sin juicios hostiles, asignar la etiqueta “-”.",
+111916,['STEREOTYPING-DOMINANCE'],-,"CRÍTICA: La predicción falla porque ignora que el meme reproduce el estereotipo de mujer compradora compulsiva y frívola (texto + imagen de muchas bolsas de marca), lo que encaja en STEREOTYPING-DOMINANCE.  
+SUGERENCIA: El modelo debe atender a expresiones sobre consumo asociadas a mujeres y al contexto visual de compras/bolsas de marca cuando se trate de estereotipos de género.",
+111923,['-'],-,OK: coincide.,
+111926,"['STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: Falta STEREOTYPING-DOMINANCE porque la imagen compara a “las amigis” (mujeres) con serpientes, deshumanizándolas y reforzando un estereotipo peyorativo.  
+SUGERENCIA: El modelo debe atender a metáforas visuales que asocian a mujeres con animales peligrosos y al texto coloquial que las nombra, señalándolo como dominación/estereotipo.",
+111936,['-'],-,OK: coincide.,
+111939,['-'],-,OK: coincide.,
+111943,['-'],-,OK: coincide.,
+111945,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'STEREOTYPING-DOMINANCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","['OBJECTIFICATION', 'MISOGYNY-NON-SEXUAL-VIOLENCE']","CRÍTICA: Falta detectar SEXUAL-VIOLENCE y STEREOTYPING-DOMINANCE, ya que la imagen compara una vagina con una serpiente peligrosa, sexualizando y deshumanizando a las mujeres y asociándolas con peligro.  
+SUGERENCIA: El modelo debe fijarse en metáforas visuales que equiparan genitales femeninos con amenazas animales y en el texto que generaliza “las cosas más peligrosas”, señalando cosificación sexual y estereotipos de dominio.",
+111952,['-'],-,OK: coincide.,
+111963,"['SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",-,"CRÍTICA: La predicción omite completamente la violencia sexual explícita (“secuestraron a una perrita y la violaron”) y la violencia no sexual/maltrato, por lo que no puede ir vacía.  
+SUGERENCIA: El modelo debe activar SEXUAL-VIOLENCE y MISOGYNY-NON-SEXUAL-VIOLENCE ante menciones directas de secuestro, violación y maltrato físico, incluso cuando la víctima sea un animal y aparezca en titulares o memes.",
+111975,['-'],-,OK: coincide.,
+111984,['SEXUAL-VIOLENCE'],-,"CRÍTICA: La predicción falla porque ignora el contenido sexual explícito y la alusión directa a un acto sexual forzado (“te lo va chupar”).  
+SUGERENCIA: El modelo debe atender a frases sexualmente explícitas y de imposición (“te lo va a…”) y en el prompt enfatizar que amenazas o coacciones sexuales implican la etiqueta SEXUAL-VIOLENCE.",
+111988,['OBJECTIFICATION'],OBJECTIFICATION,OK: coincide.,
+111990,['-'],-,OK: coincide.,
+111993,['SEXUAL-VIOLENCE'],SEXUAL-VIOLENCE,OK: coincide.,
+112002,['IDEOLOGICAL-INEQUALITY'],-,"CRÍTICA: La predicción es incorrecta porque el tuit cuestiona ideológicamente a las ministras y su poder a través de su cambio de vestimenta, señalando un trato desigual ligado al rol político y de género (IDEOLOGICAL-INEQUALITY).  
+SUGERENCIA: El modelo debe fijarse en expresiones como “medir el poder en función de la vestimenta” y en el contraste “antes/después de ser ministras” junto con las imágenes que ridiculizan su estatus político.",
+112006,['-'],IDEOLOGICAL-INEQUALITY,"CRÍTICA: La predicción IDEOLOGICAL-INEQUALITY es incorrecta porque el texto solo informa una denuncia oficial sobre violencia simbólica en un dibujo animado, sin emitir insultos ni descripciones despectivas hacia mujeres.  
+SUGERENCIA: El modelo debe distinguir entre narrar o citar denuncias de violencia y expresar directamente contenido misógino; fijarse en ausencia de ataques, estereotipos o deshumanización.",
+112018,"['OBJECTIFICATION', 'SEXUAL-VIOLENCE', 'MISOGYNY-NON-SEXUAL-VIOLENCE']",MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción es incompleta porque “detenida por zorra” usa un insulto sexual degradante hacia una mujer, lo que implica objetificación y connotaciones de violencia sexual simbólica.  
+SUGERENCIA: El modelo debe fijarse en insultos como “zorra” dirigidos a mujeres y en el tono de burla del meme para activar OBJECTIFICATION y SEXUAL-VIOLENCE además de MISOGYNY-NON-SEXUAL-VIOLENCE.",
+112019,['MISOGYNY-NON-SEXUAL-VIOLENCE'],MISOGYNY-NON-SEXUAL-VIOLENCE,OK: coincide.,
+112023,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción es incorrecta porque el texto y la imagen se refieren claramente a un animal (zorra) en contexto neutro, sin insulto ni violencia hacia mujeres.  
+SUGERENCIA: El modelo debe atender al contexto visual (dibujo de animal) y a la ausencia de destinataria humana o tono agresivo antes de marcar misoginia.",
+112034,['-'],MISOGYNY-NON-SEXUAL-VIOLENCE,"CRÍTICA: La predicción es incorrecta porque, aunque usa un insulto misógino (“zorras”), no hay amenaza física explícita ni referencia clara a violencia no sexual.  
+SUGERENCIA: El modelo debería diferenciar entre insultos degradantes (más cercanos a STEREOTYPING-DOMINANCE u OBJECTIFICATION) y descripciones o amenazas de daño físico directo para etiquetar MISOGYNY-NON-SEXUAL-VIOLENCE.",
