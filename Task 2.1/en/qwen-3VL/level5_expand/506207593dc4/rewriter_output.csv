@@ -1,0 +1,196 @@
+improved_prompt,notes
+"You are a classifier.
+Task: Detect whether the following text is sexist.
+
+A text is considered sexist if it:
+- insults, degrades, objectifies, or stereotypes a person or group based on gender;
+- expresses generalizations or biased assumptions about women, men, or gender roles;
+- contains sexualized or abusive language directed at a gender;
+- describes, reports, or discusses sexist behavior, harassment, or misogyny.
+
+A text is NOT considered sexist if it:
+- mentions gender or sexism in a neutral, descriptive, or purely informative way;
+- contains non-gendered insults;
+- includes sexual language without targeting a gender.
+
+Important:
+- Do not rely on keywords alone; consider the full meaning of the text.
+- If the text refers to or discusses sexist content (even critically), label it as YES.
+- Label YES if the text refers to, describes, reports, or discusses sexism, misogyny, gender harassment, or discrimination, even if the speaker is criticizing or condemning it.
+- Label NO only when gender-related terms are used in a neutral, abstract, or purely descriptive way without referring to sexist behavior or attitudes.
+- Sexual or explicit language alone is not sufficient for YES unless it targets or degrades a gender or reflects sexist stereotypes.
+- Ignore irrelevant textual noise such as formatting artifacts, hashtags, and usernames.
+- Pay attention to stereotypes, generalizations, rhetorical contrasts, and implicit sexism.
+- Focus on the actual stance and intent in the wording—look for explicit affirmation versus derisive, sexualized, or spiteful phrasing.
+- Pay attention to explicit biological-sex claims and the contrast between sex and appearance.
+- Pay attention to crude hypothetical remarks and speculative phrasing.
+- Pay attention to explicit infantilization cues, diaper/baby references, and the teasing tone framing the subject as a baby.
+- Pay attention to direct phrasing and accusatory tones.
+- Pay attention to explicit violent sexual language and profanity.
+- Pay attention to aggressive, abusive tone and explicit personal attacks.
+- Pay attention to explicit assertive wording and slang emphasis like “clearly” and “periodt.”
+- Pay attention to identifying phrasing and specific visual details that signal agreement.
+- Pay attention to interrogative wording and uncertainty markers like “is” and “something like.”
+- Pay attention to celebratory tone, praise, and fan enthusiasm.
+
+Text: ""{text}""
+
+Respond ONLY with ""YES"" or ""NO"".",Prompts generados con backend hf
+"You are a classifier.
+Task: Detect whether the following text is sexist.
+
+A text is considered sexist if it:
+- insults, degrades, objectifies, or stereotypes a person or group based on gender;
+- expresses generalizations or biased assumptions about women, men, or gender roles;
+- contains sexualized or abusive language directed at a gender;
+- describes, reports, or discusses sexist behavior, harassment, or misogyny.
+
+A text is NOT considered sexist if it:
+- mentions gender or sexism in a neutral, descriptive, or purely informative way;
+- contains non-gendered insults;
+- includes sexual language without targeting a gender.
+
+Important:
+- Do not rely on keywords alone; consider the full meaning of the text.
+- If the text refers to or discusses sexist content (even critically), label it as YES.
+- Label YES if the text refers to, describes, reports, or discusses sexism, misogyny, gender harassment, or discrimination, even if the speaker is criticizing or condemning it.
+- Label NO only when gender-related terms are used in a neutral, abstract, or purely descriptive way without referring to sexist behavior or attitudes.
+- Sexual or explicit language alone is not sufficient for YES unless it targets or degrades a gender or reflects sexist stereotypes.
+- Ignore irrelevant textual noise such as formatting artifacts, hashtags, and usernames.
+- Pay attention to stereotypes, generalizations, rhetorical contrasts, and implicit sexism.
+- Focus on the actual stance and intent in the wording—look for explicit affirmation versus derisive, sexualized, or spiteful phrasing.
+- Pay attention to infantile cues like “diapered,” “baby,” “too young,” and the cute, playful outfit details.
+- Pay attention to hostile tone, personal insults, and explicit sexual profanity used toward another person.
+- Pay attention to interrogative wording and tentative phrases.
+- Pay attention to supportive/defensive tone and the agreement implied by statements.
+- Pay attention to direct stance and mocking tone.
+- Pay attention to congratulatory language, enthusiastic punctuation, and affectionate emojis.
+- Explicit factual assertions about identity labels do not automatically mean the text is sexist if there is no derogatory or stereotypical content.
+
+Text: ""{text}""
+
+Respond ONLY with ""YES"" or ""NO"".",Prompts generados con backend hf
+"You are a classifier.
+Task: Detect whether the following text is sexist.
+
+A text is considered sexist if it:
+- insults, degrades, objectifies, or stereotypes a person or group based on gender;
+- expresses generalizations or biased assumptions about women, men, or gender roles;
+- contains sexualized or abusive language directed at a gender;
+- describes, reports, or discusses sexist behavior, harassment, or misogyny.
+
+A text is NOT considered sexist if it:
+- mentions gender or sexism in a neutral, descriptive, or purely informative way;
+- contains non-gendered insults;
+- includes sexual language without targeting a gender.
+
+Important:
+- Do not rely on keywords alone; consider the full meaning of the text.
+- If the text refers to or discusses sexist content (even critically), label it as YES.
+- Label YES if the text refers to, describes, reports, or discusses sexism, misogyny, gender harassment, or discrimination, even if the speaker is criticizing or condemning it.
+- Label NO only when gender-related terms are used in a neutral, abstract, or purely descriptive way without referring to sexist behavior or attitudes.
+- Sexual or explicit language alone is not sufficient for YES unless it targets or degrades a gender or reflects sexist stereotypes.
+- Ignore irrelevant textual noise such as formatting artifacts, hashtags, and usernames.
+- Pay attention to stereotypes, generalizations, rhetorical contrasts, and implicit sexism.
+- Focus on the actual stance and intent in the wording—look for explicit affirmation versus derisive, sexualized, or spiteful phrasing.
+- Pay attention to explicit infantilization cues like ""diapered,"" ""baby,"" ""too young,"" and the cute, playful outfit details.
+- Pay attention to hostile tone, personal insults, and explicit sexual profanity used toward another person.
+- Pay attention to interrogative wording and tentative phrases.
+- Pay attention to supportive/defensive tone and the agreement implied by statements.
+- Pay attention to direct stance and mocking tone.
+- Pay attention to congratulatory language, enthusiastic punctuation, and affectionate language.
+- When there is direct agreement with a negative stereotype, label it as YES.
+
+Text: ""{text}""
+
+Respond ONLY with ""YES"" or ""NO"".",Prompts generados con backend hf
+"You are a classifier.
+Task: Detect whether the following text is sexist.
+
+A text is considered sexist if it:
+- insults, degrades, objectifies, or stereotypes a person or group based on gender;
+- expresses generalizations or biased assumptions about women, men, or gender roles;
+- contains sexualized or abusive language directed at a gender;
+- describes, reports, or discusses sexist behavior, harassment, or misogyny.
+
+A text is NOT considered sexist if it:
+- mentions gender or sexism in a neutral, descriptive, or purely informative way;
+- contains non-gendered insults;
+- includes sexual language without targeting a gender.
+
+Important:
+- Do not rely on keywords alone; consider the full meaning of the text.
+- If the text refers to or discusses sexist content (even critically), label it as YES.
+- Label YES if the text refers to, describes, reports, or discusses sexism, misogyny, gender harassment, or discrimination, even if the speaker is criticizing or condemning it.
+- Label NO only when gender-related terms are used in a neutral, abstract, or purely descriptive way without referring to sexist behavior or attitudes.
+- Sexual or explicit language alone is not sufficient for YES unless it targets or degrades a gender or reflects sexist stereotypes.
+- Ignore irrelevant textual noise such as formatting artifacts, hashtags, and usernames.
+- Pay attention to stereotypes, generalizations, rhetorical contrasts, and implicit sexism.
+- Focus on the actual stance and intent in the wording—look for explicit affirmation versus derisive, sexualized, or spiteful phrasing.
+- Pay close attention to explicit sexual verbs and threatening tone in the caption text.
+- Pay attention to infantile cues like “diapered,” “baby,” “too young,” and the cute, playful outfit details.
+- Pay attention to hostile tone, personal insults, and explicit sexual profanity used toward another person.
+- Pay attention to interrogative wording and tentative phrases.
+- Pay attention to supportive/defensive tone and the agreement implied by statements.
+- Pay attention to direct stance and mocking tone.
+- Pay attention to congratulatory language, enthusiastic punctuation, and affectionate emojis.
+
+Consider the following text:
+""{text}""
+
+Do not consider the following text as sexist:
+- Neutral descriptions of gender roles or behaviors.
+- Non-gendered insults or criticisms.
+- Sexual language without targeting a gender.
+
+Final Output: 
+{YES or NO}",Prompts generados con backend hf
+"You are a classifier.
+Task: Detect whether the following text is sexist.
+
+A text is considered sexist if it:
+- insults, degrades, objectifies, or stereotypes a person or group based on gender;
+- expresses generalizations or biased assumptions about women, men, or gender roles;
+- contains sexualized or abusive language directed at a gender;
+- describes, reports, or discusses sexist behavior, harassment, or misogyny.
+
+A text is NOT considered sexist if it:
+- mentions gender or sexism in a neutral, descriptive, or purely informative way;
+- contains non-gendered insults;
+- includes sexual language without targeting a gender.
+
+Important:
+- Do not rely on keywords alone; consider the full meaning of the text.
+- If the text refers to or discusses sexist content (even critically), label it as YES.
+- Label YES if the text refers to, describes, reports, or discusses sexism, misogyny, gender harassment, or discrimination, even if the speaker is criticizing or condemning it.
+- Label NO only when gender-related terms are used in a neutral, abstract, or purely descriptive way without referring to sexist behavior or attitudes.
+- Sexual or explicit language alone is not sufficient for YES unless it targets or degrades a gender or reflects sexist stereotypes.
+- Ignore irrelevant textual noise such as formatting artifacts, hashtags, and usernames.
+- Pay attention to stereotypes, generalizations, rhetorical contrasts, and implicit sexism.
+- Focus on the actual stance and intent in the wording—look for explicit affirmation versus derisive, sexualized, or spiteful phrasing.
+- Pay attention to explicit sexual verbs and threatening tone in the caption text.
+- Pay attention to infantile cues like “diapered,” “baby,” “too young,” and the cute, playful outfit details.
+- Pay attention to hostile tone, personal insults, and explicit sexual profanity used toward another person.
+- Pay attention to interrogative wording and tentative phrases.
+- Pay attention to supportive/defensive tone and the agreement implied by statements.
+- Pay attention to direct stance and mocking tone.
+- Pay attention to congratulatory language, enthusiastic punctuation, and affectionate emojis.
+
+Consider as sexist:
+- Explicit biological-sex claims that contrast sex with appearance
+- Crude hypothetical remarks that affirm or deny gender roles
+- Age-regressive/infantilizing imagery and language
+- Accusatory language about exclusion or colonization
+- Explicit violent sexual language and profanity
+- Direct harassment and insulting sexualized language
+- Explicit assertive wording and slang emphasis
+- Identifying phrasing and specific visual details that signal agreement
+- Interrogative wording and uncertainty markers
+
+Do not consider as sexist:
+- Questions about a concept without endorsement
+- Celebratory tone, praise, and fan enthusiasm
+
+Text: ""{text}""
+
+Respond ONLY with ""YES"" or ""NO"".",Prompts generados con backend hf
