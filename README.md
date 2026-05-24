@@ -50,3 +50,13 @@ Inside each run (id/hash subfolder), you will usually find:
 2. Evaluate that prompt (evaluator_output.csv).
 3. In each expansion iteration (levelN_expand), critiques are generated first, summarized, and then used to create rewrites.
 4. In each evaluation iteration (levelN_eval),  prompts are evaluated and results are logged.
+
+## Figures
+
+The figures folder includes two visual references:
+
+1. Architecture Diagram ([figures/Architecture Diagram.jpg](figures/Architecture%20Diagram.jpg))
+- Shows the full ProTeGi-ErPt architecture and optimization loop: Initial Prompt -> Evaluator -> Critic -> Summarizer -> Rewriter -> candidate prompts -> beam selection -> next iteration.
+
+2. Prompt Flow Example ([figures/Prompt Flow.jpg](figures/Prompt%20Flow.jpg))
+- Shows one concrete example of the feedback flow in practice: start from an initial prompt, generate critiques from model errors, summarize those critiques into structured patterns, and then use the summary to produce rewritten prompts.
