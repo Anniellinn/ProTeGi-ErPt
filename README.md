@@ -18,7 +18,7 @@ Each Task X.Y folder is organized as follows:
 2. Model:
 - gemini-3-flash
 - gpt-5.1
-- qwen-3VL
+- qwen3-VL
 
 3. Execution levels:
 - level0
